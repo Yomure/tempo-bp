@@ -1,0 +1,4 @@
+# pre_iter: 80: sets: 300 set_max_iter: 60
+# gamma_distribution: (-0.22628432386414646, 0.6216020925981884) # set_idx, num_iter, converged, unique_best_solution
+-1, 80, 0, 0
+0, 46, 1, 1

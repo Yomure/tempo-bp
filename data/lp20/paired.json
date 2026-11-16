@@ -1,0 +1,461 @@
+[
+  {
+    "baseline": "BP",
+    "baseline_only_failure": 132,
+    "both_failure": 7,
+    "candidate": "SGAM",
+    "candidate_only_failure": 1,
+    "code": "lp20",
+    "conservative_ci95": [
+      -0.15785404671666262,
+      -0.102550530153197
+    ],
+    "neither_failure": 860,
+    "p": 0.00175,
+    "rate_difference": -0.131,
+    "seed": "64112011",
+    "shots": 1000
+  },
+  {
+    "baseline": "BP",
+    "baseline_only_failure": 155,
+    "both_failure": 6,
+    "candidate": "SGAM",
+    "candidate_only_failure": 3,
+    "code": "lp20",
+    "conservative_ci95": [
+      -0.18195616946012969,
+      -0.12046557335889804
+    ],
+    "neither_failure": 836,
+    "p": 0.00175,
+    "rate_difference": -0.152,
+    "seed": "64112012",
+    "shots": 1000
+  },
+  {
+    "baseline": "BP",
+    "baseline_only_failure": 287,
+    "both_failure": 13,
+    "candidate": "SGAM",
+    "candidate_only_failure": 4,
+    "code": "lp20",
+    "conservative_ci95": [
+      -0.16154241744053813,
+      -0.12072477481850673
+    ],
+    "neither_failure": 1696,
+    "p": 0.00175,
+    "rate_difference": -0.1415,
+    "seed": "pooled",
+    "shots": 2000
+  },
+  {
+    "baseline": "Relay",
+    "baseline_only_failure": 67,
+    "both_failure": 0,
+    "candidate": "SGAM-ensemble",
+    "candidate_only_failure": 0,
+    "code": "lp20",
+    "conservative_ci95": [
+      -0.08688547372055996,
+      -0.046044539806544944
+    ],
+    "neither_failure": 933,
+    "p": 0.00175,
+    "rate_difference": -0.067,
+    "seed": "64112011",
+    "shots": 1000
+  },
+  {
+    "baseline": "Relay",
+    "baseline_only_failure": 76,
+    "both_failure": 2,
+    "candidate": "SGAM-ensemble",
+    "candidate_only_failure": 0,
+    "code": "lp20",
+    "conservative_ci95": [
+      -0.09690393273840103,
+      -0.05395106803968001
+    ],
+    "neither_failure": 922,
+    "p": 0.00175,
+    "rate_difference": -0.076,
+    "seed": "64112012",
+    "shots": 1000
+  },
+  {
+    "baseline": "Relay",
+    "baseline_only_failure": 143,
+    "both_failure": 2,
+    "candidate": "SGAM-ensemble",
+    "candidate_only_failure": 0,
+    "code": "lp20",
+    "conservative_ci95": [
+      -0.085476097733467,
+      -0.05695272167176986
+    ],
+    "neither_failure": 1855,
+    "p": 0.00175,
+    "rate_difference": -0.0715,
+    "seed": "pooled",
+    "shots": 2000
+  },
+  {
+    "baseline": "Relay",
+    "baseline_only_failure": 62,
+    "both_failure": 5,
+    "candidate": "SGAM",
+    "candidate_only_failure": 3,
+    "code": "lp20",
+    "conservative_ci95": [
+      -0.08080722154282122,
+      -0.03635670820547818
+    ],
+    "neither_failure": 930,
+    "p": 0.00175,
+    "rate_difference": -0.059000000000000004,
+    "seed": "64112011",
+    "shots": 1000
+  },
+  {
+    "baseline": "Relay",
+    "baseline_only_failure": 71,
+    "both_failure": 7,
+    "candidate": "SGAM",
+    "candidate_only_failure": 2,
+    "code": "lp20",
+    "conservative_ci95": [
+      -0.0911811592173097,
+      -0.04582315687500341
+    ],
+    "neither_failure": 920,
+    "p": 0.00175,
+    "rate_difference": -0.069,
+    "seed": "64112012",
+    "shots": 1000
+  },
+  {
+    "baseline": "Relay",
+    "baseline_only_failure": 133,
+    "both_failure": 12,
+    "candidate": "SGAM",
+    "candidate_only_failure": 5,
+    "code": "lp20",
+    "conservative_ci95": [
+      -0.07938388333248039,
+      -0.048206327641103094
+    ],
+    "neither_failure": 1850,
+    "p": 0.00175,
+    "rate_difference": -0.064,
+    "seed": "pooled",
+    "shots": 2000
+  },
+  {
+    "baseline": "BP",
+    "baseline_only_failure": 81,
+    "both_failure": 1,
+    "candidate": "SGAM",
+    "candidate_only_failure": 0,
+    "code": "lp20",
+    "conservative_ci95": [
+      -0.10243611123150016,
+      -0.05837780177390309
+    ],
+    "neither_failure": 918,
+    "p": 0.0015,
+    "rate_difference": -0.081,
+    "seed": "64117011",
+    "shots": 1000
+  },
+  {
+    "baseline": "BP",
+    "baseline_only_failure": 77,
+    "both_failure": 1,
+    "candidate": "SGAM",
+    "candidate_only_failure": 1,
+    "code": "lp20",
+    "conservative_ci95": [
+      -0.09799959674540712,
+      -0.05284323233087359
+    ],
+    "neither_failure": 921,
+    "p": 0.0015,
+    "rate_difference": -0.076,
+    "seed": "64117012",
+    "shots": 1000
+  },
+  {
+    "baseline": "BP",
+    "baseline_only_failure": 158,
+    "both_failure": 2,
+    "candidate": "SGAM",
+    "candidate_only_failure": 1,
+    "code": "lp20",
+    "conservative_ci95": [
+      -0.09355870373156742,
+      -0.0628361978291022
+    ],
+    "neither_failure": 1839,
+    "p": 0.0015,
+    "rate_difference": -0.0785,
+    "seed": "pooled",
+    "shots": 2000
+  },
+  {
+    "baseline": "Relay",
+    "baseline_only_failure": 7,
+    "both_failure": 0,
+    "candidate": "SGAM",
+    "candidate_only_failure": 1,
+    "code": "lp20",
+    "conservative_ci95": [
+      -0.015545172219426777,
+      0.003922822080555472
+    ],
+    "neither_failure": 992,
+    "p": 0.0015,
+    "rate_difference": -0.006,
+    "seed": "64117011",
+    "shots": 1000
+  },
+  {
+    "baseline": "Relay",
+    "baseline_only_failure": 11,
+    "both_failure": 0,
+    "candidate": "SGAM",
+    "candidate_only_failure": 2,
+    "code": "lp20",
+    "conservative_ci95": [
+      -0.020788680083311247,
+      0.0031530940057058945
+    ],
+    "neither_failure": 987,
+    "p": 0.0015,
+    "rate_difference": -0.009,
+    "seed": "64117012",
+    "shots": 1000
+  },
+  {
+    "baseline": "Relay",
+    "baseline_only_failure": 18,
+    "both_failure": 0,
+    "candidate": "SGAM",
+    "candidate_only_failure": 3,
+    "code": "lp20",
+    "conservative_ci95": [
+      -0.014756251249821222,
+      -7.410433787586636e-05
+    ],
+    "neither_failure": 1979,
+    "p": 0.0015,
+    "rate_difference": -0.0075,
+    "seed": "pooled",
+    "shots": 2000
+  },
+  {
+    "baseline": "Relay",
+    "baseline_only_failure": 7,
+    "both_failure": 0,
+    "candidate": "SGAM-ensemble",
+    "candidate_only_failure": 0,
+    "code": "lp20",
+    "conservative_ci95": [
+      -0.015557750922521088,
+      0.0019314765881951355
+    ],
+    "neither_failure": 993,
+    "p": 0.0015,
+    "rate_difference": -0.007,
+    "seed": "64117011",
+    "shots": 1000
+  },
+  {
+    "baseline": "Relay",
+    "baseline_only_failure": 11,
+    "both_failure": 0,
+    "candidate": "SGAM-ensemble",
+    "candidate_only_failure": 0,
+    "code": "lp20",
+    "conservative_ci95": [
+      -0.020955855463333714,
+      -0.0005719026982965265
+    ],
+    "neither_failure": 989,
+    "p": 0.0015,
+    "rate_difference": -0.011,
+    "seed": "64117012",
+    "shots": 1000
+  },
+  {
+    "baseline": "Relay",
+    "baseline_only_failure": 18,
+    "both_failure": 0,
+    "candidate": "SGAM-ensemble",
+    "candidate_only_failure": 0,
+    "code": "lp20",
+    "conservative_ci95": [
+      -0.01499339113183429,
+      -0.0027469062351661165
+    ],
+    "neither_failure": 1982,
+    "p": 0.0015,
+    "rate_difference": -0.009,
+    "seed": "pooled",
+    "shots": 2000
+  },
+  {
+    "baseline": "BP",
+    "baseline_only_failure": 275,
+    "both_failure": 22,
+    "candidate": "SGAM",
+    "candidate_only_failure": 11,
+    "code": "lp20",
+    "conservative_ci95": [
+      -0.3030058047967145,
+      -0.22278336396370507
+    ],
+    "neither_failure": 692,
+    "p": 0.002,
+    "rate_difference": -0.264,
+    "seed": "64117031",
+    "shots": 1000
+  },
+  {
+    "baseline": "BP",
+    "baseline_only_failure": 287,
+    "both_failure": 25,
+    "candidate": "SGAM",
+    "candidate_only_failure": 8,
+    "code": "lp20",
+    "conservative_ci95": [
+      -0.3172848884366582,
+      -0.23834405343067072
+    ],
+    "neither_failure": 680,
+    "p": 0.002,
+    "rate_difference": -0.279,
+    "seed": "64117032",
+    "shots": 1000
+  },
+  {
+    "baseline": "BP",
+    "baseline_only_failure": 562,
+    "both_failure": 47,
+    "candidate": "SGAM",
+    "candidate_only_failure": 19,
+    "code": "lp20",
+    "conservative_ci95": [
+      -0.2988655248351635,
+      -0.2430283742537527
+    ],
+    "neither_failure": 1372,
+    "p": 0.002,
+    "rate_difference": -0.27149999999999996,
+    "seed": "pooled",
+    "shots": 2000
+  },
+  {
+    "baseline": "Relay",
+    "baseline_only_failure": 375,
+    "both_failure": 26,
+    "candidate": "SGAM",
+    "candidate_only_failure": 7,
+    "code": "lp20",
+    "conservative_ci95": [
+      -0.4077902163794378,
+      -0.3251481166811776
+    ],
+    "neither_failure": 592,
+    "p": 0.002,
+    "rate_difference": -0.368,
+    "seed": "64117031",
+    "shots": 1000
+  },
+  {
+    "baseline": "Relay",
+    "baseline_only_failure": 354,
+    "both_failure": 23,
+    "candidate": "SGAM",
+    "candidate_only_failure": 10,
+    "code": "lp20",
+    "conservative_ci95": [
+      -0.3846038739618867,
+      -0.30056956759147335
+    ],
+    "neither_failure": 613,
+    "p": 0.002,
+    "rate_difference": -0.344,
+    "seed": "64117032",
+    "shots": 1000
+  },
+  {
+    "baseline": "Relay",
+    "baseline_only_failure": 729,
+    "both_failure": 49,
+    "candidate": "SGAM",
+    "candidate_only_failure": 17,
+    "code": "lp20",
+    "conservative_ci95": [
+      -0.3845380909334381,
+      -0.3260333193349035
+    ],
+    "neither_failure": 1205,
+    "p": 0.002,
+    "rate_difference": -0.356,
+    "seed": "pooled",
+    "shots": 2000
+  },
+  {
+    "baseline": "Relay",
+    "baseline_only_failure": 399,
+    "both_failure": 2,
+    "candidate": "SGAM-ensemble",
+    "candidate_only_failure": 0,
+    "code": "lp20",
+    "conservative_ci95": [
+      -0.43453470306412934,
+      -0.3598498284785315
+    ],
+    "neither_failure": 599,
+    "p": 0.002,
+    "rate_difference": -0.399,
+    "seed": "64117031",
+    "shots": 1000
+  },
+  {
+    "baseline": "Relay",
+    "baseline_only_failure": 375,
+    "both_failure": 2,
+    "candidate": "SGAM-ensemble",
+    "candidate_only_failure": 0,
+    "code": "lp20",
+    "conservative_ci95": [
+      -0.4102311793559139,
+      -0.33633342803902744
+    ],
+    "neither_failure": 623,
+    "p": 0.002,
+    "rate_difference": -0.375,
+    "seed": "64117032",
+    "shots": 1000
+  },
+  {
+    "baseline": "Relay",
+    "baseline_only_failure": 774,
+    "both_failure": 4,
+    "candidate": "SGAM-ensemble",
+    "candidate_only_failure": 0,
+    "code": "lp20",
+    "conservative_ci95": [
+      -0.411853725422385,
+      -0.36037918091758997
+    ],
+    "neither_failure": 1222,
+    "p": 0.002,
+    "rate_difference": -0.387,
+    "seed": "pooled",
+    "shots": 2000
+  }
+]

@@ -1,0 +1,112 @@
+{
+  "code": "mitten540",
+  "T": 20,
+  "p": 0.0011250000000000001,
+  "H_shape": [
+    4536,
+    69660
+  ],
+  "H_nnz": 471624,
+  "H_sha256": "5aebc756a2841b37553bfb074d8234d1374f018e04549039672495651f9ef798",
+  "certificate_sha256": "8c30aa16bc9b682b53f41ec150728898f9e2c148488769a229255d0f1ad7af3e",
+  "period": 21,
+  "multiplier": 2,
+  "exact_period_pass": true,
+  "actual_ratios": [
+    2.0
+  ],
+  "positive_seed_min": 1,
+  "positive_seed_max": 17,
+  "degree2": 4320,
+  "per_phase_min_max": [
+    [
+      1,
+      17
+    ],
+    [
+      1,
+      17
+    ],
+    [
+      1,
+      17
+    ],
+    [
+      1,
+      17
+    ],
+    [
+      1,
+      17
+    ],
+    [
+      1,
+      17
+    ],
+    [
+      1,
+      17
+    ],
+    [
+      1,
+      17
+    ],
+    [
+      1,
+      17
+    ],
+    [
+      1,
+      17
+    ],
+    [
+      1,
+      34
+    ],
+    [
+      1,
+      34
+    ],
+    [
+      1,
+      34
+    ],
+    [
+      1,
+      34
+    ],
+    [
+      1,
+      34
+    ],
+    [
+      1,
+      34
+    ],
+    [
+      1,
+      34
+    ],
+    [
+      1,
+      34
+    ],
+    [
+      1,
+      34
+    ],
+    [
+      2,
+      34
+    ],
+    [
+      2,
+      34
+    ]
+  ],
+  "b": 1.0335577830070277,
+  "power_period_rate": 1.0335577830070277,
+  "power_iterations": 85,
+  "seconds": 1.2193779945373535,
+  "status": "exact positive cycle plus monotone homogeneous squeezing"
+}

@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "shots": 100000,
+  "nested_rows_checked": 30,
+  "paired_tests_checked": 1,
+  "method": "Counts and nested invariants from saved per-shot masks; exact integer binomial tail for McNemar; CSV/JSON equality.",
+  "scope": "No decoder reruns; does not independently reconstruct all physical corrections or recheck the frozen cohort.",
+  "nested_masks_sha256": "50d59282a715a1ee7a034b524234eb7d13973a4afd227a73b31905f156276be3",
+  "output_sha256": {
+    "results.json": "5af2d13c8da5d037649b2dc453a85144c71710f07f51bb0cb6d97a6dda88bfce",
+    "manifest.json": "507330992e2f155aae7bda8737cd9286d902d5d35b03d700c54ea2bd3167f921",
+    "nested_curves.csv": "ea0635eb4d939e1c994694cccbb73af755217b5559476c09f39c96dfafc08a63",
+    "paired_tests.csv": "5afe87c3cd79a9de1ddf3d4db25f9bac07e234251ffcee0398a97b59e60b5f7d",
+    "RESULTS.md": "8ccc32bde9b90eb1bae68bbbf90446e3dc6f8c2095ce56f4102fc6303d07da1e"
+  },
+  "verification_script_sha256": "179e2d1a9957845eedd037b99628a223ff3e9787814cc599b5f6842d05b138e4",
+  "original_manifest_sha256": "fcc4721ac5d4b13b188d7231dbe3e62e7b7a2c4993f402ab8d205aeb9896c422",
+  "public_copy_note": "The public manifest removes the hostname and executable path and uses repository-relative input paths. The original manifest hash is retained separately. Numerical output files and their original hashes are unchanged."
+}

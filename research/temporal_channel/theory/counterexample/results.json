@@ -1,0 +1,149 @@
+[
+  {
+    "rounds": 4,
+    "shape": [
+      60,
+      56
+    ],
+    "incidences": 132,
+    "detector_slices": 5,
+    "period": 10,
+    "multiplier": 6,
+    "boundary_gains": [
+      2,
+      3
+    ],
+    "rate": 1.1962311988513155,
+    "exact_rate": "6^(1/10)",
+    "gain_after_T_plus_one": "sqrt(6), irrational",
+    "seed_proportional_after_T_plus_one": false,
+    "one_return_coordinate_pairs": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        22,
+        11
+      ]
+    ],
+    "positive_seed": true,
+    "integer_cycle_verified": true,
+    "H_sha256": "ac86647b739c294ed7b579aec021aac8570b57c03f35cfa2109f6afe850fb96c",
+    "circuit_sha256": "f93388116fe450130490411d95116f980affc98158e97065b70f4e01f9d9cfd2",
+    "model_sha256": "3f6e08225b9b7105863ce180436507f432f7eb812982aaf97a3e8ff0a4843739",
+    "O_sha256": "a348ada388ad56fbeb8c3e6b078d09387468a0ced57a9c47d1c9c3ddc4d1545e",
+    "noisy_logical_X_fault_degree": 12,
+    "limitation": "Engineered asymmetric boundary noise; not uniform depolarizing noise or a performance benchmark."
+  },
+  {
+    "rounds": 8,
+    "shape": [
+      108,
+      104
+    ],
+    "incidences": 228,
+    "detector_slices": 9,
+    "period": 18,
+    "multiplier": 6,
+    "boundary_gains": [
+      2,
+      3
+    ],
+    "rate": 1.1046650785974952,
+    "exact_rate": "6^(1/18)",
+    "gain_after_T_plus_one": "sqrt(6), irrational",
+    "seed_proportional_after_T_plus_one": false,
+    "one_return_coordinate_pairs": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        22,
+        11
+      ]
+    ],
+    "positive_seed": true,
+    "integer_cycle_verified": true,
+    "H_sha256": "2bb25ffd245304a7915ae399481d1471d0b38f36fcb859435d36be26852b78e0",
+    "circuit_sha256": "27bca38af23d233a1cb001b1b5396c961c9f5fc89b0eb698a8d30d6d4f67b542",
+    "model_sha256": "08190395ff504aabcfe1e96b61335f29ba811945599f793fc3bb362eaae59256",
+    "O_sha256": "82adfa7233d42e000a5b654d4d432c2ab6b803dd18c8846da738aa42dcc2a1c9",
+    "noisy_logical_X_fault_degree": 12,
+    "limitation": "Engineered asymmetric boundary noise; not uniform depolarizing noise or a performance benchmark."
+  },
+  {
+    "rounds": 12,
+    "shape": [
+      156,
+      152
+    ],
+    "incidences": 324,
+    "detector_slices": 13,
+    "period": 26,
+    "multiplier": 6,
+    "boundary_gains": [
+      2,
+      3
+    ],
+    "rate": 1.0713438829035236,
+    "exact_rate": "6^(1/26)",
+    "gain_after_T_plus_one": "sqrt(6), irrational",
+    "seed_proportional_after_T_plus_one": false,
+    "one_return_coordinate_pairs": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        22,
+        11
+      ]
+    ],
+    "positive_seed": true,
+    "integer_cycle_verified": true,
+    "H_sha256": "911db8f43b1d14159adbb108544127606728798fbd3f247ac7224ee55150d1a8",
+    "circuit_sha256": "9d52761821751d19c1ef3f856fd20a7fb789b234d96a5e7e3c5eef9ed663c2da",
+    "model_sha256": "a937fb39a0a7f986cbe2746360abbc6ffc53565a8580cb6ca375bab1161f30cd",
+    "O_sha256": "f598269aa1943676a7285189cccd4ec3cdda14b3dd02c67cc8ee9a1197e574c5",
+    "noisy_logical_X_fault_degree": 12,
+    "limitation": "Engineered asymmetric boundary noise; not uniform depolarizing noise or a performance benchmark."
+  }
+]

@@ -1,0 +1,437 @@
+\section*{Supplementary Note 3\quad Mechanism diagnostics across codes}
+\addcontentsline{toc}{section}{Supplementary Note 3: Mechanism diagnostics across codes}
+
+This note collects the mechanism experiments that support the loop-gain picture
+and the controller ablations.  They are mechanism diagnostics on separately drawn samples rather than the accuracy tables of the main text.  We report negative and mixed outcomes with the same weight as positive ones, because several of them bound what the mechanism claims can be.
+
+\subsection*{3.1 Experimental scope and definitions}
+
+The experiments use a research copy of the decoder that exposes switches for the
+controller ablations and records belief amplitudes.  With all switches off, the
+research copy reproduces the released decoder on the checked output fields:
+decoding bits, validity, iteration count, number of controller updates, solution
+weight, warm-up iterations and main-stage iterations.  The check used 3,000
+adaptive and 600 static shots of each bivariate bicycle code, with the same
+global shot indices and seed.  These matched-run diagnostics confirm exact agreement across all 7,200 tested traces.  The research core also retains a diagnostic
+continuation mode after non-finite arithmetic, whereas the production decoder
+asserts finiteness; the identity statement therefore covers the tested finite
+trajectories, not every overflow path.
+
+For the four transfer codes the reconstruction gate compared the rebuilt circuits
+with the archived originals by SHA-256 (all four identical), reused the same
+$H$, $O$ and prior files as the mechanism experiment, and compared eight
+center-point arms with the published rates.  The eight two-sided Fisher tests gave
+$P=0.22$--$0.96$, all above the pre-specified Bonferroni threshold $0.05/8$;
+this is compatibility at the achieved sample size, not an equivalence proof.
+The transfer circuits and gate schedules are those of the main text.
+
+Within every experiment all arms decode the same syndrome bank with the same
+global shot indices.  Uniform-memory arms use an exactly constant $\gamma$ and
+the controller is off.  Disordered arms draw $\gamma_i$ once per shot and
+variable from an interval and keep the field fixed.  Arms that differ only in an
+interval share the underlying uniform random stream; they do not necessarily
+have the same numerical $\gamma_i$ field.  A shot is a logical failure if it does
+not converge or converges to a wrong logical class.  ``Runaway'' means that the
+maximum absolute posterior over free variables at the last executed iteration
+exceeds $10^{12}$; it is not the same as non-convergence, and a converged shot can
+be counted as a runaway.  ``Bounded non-convergence'' means non-convergence with
+all recorded amplitudes below the threshold and no non-finite flag.  These are
+finite-window descriptions, not certificates of a fixed point or of exponential
+growth.  The mechanism runs use a 3,000-iteration cap except where stated; the
+confirmation sample and the two bivariate bicycle uniform grids use 10,000.
+
+\subsection*{3.2 Uniform memory on the six codes}
+
+The uniform-memory curves are the cleanest test of the speed--convergence trade-off.
+All six curves have all fifteen uniform strengths on the fixed grid.
+The gross code, BB-72 and Coset-128 use $p=0.4\%$.
+The gross-code and BB-72 scans use 10,000 common shots and a 10,000-iteration cap; the
+Coset-128 scan uses 10,000 common shots and a 3,000-iteration cap.  The complete
+curves all have an interior minimum and rising ends, but their shapes and
+failure compositions differ, and the differences matter.
+
+\begin{itemize}
+\item \emph{Gross code.}  The grid minimum is $\gamma=0.05$ with 668 failures in
+10,000 shots (6.68\%); TEMPO-BP fails on 72 of the same shots (0.72\%), a
+ratio of logical failure rates per shot of 9.28.  At $\gamma=-0.30$ all 10,000 shots fail to converge,
+with bounded amplitudes (median peak 43.5, 99th percentile 54.2).  At
+$\gamma=+0.50$ the failure count is 2,536 (25.36\%), and 2,515 of those failures
+have a final amplitude above $10^{12}$.  Most failures in this positive-memory arm therefore end in
+runaway, but the minimum itself is not a zero-runaway point.
+\item \emph{BB-72.}  The observed minimum is $\gamma=0.10$ with 498
+failures in 10,000 (4.98\%); TEMPO-BP fails on 454 (4.54\%), a ratio of only
+1.10.  The curve is shallow and locally non-monotone: $\gamma=0.05,0.075,0.10$
+give 509, 519 and 498 failures.  The positive branch is dominated by converged
+wrong-class outcomes, not by runaway.  At $\gamma=+0.40$ there are 923 failures,
+of which 912 are wrong class and 792 are bounded wrong-class failures without a
+runaway; only 131 failures have a final runaway.  The published Relay-BP interval
+gives 1,223 failures, of which 1,167 are wrong class, with zero final runaway and
+zero non-finite flags.  Thus a two-way classification into ``frozen'' and
+``runaway'' is incomplete on this code.
+\item \emph{Coset-128.}  The observed minimum is $\gamma=0.075$ with 1,717
+failures in 10,000 (17.17\%); TEMPO-BP fails on 509 (5.09\%), a ratio of 3.37.
+At $\gamma=-0.30$ all 10,000 shots fail, with bounded amplitudes; at
+$\gamma=+0.50$ there are 6,256 failures, 6,240 of them with a final runaway.  Even
+plain BP at $\gamma=0$ has 140 final runaways (65 of them failures), so exceeding
+the amplitude threshold is not by itself evidence for positive memory.
+\item \emph{LP20.}  All 15 grid points are complete, on 2,000 common shots at
+$p=0.175\%$ with a 3,000-iteration cap.  The grid minimum is
+$\gamma=+0.075$ with 290 failures (14.50\%); TEMPO-BP fails on 38 of the same
+shots (1.90\%) and the published Relay-BP interval on 1,035 (51.75\%).
+Both sides rise away from the minimum.  At $\gamma=-0.30$ all 2,000 shots fail
+to converge with bounded amplitudes; at $\gamma=+0.50$ all 1,705 failures
+have a final runaway.  Plain BP at $\gamma=0$ already has 505 final runaways,
+355 of which are failures and 150 of which are successful returns.
+\item \emph{Kasai-96.}  All 15 grid points are complete, from
+$\gamma=-0.30$ to $+0.50$, on 2,000 common shots at
+$p=0.06875\%$ with a 3,000-iteration cap.
+The grid minimum is $\gamma=+0.025$ with 316 failures (15.80\%); TEMPO-BP
+fails on 75 of the same shots (3.75\%) and the Relay-BP interval on 1,618 (80.90\%).  Plain BP at
+$\gamma=0$ has zero final runaways here, whereas $\gamma=+0.10$ has 315; the
+runaway count is therefore state- and code-dependent.  Both sides rise away
+from the minimum.  At $\gamma=-0.30$ all 2,000 shots fail to converge with
+bounded amplitudes; at $\gamma=+0.50$ all 1,914 failures have a final runaway.
+\item \emph{Mitten-540.}  All 15 grid points are complete, on 2,000 common shots
+at $p=0.1125\%$ with a 3,000-iteration cap.  The grid minimum is
+$\gamma=+0.025$ with 189 failures (9.45\%); TEMPO-BP fails on 10 of the same
+shots (0.50\%) and the Relay-BP interval on 755 (37.75\%).  Both sides rise
+away from the minimum.  At $\gamma=-0.30$ all 2,000 shots fail to converge
+with bounded amplitudes; at $\gamma=+0.50$ all 1,885 failures have a final
+runaway.  At
+$\gamma=0$ there are 236 final runaways (142 failures), again showing that the
+threshold is crossed under plain BP.
+\end{itemize}
+
+\begin{table}[!htbp]
+\centering
+\SItablefont
+\caption{Uniform-memory logical failures on the LP20, Kasai-96 and Mitten-540
+mechanism cohorts.  Each column uses 2,000 common shots and a 3,000-iteration
+limit; the physical error probabilities are $0.175\%$, $0.06875\%$ and
+$0.1125\%$, respectively.  The TEMPO-BP row uses the same shots as its column.}
+\label{tab:uniform-transfer}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Uniform memory strength & LP20 & Kasai-96 & Mitten-540 \\
+\midrule
+$-0.30$ & 2,000 & 2,000 & 2,000 \\
+$-0.20$ & 2,000 & 2,000 & 2,000 \\
+$-0.10$ & 1,926 & 1,882 & 1,645 \\
+$-0.05$ & 649 & 864 & 546 \\
+$0$ & 376 & 346 & 213 \\
+$+0.025$ & 347 & 316 & 189 \\
+$+0.05$ & 339 & 363 & 237 \\
+$+0.075$ & 290 & 452 & 289 \\
+$+0.10$ & 311 & 534 & 328 \\
+$+0.15$ & 339 & 785 & 516 \\
+$+0.20$ & 435 & 1,023 & 736 \\
+$+0.25$ & 557 & 1,234 & 927 \\
+$+0.30$ & 732 & 1,401 & 1,165 \\
+$+0.40$ & 1,160 & 1,713 & 1,581 \\
+$+0.50$ & 1,705 & 1,914 & 1,885 \\
+\midrule
+TEMPO-BP & 38 & 75 & 10 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The complete-grid minima are at $\gamma=0.05$ (gross code), $0.10$
+(BB-72), $0.075$ (Coset-128 and LP20) and $0.025$ (Kasai-96 and Mitten-540).
+These are minima on the same discrete grid with different sample sizes and
+iteration limits, and the paired bootstrap intervals in the source
+tables are conditional on the selected cell; they must not be read as a
+continuous optimum or as evidence that a single memory strength transfers
+between codes.  What the six codes support is narrower: the complete curves have
+an interior low-failure region, the negative side loses convergence, the
+positive side eventually loses accuracy, and the failure composition on the
+positive side changes with the code.  Supplementary Figure~\ref{fig:S1} shows
+all fifteen strengths on each of the six curves, through $\gamma=+0.50$;
+Supplementary Table~\ref{tab:uniform-transfer} gives the three complete transfer-code grids above.
+
+\subsection*{3.3 The 42-field disordered scan}
+
+Across a 42-field center--width grid on the gross code ($p=0.4\%$), even the top confirmed static random intervals leave 6.6\%--8.2\% logical failures---at least 9.35 times TEMPO-BP's 71/10,000 failure count. The disordered scan varies the center $c$ and width $w$ of the interval from
+which a fixed per-variable field is drawn: $c\in\{-0.1,0,0.1,0.2,0.3,0.4,0.5\}$
+and $w\in\{0,0.2,0.4,0.6,0.85,1.2\}$, with $\gamma_i\sim\mathcal
+U[c-w/2,c+w/2)$.  All 42 cells were run on 4,000 common gross-code shots at
+$p=0.4\%$ with a 3,000-iteration cap.  The lowest failure count in the discovery
+sample is 284/4,000 at $c=0.10,w=0.20$; the next are 291/4,000 at
+$c=0.10,w=0$ and 351/4,000 at $c=0.20,w=0$.  TEMPO-BP fails on 30/4,000
+(0.75\%) on the same cohort.
+
+The three lowest cells were selected on the discovery sample and re-evaluated on
+an independent 10,000-shot sample with a 10,000-iteration cap.  The cells
+$(c,w)=(0.10,0)$, $(0.10,0.20)$ and $(0.20,0)$ fail on 664, 689 and 820
+shots, respectively, against 71 for TEMPO-BP.  The lowest observed logical
+failure rate per shot is 9.35 times that of TEMPO-BP (paired bootstrap 95\% confidence
+interval 7.6--12.0, from 200,000 resamples of the paired outcome table).
+This interval is conditional on the selected cell and does not correct for
+selecting the lowest count within the confirmation sample.  All three selected cells lie on non-negative centers and remain clustered near 6.6\%--8.2\% regardless of whether the 34 non-finite logical successes observed in the $c=0.10,w=0$ cell are counted as failures (changing its count from 664 to 698).
+
+The scan also shows that removing runaways is not the same as minimizing
+failures.  The best zero-runaway cell, $c=0.10,w=0.40$, fails on 358/4,000, which
+is 74 more failures than the discovery minimum, while the minimum cell still has
+154 final runaways (19 of them successful returns).  A control objective that
+only suppresses amplitude would therefore not reproduce the observed accuracy
+ordering.  Supplementary Figure~\ref{fig:S2} displays the full center--width map and the
+confirmation sample.
+
+\subsection*{3.4 Controller ablations on four codes}
+
+Disabling or constraining individual controller elements---online updates, negative strengths, braking, holding or residual gating---raises observed logical failures on every tested code (statistically significant across all seven ablations on BB-144, Coset-128 and LP20, and six of seven on BB-72). Each ablation changes one element of the controller and keeps the timing,
+stopping rule and, where applicable, the initial field.  The gross code,
+BB-72 and Coset-128 use 10,000 common shots at $p=0.4\%$;
+the two bivariate bicycle codes use a 10,000-iteration cap and Coset-128 a
+3,000-iteration cap.  LP20 uses 2,000 common shots at $p=0.175\%$ with a
+3,000-iteration cap.  The logical failure counts are:
+
+\begin{center}
+\SItablefont
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Arm & BB-144 & BB-72 & Coset-128 & LP20 \\
+\midrule
+TEMPO-BP & 75 & 454 & 509 & 38 \\
+always brake (target $\gamma_{\min}$) & 2,552 & 1,132 & 6,175 & 1,261 \\
+always hold (target $\gamma_{\max}$) & 2,286 & 556 & 6,335 & 1,636 \\
+blind decay toward $\gamma_{\min}$ & 1,738 & 788 & 4,549 & 896 \\
+plain BP ($\gamma\equiv0$) & 994 & 631 & 3,092 & 376 \\
+controller off (TEMPO-static) & 1,227 & 522 & 4,385 & 715 \\
+non-negative range ($\gamma_{\min}=0$) & 349 & 497 & 2,081 & 245 \\
+no residual gate ($\beta=0$) & 110 & 461 & 553 & 54 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The endpoint-target and blind-decay arms retain the denominator and
+raw-target finiteness guards. Blind decay uses the constant step
+$\operatorname{clip}_{[0,1]}(\kappa_0(1-\beta))$ when these guards permit an update.
+The no-residual-gate arm also rescales $\kappa_0$ by the original factor
+$(1-\beta)$, so that the step far from unsatisfied checks is unchanged.
+All comparisons are paired exact McNemar tests on the same shots.  For
+BB-72 the seven-arm Holm family gives $P=1.14\times10^{-171}$ (always
+brake), $5.07\times10^{-11}$ (always hold), $1.12\times10^{-71}$ (blind decay),
+$5.89\times10^{-22}$ (BP), $1.53\times10^{-6}$ (static), $0.0046$ (non-negative)
+and $0.628$ (no residual gate).
+For Coset-128 all seven Holm-adjusted comparisons reject, with the residual gate
+at $P=0.0080$; the other adjusted probabilities range from $4.49\times10^{-393}$
+to below $10^{-1700}$.  For the gross-code ablation cohort, the paired exact
+tests computed from the saved per-shot arrays reject for all seven arms
+($P<10^{-250}$ for always brake, always hold, blind decay, BP and static;
+$P=6.1\times10^{-67}$ for non-negative; $P=1.27\times10^{-4}$ for the residual
+gate).  On LP20 all seven Holm-adjusted comparisons reject: the residual-gate
+comparison gives $P=0.0365$, and the other adjusted probabilities range from
+$4.12\times10^{-53}$ to $5.04\times10^{-478}$.  All LP20 failures in the table
+are failures to converge, with no wrong-class returns.  These are the seven comparisons within each code, not a single
+cross-code family.
+
+Across all four codes, these ablations show that state-dependent feedback in both directions outperforms constant-action and non-negative baselines, while residual gating provides statistically significant gains on the convergence-limited codes. On the gross code, removing the rare upper actions is worse than plain BP and worse than
+switching the controller off; the same is true on BB-72, although the
+margin over plain BP is smaller.  On Coset-128, ``always hold'' is catastrophic
+and most of its failures are runaway.  On BB-72, by contrast,
+``always hold'' has only 28 failures with a final runaway among its 556
+(the total runaway count is 30, including two successful returns): 528 are
+bounded wrong-class outcomes.  The non-negative arm is also not a pure sign intervention
+on BB-72: it changes the initialization lower bound from
+$-0.0260$ to $0$ as well as the controller lower bound, so its 497 failures
+cannot be attributed to removing negative control actions alone.  The residual gate delivers statistically significant failure reductions on the convergence-limited codes (gross code, Coset-128 and LP20), whereas no statistically significant difference is detected on BB-72 ($P=0.628$), where 95.9\% of TEMPO-BP failures are already converged wrong-class corrections ($z_a=0$).
+
+The gross-code ablation cohort and the gross-code uniform-grid cohort are
+separate: the ablation table gives 75 failures
+for TEMPO-BP and 994 for plain BP, while the uniform table gives 72 and 969 on
+its own 10,000-shot sample.  We do not pool these cohorts; the qualitative
+ordering is the same.
+
+\subsection*{3.5 One open-loop run with the published Relay-BP interval}
+
+A single open-loop run with the interval published for Relay-BP is not
+Relay-BP-5~\cite{muller2025relay}: it has no Mem-BP warm stage, no successive legs and no collection
+of five candidates.  On the six mechanism cohorts this single run fails on
+1,556/10,000 (15.56\%) on the gross code, 1,223/10,000 (12.23\%) on BB-72,
+1,035/2,000 (51.75\%) LP20, 1,618/2,000 (80.90\%) Kasai-96, 3,949/10,000
+(39.49\%) Coset-128 and 755/2,000 (37.75\%) Mitten-540.  In every case the final
+runaway count and the non-finite count are zero.  Zero final runaway counts do
+not exclude converged wrong-class failures: Coset-128 has 119 such failures.
+On the gross code the single run is worse than
+plain BP; on BB-72 it is dominated by wrong-class returns.  This
+comparison measures the failure rate per shot of one fixed random memory field;
+it neither isolates the contributions of successive legs and candidate selection
+to Relay-BP's accuracy nor benchmarks Relay-BP-5 itself.
+
+\subsection*{3.6 Parameter diversity versus seed multiplicity}
+
+On 20,000 common gross-code shots at $p=0.4\%$ (capped at 1,205 iterations per member), independent random seeds already deliver most of the 15-member ensemble reduction, while parameter diversity yields 72 against 88 selected failures (Holm $P=0.0664$, not reaching significance in this sample) alongside statistically significant exploratory gains in convergence and oracle failure count (Holm $P=8.0\times10^{-4}$ and $1.95\times10^{-3}$). The diversity experiment compares two 15-member arms.  One arm uses the
+frozen 15-member parameter roster; the other uses 15 replicas of the first
+member with different seeds.  Both select the correction most probable under the priors
+among the converged corrections.  At $S=1$ both arms fail on 268 shots.  At $S=2$ both fail on 186:
+the diverse arm trades 34 fewer non-convergences for 34 more selected wrong-class
+outcomes.  At $S=15$ the diverse arm fails on 72 and the replicas on 88
+(19 versus 35 non-converged; 53 selected wrong-class outcomes in both).  The
+oracle failure counts are 40 and 57.  The exact McNemar test for the selected
+failure count gives $P=0.0166$, and the Holm adjustment over the four
+pre-specified sizes ($S=2,4,8,15$) gives $P=0.0664$; thus the primary selected-failure comparison does not reach significance here, whereas the convergence and oracle comparisons belong to separate exploratory families (Holm-adjusted $P=8.0\times10^{-4}$ and $1.95\times10^{-3}$).
+
+The diverse arm also has a larger mean depth: 135.88 versus 117.57
+iterations at $S=15$, and it has more distinct valid correction vectors per shot on average (11.585
+versus 10.295).  Seed multiplicity alone already reduces the selected failures
+from 268 at $S=1$ to 88 at $S=15$.  In this 20,000-shot cohort, parameter diversity reduces selected failures further to 72 and improves convergence and candidate coverage with the same directional trend confirmed at statistical significance in the larger independent 100,000-shot comparison of Supplementary Note~4, Section~4.8 (376 against 419 failures, $P=0.0087$).
+
+\subsection*{3.7 Per-shot growth rates}
+\label{sec:si-growth}
+
+Unconverged trajectories in the finite-window records follow two certified amplification regimes: on the gross code across nine positive $\gamma$, the growing-branch median matches the $b=1$ graph-cycle rate $\ln\lambda_+(\gamma)$ to four digits, whereas on LP20 and Mitten-540 the faster temporal-chain channel dominates and sustained growth drops sharply around the certified unit-gain boundary $\gamma_0<0$.  Here, each per-shot growth rate is the late-time slope of the logarithm of the maximum absolute posterior, $\max_i|R_i|$, computed as a secant from three quarters of the recorded trace to its end; a trajectory is called growing when this rate exceeds $0.001$ per iteration. Traces stop at amplitude $10^{200}$; the final converged status is taken from a full run to the 3,000-iteration cap. The six codes use the mechanism syndrome banks at $p=0.4\%$ (gross code, BB-72, Coset-128), $p=0.175\%$ (LP20), $p=0.06875\%$ (Kasai-96) and $p=0.1125\%$ (Mitten-540), with Stim seed 20261113 and decoder seed 0. The saved cohorts contain 10,000 shots for the first three codes and 2,000 for the other three. Supplementary Table~\ref{tab:growth01} gives the examined unconverged trajectories, the growing count, the median rate of the growing ones and the candidate rate used for comparison at $\gamma=0$ and $\gamma=0.1$.
+
+\begin{table}[!htbp]
+\SItablefont
+\setlength{\tabcolsep}{4pt}
+\caption{Growing branch of the unconverged trajectories at $\gamma=0$ and $\gamma=0.1$. ``Examined'' counts unconverged trajectories with an estimable late-time rate; ``growing'' counts those above $0.001$ per iteration. The last column gives the candidate rate and the fraction of growing trajectories assigned to it; assignment compares numerical rates and does not certify that a trajectory belongs to an invariant family. A dash means that no examined trajectory exceeds the growth threshold.}
+\label{tab:growth01}
+{\centering
+\begin{tabular}{@{}lrrrrl@{}}
+\toprule
+Code & $\gamma$ & Examined & Growing & Median rate & Candidate rate matched \\
+\midrule
+BB-144 & 0 & 200 & 4 & 0.002185 & none within tolerance \\
+BB-144 & 0.1 & 200 & 140 & 0.169261 & $\ln\lambda_+$ ($b=1$), 138/140 \\
+BB-72 & 0 & 200 & 0 & --- & --- \\
+BB-72 & 0.1 & 125 & 60 & 0.169261 & $\ln\lambda_+$ ($b=1$), 59/60 \\
+LP20 & 0 & 200 & 188 & 0.033010 & $2^{1/21}$, $\ln=0.033007$, 188/188 \\
+LP20 & 0.1 & 200 & 200 & 0.199426 & $1.2207$, $\ln=0.199424$, 191/200 \\
+Kasai-96 & 0 & 200 & 0 & --- & --- \\
+Kasai-96 & 0.1 & 200 & 102 & 0.169261 & $\ln\lambda_+$ ($b=1$), 100/102 \\
+Mitten-540 & 0 & 200 & 134 & 0.036484 & $2^{1/19}$, $\ln=0.036481$, 132/134 \\
+Mitten-540 & 0.1 & 200 & 188 & 0.202190 & $1.2241$, $\ln=0.202206$, 120/188 \\
+Coset-128 & 0 & 200 & 10 & 0.053324 & signed $2^{1/13}$, $\ln=0.053319$, 6/10 \\
+Coset-128 & 0.1 & 200 & 112 & 0.169261 & $\ln\lambda_+$ ($b=1$), 103/112 \\
+\bottomrule
+\end{tabular}\par}
+\par\vspace{2pt}\SItablenotefont
+Rates are per iteration, rounded to six decimal places. The certified growth factors are the larger root of $\lambda^2-(1+\gamma)\lambda-\gamma=0$ at the stated $\gamma$, the plain-BP temporal growth factors $2^{1/21}$ (LP20) and $2^{1/19}$ (Mitten-540), the signed orbit $2^{1/13}$ (Coset-128), and the separately certified positive-memory growth factors $1.2207$ (LP20) and $1.2241$ (Mitten-540) at $\gamma=0.1$. Their logarithms are compared with the measured growth rates. Assignment uses the tolerance $\max(0.001,0.05\times\text{certified rate})$; ``none within tolerance'' is a finite-window statement, not evidence that no channel exists.
+\end{table}
+
+On the gross code, all nine positive strengths from $0.0125$ to $0.4$ have a growing branch whose median equals $\ln\lambda_+$ to four digits, while the fraction of unconverged trajectories in that branch rises from 34\% to 96\%. Supplementary Table~\ref{tab:grossgrowth} lists the values; this is the gross-code statement quoted in the main text.
+
+\begin{table}[!htbp]
+\SItablefont
+\setlength{\tabcolsep}{5pt}
+\caption{BB-144 growing branch at the nine positive uniform strengths. ``Growing'' is the count above $0.001$ per iteration over the examined unconverged trajectories; the median rate is compared with $\ln\lambda_+$ from $\lambda^2-(1+\gamma)\lambda-\gamma=0$.}
+\label{tab:grossgrowth}
+{\centering
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$\gamma$ & Growing/examined & Fraction growing & Median rate & $\ln\lambda_+$ \\
+\midrule
+0.0125 & 73/217 & 33.6\% & 0.0244 & 0.0244 \\
+0.025 & 92/200 & 46.0\% & 0.0477 & 0.0477 \\
+0.05 & 114/200 & 57.0\% & 0.0913 & 0.0913 \\
+0.075 & 137/200 & 68.5\% & 0.1317 & 0.1317 \\
+0.1 & 140/200 & 70.0\% & 0.1693 & 0.1693 \\
+0.15 & 162/200 & 81.0\% & 0.2377 & 0.2377 \\
+0.2 & 171/200 & 85.5\% & 0.2989 & 0.2989 \\
+0.3 & 181/200 & 90.5\% & 0.4055 & 0.4055 \\
+0.4 & 191/200 & 95.5\% & 0.4968 & 0.4968 \\
+\bottomrule
+\end{tabular}\par}
+\par\vspace{2pt}\SItablenotefont
+The 0.0125 point uses the larger 2,000-shot prefix; the others use the 200-trajectory stratified sample. The median is the median of the growing branch only and is printed to four decimal places. At these nine strengths the first and third quartiles of the growing branch coincide to numerical precision, so the median represents the whole interquartile range.
+\end{table}
+
+Below zero, the growing fraction falls sharply around the memory strength at which the certified temporal state has unit growth factor. LP20 goes from 26/26 at $\gamma=-0.01$ to 0/29 at $-0.02$, and Mitten-540 from 6/8 to 0/12, on either side of their exact values $\gamma_0=-1/62$ and $-1/56$. Coset-128 keeps a small growing fraction on both sides of its $\gamma_0=-1/25$; the gross code, BB-72 and Kasai-96 show no sustained growth below zero. Supplementary Table~\ref{tab:belowzero} gives these finite-window counts.
+
+\begin{table}[!htbp]
+\SItablefont
+\setlength{\tabcolsep}{4pt}
+\caption{Growing trajectories below zero, as a percentage with the raw count in parentheses. Columns are uniform strengths; $\gamma_0$ is the exact memory strength of the temporal state with unit growth factor from Supplementary Note~2.}
+\label{tab:belowzero}
+{\centering
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Code & $\gamma_0$ & $\gamma=-0.01$ & $\gamma=-0.02$ & $\gamma=-0.03$ & $\gamma=-0.05$ \\
+\midrule
+BB-144 & $-1/38$ & 0.00\% (0/280) & 0.63\% (2/317) & 0.00\% (0/371) & 0.50\% (1/200) \\
+BB-72 & $-1/20$ & 0.00\% (0/237) & 0.00\% (0/267) & 0.00\% (0/297) & 1.00\% (2/200) \\
+LP20 & $-1/62$ & 100.00\% (26/26) & 0.00\% (0/29) & 0.00\% (0/29) & 0.00\% (0/17) \\
+Kasai-96 & $-1/38$ & 0.00\% (0/33) & 0.00\% (0/38) & 0.00\% (0/47) & 0.00\% (0/34) \\
+Mitten-540 & $-1/56$ & 75.00\% (6/8) & 0.00\% (0/12) & 0.00\% (0/21) & 0.00\% (0/8) \\
+Coset-128 & $-1/25$ & 2.27\% (16/705) & 0.63\% (5/793) & 0.34\% (3/884) & 0.50\% (1/200) \\
+\bottomrule
+\end{tabular}\par}
+\par\vspace{2pt}\SItablenotefont
+The denominator is the number of unconverged trajectories with an estimable rate at that strength. The BB-144, BB-72 and Kasai-96 entries include isolated one- or two-shot positive finite-window slopes; they are not sustained growth.
+\end{table}
+
+These rate laws describe the activated growing branch on certified modes rather than every individual trajectory: bounded non-converged states can remain below the growth threshold, shot-by-shot iteration counts are non-monotone in $\gamma$, and negative-memory amplitudes do not collapse linearly with $1/|\gamma|$ (details in the companion data). Supplementary Figure~\ref{fig:S5} shows the median growing rate and the growing fraction across codes and strengths.
+
+\subsection*{3.8 Ablation of the look-ahead}
+\label{sec:si-lookahead}
+
+Replacing the next check field $Q^{(t+1)}$ with the present field $Q^{(t)}$ increases logical failures on Coset-128 from 500 to 581 (Holm $P=8.745\times10^{-6}$), with no statistically significant difference detected on BB-144, BB-72 or LP20 (Holm $P\ge0.68$; Supplementary Tables~\ref{tab:lookahead-counts} and~\ref{tab:lookahead-tests}), isolating the effect of look-ahead prediction when only the prediction field changes. This ablation changes only the field used to predict the next belief in the
+controller.  TEMPO-BP uses the next field $Q^{(t+1)}$, and the present-field arm
+uses $Q^{(t)}$.  The update timing,
+target, projection, step sizes, guards and random streams are unchanged.
+Within each code both arms use the same shots, seeds and initial memory
+fields.  The gross code and BB-72 each use 10,000 shots at
+$p=0.4\%$ with an iteration limit of 10,000.  Coset-128 uses 10,000 shots at
+$p=0.4\%$ with a limit of 3,000; LP20 uses 2,000 shots at $p=0.175\%$ with a
+limit of 3,000.  These are the controller-ablation cohorts of Section~3.4.
+
+\begin{table}[!htbp]
+\centering
+\SItablefont
+\caption{Look-ahead ablation.  Failures comprise shots that do not converge
+and converged shots in the wrong logical class.  Both arms were run with
+the same build on the same machine.  No arm recorded non-finite arithmetic.}
+\label{tab:lookahead-counts}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Code & Prediction field & Not converged & Wrong class & Failures \\
+\midrule
+BB-144 & $Q^{(t+1)}$ (TEMPO-BP) & 26 & 49 & 75 \\
+ & $Q^{(t)}$ & 31 & 39 & 70 \\
+\addlinespace
+BB-72 & $Q^{(t+1)}$ (TEMPO-BP) & 14 & 442 & 456 \\
+ & $Q^{(t)}$ & 20 & 433 & 453 \\
+\addlinespace
+Coset-128 & $Q^{(t+1)}$ (TEMPO-BP) & 435 & 65 & 500 \\
+ & $Q^{(t)}$ & 521 & 60 & 581 \\
+\addlinespace
+LP20 & $Q^{(t+1)}$ (TEMPO-BP) & 38 & 0 & 38 \\
+ & $Q^{(t)}$ & 48 & 0 & 48 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\SItablefont
+\setlength{\tabcolsep}{4pt}
+\caption{Paired two-sided exact McNemar tests against the same-machine
+TEMPO-BP control.  The discordant counts are control-only and alternative-only
+failures, respectively.  Holm correction covers one family of four
+comparisons: the present-field arm against the TEMPO-BP control on each of four codes.}
+\label{tab:lookahead-tests}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Code & Field & Control only & Alternative only & Exact $P$ & Holm $P$ \\
+\midrule
+BB-144 & $Q^{(t)}$ & 40 & 35 & 0.6445 & 1 \\
+BB-72 & $Q^{(t)}$ & 76 & 73 & 0.8699 & 1 \\
+Coset-128 & $Q^{(t)}$ & 104 & 185 & $2.186\times10^{-6}$ & $8.745\times10^{-6}$ \\
+LP20 & $Q^{(t)}$ & 23 & 33 & 0.2288 & 0.6864 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Replacing $Q^{(t+1)}$ with $Q^{(t)}$ increases logical failures on Coset-128 after Holm correction (581 against 500 for TEMPO-BP, Holm $P=8.74\times10^{-6}$), with no significant difference detected on the gross code, BB-72 or LP20 (Holm $P\ge0.68$; whether Coset-128's sensitivity relates to its larger positive-cone multiplier $m=3$ or signed cycle structure remains to be tested).
+
+The unmodified TEMPO-BP control was rerun alongside the present-field arm on the
+same macOS/arm64 machine.  Its counts are 75 versus 75 stored failures for
+the gross code, 456 versus 454 for BB-72, 500 versus 509 for
+Coset-128, and 38 versus 38 for LP20.  The gross-code run reproduces the stored
+outcomes exactly.  The other three stored runs used x86-64 Linux; their cohort
+files are unchanged, but the local decoder build is not bit-identical to the
+stored build.  The three-way outcome (success, not converged or wrong class)
+differs on 94/10,000 BB-72 shots, 288/10,000 Coset-128 shots and
+20/2,000 LP20 shots.  Thus equal total counts need not mean identical outcomes.
+All paired tests above compare the rerun arms on the same machine, not an
+alternative arm against a stored control.

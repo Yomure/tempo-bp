@@ -1,0 +1,542 @@
+[
+  {
+    "arm": "BP",
+    "cap": 100,
+    "code": "kasai",
+    "p": 0.0006875,
+    "seed": 64112021,
+    "shots": 1000,
+    "strict_failures": 486
+  },
+  {
+    "arm": "BP",
+    "cap": 300,
+    "code": "kasai",
+    "p": 0.0006875,
+    "seed": 64112021,
+    "shots": 1000,
+    "strict_failures": 266
+  },
+  {
+    "arm": "BP",
+    "cap": 1000,
+    "code": "kasai",
+    "p": 0.0006875,
+    "seed": 64112021,
+    "shots": 1000,
+    "strict_failures": 194
+  },
+  {
+    "arm": "BP",
+    "cap": 3000,
+    "code": "kasai",
+    "p": 0.0006875,
+    "seed": 64112021,
+    "shots": 1000,
+    "strict_failures": 166
+  },
+  {
+    "arm": "BP",
+    "cap": 10000,
+    "code": "kasai",
+    "p": 0.0006875,
+    "seed": 64112021,
+    "shots": 1000,
+    "strict_failures": 145
+  },
+  {
+    "arm": "SGAM",
+    "cap": 100,
+    "code": "kasai",
+    "p": 0.0006875,
+    "seed": 64112021,
+    "shots": 1000,
+    "strict_failures": 351
+  },
+  {
+    "arm": "SGAM",
+    "cap": 300,
+    "code": "kasai",
+    "p": 0.0006875,
+    "seed": 64112021,
+    "shots": 1000,
+    "strict_failures": 124
+  },
+  {
+    "arm": "SGAM",
+    "cap": 1000,
+    "code": "kasai",
+    "p": 0.0006875,
+    "seed": 64112021,
+    "shots": 1000,
+    "strict_failures": 56
+  },
+  {
+    "arm": "SGAM",
+    "cap": 3000,
+    "code": "kasai",
+    "p": 0.0006875,
+    "seed": 64112021,
+    "shots": 1000,
+    "strict_failures": 37
+  },
+  {
+    "arm": "SGAM",
+    "cap": 10000,
+    "code": "kasai",
+    "p": 0.0006875,
+    "seed": 64112021,
+    "shots": 1000,
+    "strict_failures": 20
+  },
+  {
+    "arm": "BP",
+    "cap": 100,
+    "code": "kasai",
+    "p": 0.0006875,
+    "seed": 64112022,
+    "shots": 1000,
+    "strict_failures": 531
+  },
+  {
+    "arm": "BP",
+    "cap": 300,
+    "code": "kasai",
+    "p": 0.0006875,
+    "seed": 64112022,
+    "shots": 1000,
+    "strict_failures": 302
+  },
+  {
+    "arm": "BP",
+    "cap": 1000,
+    "code": "kasai",
+    "p": 0.0006875,
+    "seed": 64112022,
+    "shots": 1000,
+    "strict_failures": 207
+  },
+  {
+    "arm": "BP",
+    "cap": 3000,
+    "code": "kasai",
+    "p": 0.0006875,
+    "seed": 64112022,
+    "shots": 1000,
+    "strict_failures": 176
+  },
+  {
+    "arm": "BP",
+    "cap": 10000,
+    "code": "kasai",
+    "p": 0.0006875,
+    "seed": 64112022,
+    "shots": 1000,
+    "strict_failures": 156
+  },
+  {
+    "arm": "SGAM",
+    "cap": 100,
+    "code": "kasai",
+    "p": 0.0006875,
+    "seed": 64112022,
+    "shots": 1000,
+    "strict_failures": 388
+  },
+  {
+    "arm": "SGAM",
+    "cap": 300,
+    "code": "kasai",
+    "p": 0.0006875,
+    "seed": 64112022,
+    "shots": 1000,
+    "strict_failures": 152
+  },
+  {
+    "arm": "SGAM",
+    "cap": 1000,
+    "code": "kasai",
+    "p": 0.0006875,
+    "seed": 64112022,
+    "shots": 1000,
+    "strict_failures": 66
+  },
+  {
+    "arm": "SGAM",
+    "cap": 3000,
+    "code": "kasai",
+    "p": 0.0006875,
+    "seed": 64112022,
+    "shots": 1000,
+    "strict_failures": 29
+  },
+  {
+    "arm": "SGAM",
+    "cap": 10000,
+    "code": "kasai",
+    "p": 0.0006875,
+    "seed": 64112022,
+    "shots": 1000,
+    "strict_failures": 16
+  },
+  {
+    "arm": "BP",
+    "cap": 100,
+    "code": "kasai",
+    "p": 0.000625,
+    "seed": 64118011,
+    "shots": 1000,
+    "strict_failures": 341
+  },
+  {
+    "arm": "BP",
+    "cap": 300,
+    "code": "kasai",
+    "p": 0.000625,
+    "seed": 64118011,
+    "shots": 1000,
+    "strict_failures": 135
+  },
+  {
+    "arm": "BP",
+    "cap": 1000,
+    "code": "kasai",
+    "p": 0.000625,
+    "seed": 64118011,
+    "shots": 1000,
+    "strict_failures": 91
+  },
+  {
+    "arm": "BP",
+    "cap": 3000,
+    "code": "kasai",
+    "p": 0.000625,
+    "seed": 64118011,
+    "shots": 1000,
+    "strict_failures": 73
+  },
+  {
+    "arm": "BP",
+    "cap": 10000,
+    "code": "kasai",
+    "p": 0.000625,
+    "seed": 64118011,
+    "shots": 1000,
+    "strict_failures": 56
+  },
+  {
+    "arm": "SGAM",
+    "cap": 100,
+    "code": "kasai",
+    "p": 0.000625,
+    "seed": 64118011,
+    "shots": 1000,
+    "strict_failures": 189
+  },
+  {
+    "arm": "SGAM",
+    "cap": 300,
+    "code": "kasai",
+    "p": 0.000625,
+    "seed": 64118011,
+    "shots": 1000,
+    "strict_failures": 52
+  },
+  {
+    "arm": "SGAM",
+    "cap": 1000,
+    "code": "kasai",
+    "p": 0.000625,
+    "seed": 64118011,
+    "shots": 1000,
+    "strict_failures": 14
+  },
+  {
+    "arm": "SGAM",
+    "cap": 3000,
+    "code": "kasai",
+    "p": 0.000625,
+    "seed": 64118011,
+    "shots": 1000,
+    "strict_failures": 4
+  },
+  {
+    "arm": "SGAM",
+    "cap": 10000,
+    "code": "kasai",
+    "p": 0.000625,
+    "seed": 64118011,
+    "shots": 1000,
+    "strict_failures": 1
+  },
+  {
+    "arm": "BP",
+    "cap": 100,
+    "code": "kasai",
+    "p": 0.000625,
+    "seed": 64118012,
+    "shots": 1000,
+    "strict_failures": 321
+  },
+  {
+    "arm": "BP",
+    "cap": 300,
+    "code": "kasai",
+    "p": 0.000625,
+    "seed": 64118012,
+    "shots": 1000,
+    "strict_failures": 156
+  },
+  {
+    "arm": "BP",
+    "cap": 1000,
+    "code": "kasai",
+    "p": 0.000625,
+    "seed": 64118012,
+    "shots": 1000,
+    "strict_failures": 106
+  },
+  {
+    "arm": "BP",
+    "cap": 3000,
+    "code": "kasai",
+    "p": 0.000625,
+    "seed": 64118012,
+    "shots": 1000,
+    "strict_failures": 89
+  },
+  {
+    "arm": "BP",
+    "cap": 10000,
+    "code": "kasai",
+    "p": 0.000625,
+    "seed": 64118012,
+    "shots": 1000,
+    "strict_failures": 69
+  },
+  {
+    "arm": "SGAM",
+    "cap": 100,
+    "code": "kasai",
+    "p": 0.000625,
+    "seed": 64118012,
+    "shots": 1000,
+    "strict_failures": 207
+  },
+  {
+    "arm": "SGAM",
+    "cap": 300,
+    "code": "kasai",
+    "p": 0.000625,
+    "seed": 64118012,
+    "shots": 1000,
+    "strict_failures": 61
+  },
+  {
+    "arm": "SGAM",
+    "cap": 1000,
+    "code": "kasai",
+    "p": 0.000625,
+    "seed": 64118012,
+    "shots": 1000,
+    "strict_failures": 22
+  },
+  {
+    "arm": "SGAM",
+    "cap": 3000,
+    "code": "kasai",
+    "p": 0.000625,
+    "seed": 64118012,
+    "shots": 1000,
+    "strict_failures": 11
+  },
+  {
+    "arm": "SGAM",
+    "cap": 10000,
+    "code": "kasai",
+    "p": 0.000625,
+    "seed": 64118012,
+    "shots": 1000,
+    "strict_failures": 5
+  },
+  {
+    "arm": "BP",
+    "cap": 100,
+    "code": "kasai",
+    "p": 0.00075,
+    "seed": 64118031,
+    "shots": 1000,
+    "strict_failures": 694
+  },
+  {
+    "arm": "BP",
+    "cap": 300,
+    "code": "kasai",
+    "p": 0.00075,
+    "seed": 64118031,
+    "shots": 1000,
+    "strict_failures": 462
+  },
+  {
+    "arm": "BP",
+    "cap": 1000,
+    "code": "kasai",
+    "p": 0.00075,
+    "seed": 64118031,
+    "shots": 1000,
+    "strict_failures": 355
+  },
+  {
+    "arm": "BP",
+    "cap": 3000,
+    "code": "kasai",
+    "p": 0.00075,
+    "seed": 64118031,
+    "shots": 1000,
+    "strict_failures": 301
+  },
+  {
+    "arm": "BP",
+    "cap": 10000,
+    "code": "kasai",
+    "p": 0.00075,
+    "seed": 64118031,
+    "shots": 1000,
+    "strict_failures": 270
+  },
+  {
+    "arm": "SGAM",
+    "cap": 100,
+    "code": "kasai",
+    "p": 0.00075,
+    "seed": 64118031,
+    "shots": 1000,
+    "strict_failures": 576
+  },
+  {
+    "arm": "SGAM",
+    "cap": 300,
+    "code": "kasai",
+    "p": 0.00075,
+    "seed": 64118031,
+    "shots": 1000,
+    "strict_failures": 308
+  },
+  {
+    "arm": "SGAM",
+    "cap": 1000,
+    "code": "kasai",
+    "p": 0.00075,
+    "seed": 64118031,
+    "shots": 1000,
+    "strict_failures": 170
+  },
+  {
+    "arm": "SGAM",
+    "cap": 3000,
+    "code": "kasai",
+    "p": 0.00075,
+    "seed": 64118031,
+    "shots": 1000,
+    "strict_failures": 97
+  },
+  {
+    "arm": "SGAM",
+    "cap": 10000,
+    "code": "kasai",
+    "p": 0.00075,
+    "seed": 64118031,
+    "shots": 1000,
+    "strict_failures": 60
+  },
+  {
+    "arm": "BP",
+    "cap": 100,
+    "code": "kasai",
+    "p": 0.00075,
+    "seed": 64118032,
+    "shots": 1000,
+    "strict_failures": 715
+  },
+  {
+    "arm": "BP",
+    "cap": 300,
+    "code": "kasai",
+    "p": 0.00075,
+    "seed": 64118032,
+    "shots": 1000,
+    "strict_failures": 474
+  },
+  {
+    "arm": "BP",
+    "cap": 1000,
+    "code": "kasai",
+    "p": 0.00075,
+    "seed": 64118032,
+    "shots": 1000,
+    "strict_failures": 370
+  },
+  {
+    "arm": "BP",
+    "cap": 3000,
+    "code": "kasai",
+    "p": 0.00075,
+    "seed": 64118032,
+    "shots": 1000,
+    "strict_failures": 316
+  },
+  {
+    "arm": "BP",
+    "cap": 10000,
+    "code": "kasai",
+    "p": 0.00075,
+    "seed": 64118032,
+    "shots": 1000,
+    "strict_failures": 273
+  },
+  {
+    "arm": "SGAM",
+    "cap": 100,
+    "code": "kasai",
+    "p": 0.00075,
+    "seed": 64118032,
+    "shots": 1000,
+    "strict_failures": 576
+  },
+  {
+    "arm": "SGAM",
+    "cap": 300,
+    "code": "kasai",
+    "p": 0.00075,
+    "seed": 64118032,
+    "shots": 1000,
+    "strict_failures": 310
+  },
+  {
+    "arm": "SGAM",
+    "cap": 1000,
+    "code": "kasai",
+    "p": 0.00075,
+    "seed": 64118032,
+    "shots": 1000,
+    "strict_failures": 170
+  },
+  {
+    "arm": "SGAM",
+    "cap": 3000,
+    "code": "kasai",
+    "p": 0.00075,
+    "seed": 64118032,
+    "shots": 1000,
+    "strict_failures": 104
+  },
+  {
+    "arm": "SGAM",
+    "cap": 10000,
+    "code": "kasai",
+    "p": 0.00075,
+    "seed": 64118032,
+    "shots": 1000,
+    "strict_failures": 63
+  }
+]

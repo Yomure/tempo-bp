@@ -1,0 +1,328 @@
+{
+  "schema": "sgam_coset_fixed_extension_v1",
+  "date": "2026-11-09",
+  "task_id": "sgam-coset128-transfer-10000-20261109-v1",
+  "run_authorized": true,
+  "authorization": "Scientific scope: 8000 additional shots at each of three noise points, for 10000 total per point.",
+  "base_design": {
+    "path": "docs/experiments/plans/sgam_coset128_transfer_packed_uniform_20261107_v2.json",
+    "sha256": "a248b92b8a208e6329ed14eba46e606c875f4bda88d0b9898589559127eb0fcc"
+  },
+  "old_run": {
+    "root": "external-archive/results/sgam-coset128-transfer-packed-uniform-20261107-v2",
+    "identity": "43fb059d802f49b62c3df5f10302eff60ec343d7c2c92cbe6aa864830d312329",
+    "files": {
+      "run.json": "dd18e46a78c971ac65babe70e3ed03b8734314fdc4cb46b93ad7586530b7e54a",
+      "completed.json": "6cb5c79266cc0728b659f895e2deeeb6429263e595ecc002a4bfa774fded9b20",
+      "design.json": "adbe7233f66663f1132fb5eab9f17b32262ff4218542dc50c55d39105aaba113",
+      "summary.json": "bcb951a2a6d5137e1b4307a5bd38b69987ee06c2a112fc767a263d3308809a83"
+    },
+    "cells": [
+      {
+        "cell": "formal-coset128-01-p003500000",
+        "spec": {
+          "code": "coset128",
+          "data_seeds": [
+            64133011,
+            64133012
+          ],
+          "id": "formal-coset128-01-p003500000",
+          "p": 0.0035,
+          "rounds": 12,
+          "scope": "frozen_coset_packed_transfer",
+          "shots_per_seed": 1000,
+          "stage": "formal",
+          "timing_per_seed": 0
+        },
+        "completed_sha256": "c02f0c6fa95bdc62daa92d6a64d8485034312e96973894649da599f6a1c78c6c",
+        "summary_sha256": "7432b29f8ab25e2d49e327c9d2790632ef471c2e94008d662b12551784b09aba",
+        "inputs_ready_sha256": "adf14cd115a247a35d474dd312ec236855c0fa7b767063ff10c4b50992d1044c"
+      },
+      {
+        "cell": "formal-coset128-02-p004000000",
+        "spec": {
+          "code": "coset128",
+          "data_seeds": [
+            64133021,
+            64133022
+          ],
+          "id": "formal-coset128-02-p004000000",
+          "p": 0.004,
+          "rounds": 12,
+          "scope": "frozen_coset_packed_transfer",
+          "shots_per_seed": 1000,
+          "stage": "formal",
+          "timing_per_seed": 50
+        },
+        "completed_sha256": "d1ef2c4c753cc7d020e1659d41ae6266eed6a841421a78f5f9bb148071403016",
+        "summary_sha256": "753f8000a76bf18759dbc0d84d1598bcb1d4c158145be9e57b7fd64f8ec16a0e",
+        "inputs_ready_sha256": "7b2df886a2ac5e25b838a0926299553073e9b2a1fda159266638cf9229ad64e1"
+      },
+      {
+        "cell": "formal-coset128-03-p004500000",
+        "spec": {
+          "code": "coset128",
+          "data_seeds": [
+            64133031,
+            64133032
+          ],
+          "id": "formal-coset128-03-p004500000",
+          "p": 0.0045000000000000005,
+          "rounds": 12,
+          "scope": "frozen_coset_packed_transfer",
+          "shots_per_seed": 1000,
+          "stage": "formal",
+          "timing_per_seed": 0
+        },
+        "completed_sha256": "39064411af67ec71f5d4d92a21309cac8ba40eb2712489a0863af05b9f9aef25",
+        "summary_sha256": "24b11b78db052cc90340b559836c495a1ad6388677794162dab00b70359bc3fa",
+        "inputs_ready_sha256": "64326a432e2627c9d79faa9ac1fdb58a8ecc02e2388fbe32190bf5e1ac8bef89"
+      }
+    ],
+    "saved_return_check": {
+      "path": "docs/experiments/data/sgam_coset_transfer_results_20261107/saved-return-check.json",
+      "sha256": "f77e8e7ed5c8897283e87ed97bcec8ee937cab9e56df7330b562f5868b4a514e"
+    }
+  },
+  "direct_arm_ids": [
+    "BP",
+    "SGAM",
+    "Relay",
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07",
+    "M08",
+    "M09",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15"
+  ],
+  "methods": [
+    "BP",
+    "SGAM",
+    "Relay",
+    "SGAM-ensemble"
+  ],
+  "extension": {
+    "cells": [
+      {
+        "index": 1,
+        "position": "low",
+        "p": 0.0035,
+        "data_seeds": [
+          64139011,
+          64139012
+        ],
+        "shots_per_seed": 4000,
+        "shots": 8000,
+        "algorithm_seeds": [
+          1,
+          2
+        ],
+        "reused_shots": 2000,
+        "pooled_shots": 10000,
+        "old_cell": "formal-coset128-01-p003500000"
+      },
+      {
+        "index": 2,
+        "position": "center",
+        "p": 0.004,
+        "data_seeds": [
+          64139021,
+          64139022
+        ],
+        "shots_per_seed": 4000,
+        "shots": 8000,
+        "algorithm_seeds": [
+          1,
+          2
+        ],
+        "reused_shots": 2000,
+        "pooled_shots": 10000,
+        "old_cell": "formal-coset128-02-p004000000"
+      },
+      {
+        "index": 3,
+        "position": "high",
+        "p": 0.0045000000000000005,
+        "data_seeds": [
+          64139031,
+          64139032
+        ],
+        "shots_per_seed": 4000,
+        "shots": 8000,
+        "algorithm_seeds": [
+          1,
+          2
+        ],
+        "reused_shots": 2000,
+        "pooled_shots": 10000,
+        "old_cell": "formal-coset128-03-p004500000"
+      }
+    ],
+    "shots_per_point": 8000,
+    "shots_per_seed": 4000,
+    "execution_order": [
+      "low",
+      "center",
+      "high"
+    ],
+    "new_native_calls": 432000,
+    "new_physical_accuracy_shots": 24000,
+    "reused_physical_accuracy_shots": 6000,
+    "pooled_physical_accuracy_shots": 30000,
+    "reused_accuracy_returns": 108000,
+    "reused_timing_returns": 1800,
+    "new_locator_calls": 0,
+    "new_cost_calls": 0,
+    "new_timing_calls": 0
+  },
+  "execution": {
+    "max_workers": 16,
+    "block_shots": 8,
+    "reserve_bytes": 42949672960,
+    "stop_new_dispatch_hours": 64,
+    "delivery_target_hours": 72,
+    "core": {
+      "path": "external-archive/releases/76b59d01ec16",
+      "head": "823d2403f19148e81a9ea8468439697104b06b9c",
+      "extension_sha256": "c089522ab008bbbe4b4c2033f4a7a05f66449e34a3cff022afa08c5ea586f83d"
+    },
+    "python_literal": "python",
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "RAYON_NUM_THREADS": "1"
+    },
+    "queue_lock": "external-archive/setup/sgam-compact-ensemble-20261029-v1/decoder-queue.lock",
+    "retry": false,
+    "resume": false,
+    "stop_behavior": "stop new dispatch and drain admitted blocks naturally",
+    "estimated_new_accuracy_seconds_from_prior_wall": 5259.491408,
+    "estimated_window_hours": [
+      1.5,
+      2.0
+    ]
+  },
+  "statistics": {
+    "unit": "physical memory shot",
+    "new_only": {
+      "shots_per_point": 8000,
+      "comparisons": [
+        [
+          "SGAM",
+          "BP"
+        ],
+        [
+          "SGAM",
+          "Relay"
+        ],
+        [
+          "SGAM-ensemble",
+          "Relay"
+        ]
+      ],
+      "family_size": 9,
+      "test": "two-sided exact McNemar with common Holm over 3points x3comparisons",
+      "role": "independent fixed-N extension after original results observed"
+    },
+    "pooled": {
+      "shots_per_point": 10000,
+      "role": "post-observation expansion; descriptive estimates and paired counts",
+      "rate_interval": "Wilson 95%",
+      "zero_event_upper95": 0.00029952835977664627,
+      "per_algorithm_seed_total_shots": 5000,
+      "new_data_seeds_must_remain_separate_from_old": true
+    },
+    "original_2000": "preserve original results, nine-comparison family and already observed status",
+    "optional_stopping": false,
+    "stop_for_significance": false
+  },
+  "output_contract": {
+    "new_results": "root summary/paired/convergence describe only new8000 per p; original2000 and timing are read-only receipts",
+    "pooled": "offline combined10000 summary/paired/seed/results plus explicit origin labels",
+    "full_local_archive": true,
+    "old_raw_mutation": false,
+    "saved_return_verification": "one necessary pass over new saved returns; reuse completed original check",
+    "finite_posterior_full_vectors": "only actually saved fields can be archived"
+  },
+  "scope": {
+    "code": "coset128",
+    "n": 128,
+    "k": 16,
+    "rounds": 12,
+    "noise": {
+      "model": "BB uniform_circuit",
+      "function": "relay_bp.stim.noise.insert_uniform_academic_circuit_noise",
+      "p_definition": "probability per specified circuit operation/location",
+      "idle": true,
+      "final_data_measurement_noisy": false,
+      "extra_phenomenological_noise": false,
+      "explicit_data_qubits": true
+    },
+    "schedule": {
+      "type": "author fixed weight-8 interleaved X/Z schedule",
+      "source": "https://github.com/aaydinnnn/Coset2BGACodes/blob/main/syndrome_extraction_circuits.py",
+      "source_sha256": "ddac1747bcc18cad17595a4e2bfc3dbc9ca6da4e86c069425dedcb5fcafdbae0",
+      "function": "get_one_cycle_circuit_weight_8",
+      "gate_order_only": true,
+      "noise_wrapper": "existing BB uniform_circuit; author boundary noise omissions are not adopted",
+      "layers": [
+        [
+          "A2",
+          "A1T"
+        ],
+        [
+          "A3",
+          "A4T"
+        ],
+        [
+          "B1",
+          "B2T"
+        ],
+        [
+          "B2",
+          "B1T"
+        ],
+        [
+          "B3",
+          "B4T"
+        ],
+        [
+          "B4",
+          "B3T"
+        ],
+        [
+          "A1",
+          "A2T"
+        ],
+        [
+          "A4",
+          "A3T"
+        ]
+      ],
+      "phase_ticks_per_round": 10,
+      "cnot_layers_per_round": 8,
+      "node_order": "original author matrix row/column order; L0..63 R64..127 Xanc128..191 Zanc192..255",
+      "transport_noise": false,
+      "flags": false,
+      "circuit_distance_certified": false,
+      "schedule_selection_using_results": false
+    },
+    "memory_basis": "X",
+    "all_logical_X": true,
+    "strict": "H-invalid OR any logical-X mismatch",
+    "truth_location": "coordinator only",
+    "nonfinite_policy": "score unchanged native hard decisions with H/O; nonfinite posterior separate, crashes/unreturned outputs execution errors"
+  }
+}

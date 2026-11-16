@@ -1,0 +1,19 @@
+{
+  "code": "lp20",
+  "T": 20,
+  "m": 2,
+  "gamma": "1/100000",
+  "b": 1.0335577830070277,
+  "proved_derivative": 2.0466999069943435,
+  "transfer_lambda": 1.0335782498060153,
+  "diagnostic_difference_quotient": 2.046679898759507,
+  "exact_lower": "10073417459724717/9746158514600000",
+  "exact_upper": "1884227209810627/1823013603600000",
+  "lower": 1.0335782497929287,
+  "upper": 1.033578249822023,
+  "width": 2.9094261528860646e-11,
+  "H_path": "research/temporal_channel/scan/circuits/lp20_T20/H.npz",
+  "H_sha256": "7d5729b86956a6fa5f535ed1efca8ff97666bd13997e56723bae8e912a041b60",
+  "certificate_sha256": "ac3892cbad4ddb6f65e19cff3c17bde22e7ec24e2328fbec4cf86ff834dbbeed",
+  "meaning": "Exact rational CW enclosure for full positive map; transfer root and quotient are numerical diagnostics."
+}

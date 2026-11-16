@@ -1,0 +1,542 @@
+[
+  {
+    "arm": "BP",
+    "cap": 100,
+    "code": "mitten540",
+    "p": 0.000984375,
+    "seed": 64143011,
+    "shots": 1000,
+    "strict_failures": 493
+  },
+  {
+    "arm": "BP",
+    "cap": 300,
+    "code": "mitten540",
+    "p": 0.000984375,
+    "seed": 64143011,
+    "shots": 1000,
+    "strict_failures": 135
+  },
+  {
+    "arm": "BP",
+    "cap": 1000,
+    "code": "mitten540",
+    "p": 0.000984375,
+    "seed": 64143011,
+    "shots": 1000,
+    "strict_failures": 76
+  },
+  {
+    "arm": "BP",
+    "cap": 3000,
+    "code": "mitten540",
+    "p": 0.000984375,
+    "seed": 64143011,
+    "shots": 1000,
+    "strict_failures": 52
+  },
+  {
+    "arm": "BP",
+    "cap": 10000,
+    "code": "mitten540",
+    "p": 0.000984375,
+    "seed": 64143011,
+    "shots": 1000,
+    "strict_failures": 39
+  },
+  {
+    "arm": "SGAM",
+    "cap": 100,
+    "code": "mitten540",
+    "p": 0.000984375,
+    "seed": 64143011,
+    "shots": 1000,
+    "strict_failures": 99
+  },
+  {
+    "arm": "SGAM",
+    "cap": 300,
+    "code": "mitten540",
+    "p": 0.000984375,
+    "seed": 64143011,
+    "shots": 1000,
+    "strict_failures": 21
+  },
+  {
+    "arm": "SGAM",
+    "cap": 1000,
+    "code": "mitten540",
+    "p": 0.000984375,
+    "seed": 64143011,
+    "shots": 1000,
+    "strict_failures": 5
+  },
+  {
+    "arm": "SGAM",
+    "cap": 3000,
+    "code": "mitten540",
+    "p": 0.000984375,
+    "seed": 64143011,
+    "shots": 1000,
+    "strict_failures": 2
+  },
+  {
+    "arm": "SGAM",
+    "cap": 10000,
+    "code": "mitten540",
+    "p": 0.000984375,
+    "seed": 64143011,
+    "shots": 1000,
+    "strict_failures": 1
+  },
+  {
+    "arm": "BP",
+    "cap": 100,
+    "code": "mitten540",
+    "p": 0.000984375,
+    "seed": 64143012,
+    "shots": 1000,
+    "strict_failures": 460
+  },
+  {
+    "arm": "BP",
+    "cap": 300,
+    "code": "mitten540",
+    "p": 0.000984375,
+    "seed": 64143012,
+    "shots": 1000,
+    "strict_failures": 111
+  },
+  {
+    "arm": "BP",
+    "cap": 1000,
+    "code": "mitten540",
+    "p": 0.000984375,
+    "seed": 64143012,
+    "shots": 1000,
+    "strict_failures": 53
+  },
+  {
+    "arm": "BP",
+    "cap": 3000,
+    "code": "mitten540",
+    "p": 0.000984375,
+    "seed": 64143012,
+    "shots": 1000,
+    "strict_failures": 42
+  },
+  {
+    "arm": "BP",
+    "cap": 10000,
+    "code": "mitten540",
+    "p": 0.000984375,
+    "seed": 64143012,
+    "shots": 1000,
+    "strict_failures": 33
+  },
+  {
+    "arm": "SGAM",
+    "cap": 100,
+    "code": "mitten540",
+    "p": 0.000984375,
+    "seed": 64143012,
+    "shots": 1000,
+    "strict_failures": 88
+  },
+  {
+    "arm": "SGAM",
+    "cap": 300,
+    "code": "mitten540",
+    "p": 0.000984375,
+    "seed": 64143012,
+    "shots": 1000,
+    "strict_failures": 16
+  },
+  {
+    "arm": "SGAM",
+    "cap": 1000,
+    "code": "mitten540",
+    "p": 0.000984375,
+    "seed": 64143012,
+    "shots": 1000,
+    "strict_failures": 4
+  },
+  {
+    "arm": "SGAM",
+    "cap": 3000,
+    "code": "mitten540",
+    "p": 0.000984375,
+    "seed": 64143012,
+    "shots": 1000,
+    "strict_failures": 3
+  },
+  {
+    "arm": "SGAM",
+    "cap": 10000,
+    "code": "mitten540",
+    "p": 0.000984375,
+    "seed": 64143012,
+    "shots": 1000,
+    "strict_failures": 2
+  },
+  {
+    "arm": "BP",
+    "cap": 100,
+    "code": "mitten540",
+    "p": 0.0011250000000000001,
+    "seed": 64143021,
+    "shots": 1000,
+    "strict_failures": 644
+  },
+  {
+    "arm": "BP",
+    "cap": 300,
+    "code": "mitten540",
+    "p": 0.0011250000000000001,
+    "seed": 64143021,
+    "shots": 1000,
+    "strict_failures": 230
+  },
+  {
+    "arm": "BP",
+    "cap": 1000,
+    "code": "mitten540",
+    "p": 0.0011250000000000001,
+    "seed": 64143021,
+    "shots": 1000,
+    "strict_failures": 132
+  },
+  {
+    "arm": "BP",
+    "cap": 3000,
+    "code": "mitten540",
+    "p": 0.0011250000000000001,
+    "seed": 64143021,
+    "shots": 1000,
+    "strict_failures": 110
+  },
+  {
+    "arm": "BP",
+    "cap": 10000,
+    "code": "mitten540",
+    "p": 0.0011250000000000001,
+    "seed": 64143021,
+    "shots": 1000,
+    "strict_failures": 81
+  },
+  {
+    "arm": "SGAM",
+    "cap": 100,
+    "code": "mitten540",
+    "p": 0.0011250000000000001,
+    "seed": 64143021,
+    "shots": 1000,
+    "strict_failures": 228
+  },
+  {
+    "arm": "SGAM",
+    "cap": 300,
+    "code": "mitten540",
+    "p": 0.0011250000000000001,
+    "seed": 64143021,
+    "shots": 1000,
+    "strict_failures": 62
+  },
+  {
+    "arm": "SGAM",
+    "cap": 1000,
+    "code": "mitten540",
+    "p": 0.0011250000000000001,
+    "seed": 64143021,
+    "shots": 1000,
+    "strict_failures": 23
+  },
+  {
+    "arm": "SGAM",
+    "cap": 3000,
+    "code": "mitten540",
+    "p": 0.0011250000000000001,
+    "seed": 64143021,
+    "shots": 1000,
+    "strict_failures": 12
+  },
+  {
+    "arm": "SGAM",
+    "cap": 10000,
+    "code": "mitten540",
+    "p": 0.0011250000000000001,
+    "seed": 64143021,
+    "shots": 1000,
+    "strict_failures": 3
+  },
+  {
+    "arm": "BP",
+    "cap": 100,
+    "code": "mitten540",
+    "p": 0.0011250000000000001,
+    "seed": 64143022,
+    "shots": 1000,
+    "strict_failures": 728
+  },
+  {
+    "arm": "BP",
+    "cap": 300,
+    "code": "mitten540",
+    "p": 0.0011250000000000001,
+    "seed": 64143022,
+    "shots": 1000,
+    "strict_failures": 277
+  },
+  {
+    "arm": "BP",
+    "cap": 1000,
+    "code": "mitten540",
+    "p": 0.0011250000000000001,
+    "seed": 64143022,
+    "shots": 1000,
+    "strict_failures": 166
+  },
+  {
+    "arm": "BP",
+    "cap": 3000,
+    "code": "mitten540",
+    "p": 0.0011250000000000001,
+    "seed": 64143022,
+    "shots": 1000,
+    "strict_failures": 123
+  },
+  {
+    "arm": "BP",
+    "cap": 10000,
+    "code": "mitten540",
+    "p": 0.0011250000000000001,
+    "seed": 64143022,
+    "shots": 1000,
+    "strict_failures": 89
+  },
+  {
+    "arm": "SGAM",
+    "cap": 100,
+    "code": "mitten540",
+    "p": 0.0011250000000000001,
+    "seed": 64143022,
+    "shots": 1000,
+    "strict_failures": 234
+  },
+  {
+    "arm": "SGAM",
+    "cap": 300,
+    "code": "mitten540",
+    "p": 0.0011250000000000001,
+    "seed": 64143022,
+    "shots": 1000,
+    "strict_failures": 64
+  },
+  {
+    "arm": "SGAM",
+    "cap": 1000,
+    "code": "mitten540",
+    "p": 0.0011250000000000001,
+    "seed": 64143022,
+    "shots": 1000,
+    "strict_failures": 31
+  },
+  {
+    "arm": "SGAM",
+    "cap": 3000,
+    "code": "mitten540",
+    "p": 0.0011250000000000001,
+    "seed": 64143022,
+    "shots": 1000,
+    "strict_failures": 16
+  },
+  {
+    "arm": "SGAM",
+    "cap": 10000,
+    "code": "mitten540",
+    "p": 0.0011250000000000001,
+    "seed": 64143022,
+    "shots": 1000,
+    "strict_failures": 5
+  },
+  {
+    "arm": "BP",
+    "cap": 100,
+    "code": "mitten540",
+    "p": 0.0012656250000000003,
+    "seed": 64143031,
+    "shots": 1000,
+    "strict_failures": 879
+  },
+  {
+    "arm": "BP",
+    "cap": 300,
+    "code": "mitten540",
+    "p": 0.0012656250000000003,
+    "seed": 64143031,
+    "shots": 1000,
+    "strict_failures": 488
+  },
+  {
+    "arm": "BP",
+    "cap": 1000,
+    "code": "mitten540",
+    "p": 0.0012656250000000003,
+    "seed": 64143031,
+    "shots": 1000,
+    "strict_failures": 317
+  },
+  {
+    "arm": "BP",
+    "cap": 3000,
+    "code": "mitten540",
+    "p": 0.0012656250000000003,
+    "seed": 64143031,
+    "shots": 1000,
+    "strict_failures": 251
+  },
+  {
+    "arm": "BP",
+    "cap": 10000,
+    "code": "mitten540",
+    "p": 0.0012656250000000003,
+    "seed": 64143031,
+    "shots": 1000,
+    "strict_failures": 199
+  },
+  {
+    "arm": "SGAM",
+    "cap": 100,
+    "code": "mitten540",
+    "p": 0.0012656250000000003,
+    "seed": 64143031,
+    "shots": 1000,
+    "strict_failures": 417
+  },
+  {
+    "arm": "SGAM",
+    "cap": 300,
+    "code": "mitten540",
+    "p": 0.0012656250000000003,
+    "seed": 64143031,
+    "shots": 1000,
+    "strict_failures": 131
+  },
+  {
+    "arm": "SGAM",
+    "cap": 1000,
+    "code": "mitten540",
+    "p": 0.0012656250000000003,
+    "seed": 64143031,
+    "shots": 1000,
+    "strict_failures": 53
+  },
+  {
+    "arm": "SGAM",
+    "cap": 3000,
+    "code": "mitten540",
+    "p": 0.0012656250000000003,
+    "seed": 64143031,
+    "shots": 1000,
+    "strict_failures": 22
+  },
+  {
+    "arm": "SGAM",
+    "cap": 10000,
+    "code": "mitten540",
+    "p": 0.0012656250000000003,
+    "seed": 64143031,
+    "shots": 1000,
+    "strict_failures": 8
+  },
+  {
+    "arm": "BP",
+    "cap": 100,
+    "code": "mitten540",
+    "p": 0.0012656250000000003,
+    "seed": 64143032,
+    "shots": 1000,
+    "strict_failures": 901
+  },
+  {
+    "arm": "BP",
+    "cap": 300,
+    "code": "mitten540",
+    "p": 0.0012656250000000003,
+    "seed": 64143032,
+    "shots": 1000,
+    "strict_failures": 471
+  },
+  {
+    "arm": "BP",
+    "cap": 1000,
+    "code": "mitten540",
+    "p": 0.0012656250000000003,
+    "seed": 64143032,
+    "shots": 1000,
+    "strict_failures": 316
+  },
+  {
+    "arm": "BP",
+    "cap": 3000,
+    "code": "mitten540",
+    "p": 0.0012656250000000003,
+    "seed": 64143032,
+    "shots": 1000,
+    "strict_failures": 244
+  },
+  {
+    "arm": "BP",
+    "cap": 10000,
+    "code": "mitten540",
+    "p": 0.0012656250000000003,
+    "seed": 64143032,
+    "shots": 1000,
+    "strict_failures": 192
+  },
+  {
+    "arm": "SGAM",
+    "cap": 100,
+    "code": "mitten540",
+    "p": 0.0012656250000000003,
+    "seed": 64143032,
+    "shots": 1000,
+    "strict_failures": 451
+  },
+  {
+    "arm": "SGAM",
+    "cap": 300,
+    "code": "mitten540",
+    "p": 0.0012656250000000003,
+    "seed": 64143032,
+    "shots": 1000,
+    "strict_failures": 155
+  },
+  {
+    "arm": "SGAM",
+    "cap": 1000,
+    "code": "mitten540",
+    "p": 0.0012656250000000003,
+    "seed": 64143032,
+    "shots": 1000,
+    "strict_failures": 54
+  },
+  {
+    "arm": "SGAM",
+    "cap": 3000,
+    "code": "mitten540",
+    "p": 0.0012656250000000003,
+    "seed": 64143032,
+    "shots": 1000,
+    "strict_failures": 27
+  },
+  {
+    "arm": "SGAM",
+    "cap": 10000,
+    "code": "mitten540",
+    "p": 0.0012656250000000003,
+    "seed": 64143032,
+    "shots": 1000,
+    "strict_failures": 13
+  }
+]

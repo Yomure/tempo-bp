@@ -1,0 +1,2 @@
+shots,cap_per_member,members,p,code,source,primary_test
+100000,1205,15,0.004,gross_bb144,research/loop_gain_population/diversity_100k,"{'m': 15, 'outcome': 'failures', 'test': 'two-sided exact McNemar', 'alpha': 0.05}"

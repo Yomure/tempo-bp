@@ -1,0 +1,16 @@
+[build-system]
+requires = ["maturin>=1.5,<2"]
+build-backend = "maturin"
+
+[project]
+name = "tempo-ablate"
+version = "0.1.0"
+description = "Research copy of TEMPO-BP with controller ablation switches"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+[tool.maturin]
+python-source = "python"
+module-name = "tempo_ablate._core"
+manifest-path = "crates/tempo_bp_py/Cargo.toml"
+include = ["python/tempo_ablate/profiles/*.json"]

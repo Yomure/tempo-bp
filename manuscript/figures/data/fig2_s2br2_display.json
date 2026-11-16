@@ -1,0 +1,107 @@
+{
+  "revision": "S2d",
+  "source_sha256": {
+    "fig2_response_parameters.csv": "b1e94ce57ae06e283a42fd81fe9d6ce700e122e820473e55921119325a8c1539",
+    "fig2_response_lines.csv": "1119c09fe8c4389048b45a24bcf961a574c9dd266cd52be909bdb324eb185245",
+    "fig2_trajectories.csv": "af14d0f7ab6f78e4932a000659670b80036815c5669ed6d4b14cc5021a950249",
+    "fig2_control_shares.csv": "4a5773cf921f01cc486e8ee321009e2af71f33b1fe76d07f01341c9093a518c7",
+    "fig2_ablation.csv": "8d487af4afa9e63b3ee1abfae6289fff0f78ce0b31b5f13fa8a4f91d7c04624c",
+    "fig2_causal_escape.csv": "6d05bfd06968a90ee662bea403ceac7f396e06847b7208e7d44d0ce302424ffb",
+    "fig2_tradeoff.csv": "65685daa5eb3cf3324e385ed03dfadd36ca64a7df68ab44cadadf8e6d203f867",
+    "research/lookahead_ablation/results/summary.csv": "f6b22fe094f0223963fc2e2e02339ebd41abe46bafe01fe76a38b0b5cc56731d"
+  },
+  "panel_allocation": {
+    "a": "fixed-field speed\u2013failure plane",
+    "b": "exact response lines",
+    "c": "belief-amplitude trajectories",
+    "d": "controller ablations",
+    "e": "single-action example"
+  },
+  "panel_a": {
+    "source": "fig1_population.csv",
+    "export": "fig2_tradeoff.csv",
+    "plotted_rows": 55,
+    "no_convergence_rows_omitted": 4
+  },
+  "action_shares_quoted_in_text": [
+    {
+      "metric": "actions",
+      "category": "lower",
+      "display_label": "brake",
+      "share": 0.9896700676988153,
+      "percent": 98.96700676988152,
+      "shots": 10000,
+      "interval_displayed": false
+    },
+    {
+      "metric": "actions",
+      "category": "upper_or_inside",
+      "display_label": "hold or inside",
+      "share": 0.010329932301184782,
+      "percent": 1.032993230118478,
+      "shots": 10000,
+      "interval_displayed": false
+    },
+    {
+      "metric": "absolute_change",
+      "category": "lower",
+      "display_label": "brake",
+      "share": 0.8657658973085373,
+      "percent": 86.57658973085373,
+      "shots": 10000,
+      "interval_displayed": false
+    },
+    {
+      "metric": "absolute_change",
+      "category": "upper_or_inside",
+      "display_label": "hold or inside",
+      "share": 0.13423410269146271,
+      "percent": 13.423410269146272,
+      "shots": 10000,
+      "interval_displayed": false
+    }
+  ],
+  "panel_d": {
+    "export": "fig2_ablation_plot.csv",
+    "rows": 10,
+    "order": [
+      "current_field",
+      "stale_field",
+      "tempo",
+      "no_residual_gate",
+      "nonnegative",
+      "bp",
+      "static",
+      "blind_decay",
+      "always_upper",
+      "always_lower"
+    ],
+    "lookahead_summary_used": true,
+    "lookahead_counts": "Unscaled integer counts from rerun present/older-field arms on the same 10000-shot cohorts; the original TEMPO-BP row is retained.",
+    "row_offsets": {
+      "gross": -0.19,
+      "bb72": 0,
+      "coset128": 0.19
+    },
+    "lookahead_source": "research/lookahead_ablation/results/summary.csv",
+    "intervals": "Exact two-sided 95% Clopper-Pearson intervals per 10,000 shots."
+  },
+  "panel_c": {
+    "xlim": [
+      0,
+      300
+    ],
+    "ylim": [
+      1,
+      1000000
+    ],
+    "drawn_export": "fig2_trajectory_display.csv",
+    "all_source_rows_retained": 1103,
+    "positive_rows_above_display": 211,
+    "positive_first_iteration_above_display": 90,
+    "tempo_convergence_iteration": 199,
+    "clipping": "Only the display window clips amplitudes; all frozen rows remain unchanged. The exit arrow marks the first upper-bound crossing."
+  },
+  "intervals": "Panels a and d use exact two-sided 95% Clopper-Pearson intervals. Original Wilson values are retained in fig1_population.csv. Action shares are quoted in the text.",
+  "rerun_simulation": false
+}

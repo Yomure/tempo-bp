@@ -1,0 +1,3 @@
+code,p,shots,members,prefix_failures,relay5_failures,previous_prefix_failures,criterion
+BB144,0.004,48000,8,222,227,229,"strictly fewer failures; descriptive crossover, not a significance threshold"
+BB72,0.004,48000,2,2059,2105,2310,"strictly fewer failures; descriptive crossover, not a significance threshold"

@@ -1,0 +1,20 @@
+{
+  "code": "coset128",
+  "T": 8,
+  "seed": 20261113,
+  "batch": 128,
+  "index": 70,
+  "cap": 600,
+  "used": 385,
+  "stopamp": 10000000000000.0,
+  "peak": 5713.129577516787,
+  "unsatisfied": 0,
+  "runaway_probe": false,
+  "H_sha256": "33ee4bb0fcd5734b57dce1c3c29ff0d9f6b7fc3e08b772211994d58766074e95",
+  "probe_sha256": "5fd4b8f3835e4fd3053d1e3d07b1c6eccfed8bb7b6e94fe5e44ef374284f8097",
+  "qualified_rate": null,
+  "certificate": false,
+  "limit": "One prespecified finite diagnostic only; no incidence, logical result, attraction or absence inference.",
+  "observed_later_syndrome_stop": null,
+  "seconds": 0.0799260139465332
+}

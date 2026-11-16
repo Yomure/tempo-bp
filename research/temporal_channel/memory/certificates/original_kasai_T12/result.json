@@ -1,0 +1,19 @@
+{
+  "code": "original_kasai",
+  "T": 12,
+  "m": 2,
+  "gamma0": "-1/38",
+  "gamma0_float": -0.02631578947368421,
+  "exact_unit_ray": true,
+  "H_path": "research/inputs/transfer/kasai/H.npz",
+  "H_sha256": "eb6ad80746d3781710fa069f137af0b9ccde82d75739e642df8f13ae25dfe49b",
+  "certificate_sha256": "2c15b14c9ae6699a31fef719869e99e637203a7d78f8c7edc782aa42c0c82dd6",
+  "minimum_u": 507,
+  "minimum_R": 1482,
+  "check_mismatches": 0,
+  "b": 1.0547660764816467,
+  "positive_derivative": 2.025354144343421,
+  "derivative_scope": "proved conditional on the endpoint path structural test; not a fit",
+  "scope": "exact positive fixed ray; not global Schur stability or decoder threshold",
+  "seconds": 0.15721917152404785
+}

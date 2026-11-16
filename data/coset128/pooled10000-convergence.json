@@ -1,0 +1,902 @@
+[
+  {
+    "arm": "BP",
+    "cap": 100,
+    "code": "coset128",
+    "p": 0.0035,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 2185,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "BP",
+    "cap": 300,
+    "code": "coset128",
+    "p": 0.0035,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 1377,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "BP",
+    "cap": 1000,
+    "code": "coset128",
+    "p": 0.0035,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 978,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "BP",
+    "cap": 3000,
+    "code": "coset128",
+    "p": 0.0035,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 782,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "BP",
+    "cap": 10000,
+    "code": "coset128",
+    "p": 0.0035,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 638,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 100,
+    "code": "coset128",
+    "p": 0.0035,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 783,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 300,
+    "code": "coset128",
+    "p": 0.0035,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 333,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 1000,
+    "code": "coset128",
+    "p": 0.0035,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 166,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 3000,
+    "code": "coset128",
+    "p": 0.0035,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 90,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 10000,
+    "code": "coset128",
+    "p": 0.0035,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 58,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "BP",
+    "cap": 100,
+    "code": "coset128",
+    "p": 0.0035,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 2212,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "BP",
+    "cap": 300,
+    "code": "coset128",
+    "p": 0.0035,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 1344,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "BP",
+    "cap": 1000,
+    "code": "coset128",
+    "p": 0.0035,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 956,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "BP",
+    "cap": 3000,
+    "code": "coset128",
+    "p": 0.0035,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 746,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "BP",
+    "cap": 10000,
+    "code": "coset128",
+    "p": 0.0035,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 599,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 100,
+    "code": "coset128",
+    "p": 0.0035,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 774,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 300,
+    "code": "coset128",
+    "p": 0.0035,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 331,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 1000,
+    "code": "coset128",
+    "p": 0.0035,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 160,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 3000,
+    "code": "coset128",
+    "p": 0.0035,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 97,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 10000,
+    "code": "coset128",
+    "p": 0.0035,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 62,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "BP",
+    "cap": 100,
+    "code": "coset128",
+    "p": 0.004,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 3320,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "BP",
+    "cap": 300,
+    "code": "coset128",
+    "p": 0.004,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 2401,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "BP",
+    "cap": 1000,
+    "code": "coset128",
+    "p": 0.004,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 1860,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "BP",
+    "cap": 3000,
+    "code": "coset128",
+    "p": 0.004,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 1554,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "BP",
+    "cap": 10000,
+    "code": "coset128",
+    "p": 0.004,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 1318,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 100,
+    "code": "coset128",
+    "p": 0.004,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 1511,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 300,
+    "code": "coset128",
+    "p": 0.004,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 778,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 1000,
+    "code": "coset128",
+    "p": 0.004,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 382,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 3000,
+    "code": "coset128",
+    "p": 0.004,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 227,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 10000,
+    "code": "coset128",
+    "p": 0.004,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 147,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "BP",
+    "cap": 100,
+    "code": "coset128",
+    "p": 0.004,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 3354,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "BP",
+    "cap": 300,
+    "code": "coset128",
+    "p": 0.004,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 2402,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "BP",
+    "cap": 1000,
+    "code": "coset128",
+    "p": 0.004,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 1862,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "BP",
+    "cap": 3000,
+    "code": "coset128",
+    "p": 0.004,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 1547,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "BP",
+    "cap": 10000,
+    "code": "coset128",
+    "p": 0.004,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 1313,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 100,
+    "code": "coset128",
+    "p": 0.004,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 1542,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 300,
+    "code": "coset128",
+    "p": 0.004,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 809,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 1000,
+    "code": "coset128",
+    "p": 0.004,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 422,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 3000,
+    "code": "coset128",
+    "p": 0.004,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 261,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 10000,
+    "code": "coset128",
+    "p": 0.004,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 183,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "BP",
+    "cap": 100,
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 4103,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "BP",
+    "cap": 300,
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 3420,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "BP",
+    "cap": 1000,
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 2898,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "BP",
+    "cap": 3000,
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 2573,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "BP",
+    "cap": 10000,
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 2287,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 100,
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 2437,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 300,
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 1517,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 1000,
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 877,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 3000,
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 609,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 10000,
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "seed": "algorithm-1",
+    "shots": 5000,
+    "strict_failures": 437,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "BP",
+    "cap": 100,
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 4199,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "BP",
+    "cap": 300,
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 3498,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "BP",
+    "cap": 1000,
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 2977,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "BP",
+    "cap": 3000,
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 2610,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "BP",
+    "cap": 10000,
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 2333,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 100,
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 2473,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 300,
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 1521,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 1000,
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 911,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 3000,
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 644,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "arm": "SGAM",
+    "cap": 10000,
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "seed": "algorithm-2",
+    "shots": 5000,
+    "strict_failures": 460,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.0035,
+    "arm": "BP",
+    "cap": 100,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 4397,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.0035,
+    "arm": "BP",
+    "cap": 300,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 2721,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.0035,
+    "arm": "BP",
+    "cap": 1000,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 1934,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.0035,
+    "arm": "BP",
+    "cap": 3000,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 1528,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.0035,
+    "arm": "BP",
+    "cap": 10000,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 1237,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.0035,
+    "arm": "SGAM",
+    "cap": 100,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 1557,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.0035,
+    "arm": "SGAM",
+    "cap": 300,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 664,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.0035,
+    "arm": "SGAM",
+    "cap": 1000,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 326,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.0035,
+    "arm": "SGAM",
+    "cap": 3000,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 187,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.0035,
+    "arm": "SGAM",
+    "cap": 10000,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 120,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.004,
+    "arm": "BP",
+    "cap": 100,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 6674,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.004,
+    "arm": "BP",
+    "cap": 300,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 4803,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.004,
+    "arm": "BP",
+    "cap": 1000,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 3722,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.004,
+    "arm": "BP",
+    "cap": 3000,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 3101,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.004,
+    "arm": "BP",
+    "cap": 10000,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 2631,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.004,
+    "arm": "SGAM",
+    "cap": 100,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 3053,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.004,
+    "arm": "SGAM",
+    "cap": 300,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 1587,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.004,
+    "arm": "SGAM",
+    "cap": 1000,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 804,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.004,
+    "arm": "SGAM",
+    "cap": 3000,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 488,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.004,
+    "arm": "SGAM",
+    "cap": 10000,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 330,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "arm": "BP",
+    "cap": 100,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 8302,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "arm": "BP",
+    "cap": 300,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 6918,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "arm": "BP",
+    "cap": 1000,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 5875,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "arm": "BP",
+    "cap": 3000,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 5183,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "arm": "BP",
+    "cap": 10000,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 4620,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "arm": "SGAM",
+    "cap": 100,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 4910,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "arm": "SGAM",
+    "cap": 300,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 3038,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "arm": "SGAM",
+    "cap": 1000,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 1788,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "arm": "SGAM",
+    "cap": 3000,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 1253,
+    "origin": "post_observation_pooled"
+  },
+  {
+    "code": "coset128",
+    "p": 0.0045000000000000005,
+    "arm": "SGAM",
+    "cap": 10000,
+    "seed": "pooled",
+    "shots": 10000,
+    "strict_failures": 897,
+    "origin": "post_observation_pooled"
+  }
+]

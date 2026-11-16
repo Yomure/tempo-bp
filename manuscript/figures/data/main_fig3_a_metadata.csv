@@ -1,0 +1,2 @@
+source,screening_shots,hard_screening_shots,hard_syndromes,seeds_per_syndrome,easy_syndromes_excluded,cap,hard_threshold
+research/mechanism/out/escape_bb144_N40000_H400_R128.npz,40000,3483,400,128,100,10000,100

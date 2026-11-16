@@ -1,0 +1,12 @@
+{
+  "source_sha256": {
+    "project_main_fig1_landscape.py": "3da736e49d3756717f662d4da77b82a1ddb77baf2daf8f6831f88875d3278c5d",
+    "main_fig1_b_config.json": "89b3e3149fbedc82d50157322a3f4ed9e15323287633432a859c47de02851f10",
+    "main_fig1_b_trajectories.csv": "f7d4c890804f8f0bb704b0ec90418f1ceee4df5cc94c8b8c3665e4d4b25366b7"
+  },
+  "artifacts": {
+    "main_fig1_b_surface_zoom.npz": "e4f5ccd7368738f28c4708bfb1c46a18743a8608ebc6dc573810f6c456b1a4c9",
+    "main_fig1_b_display.json": "020563c3ddf1b1425ead454bba117033ae6d4c5514b256ec432d9d0d147f17d2"
+  },
+  "scope": "Display interpolation only; original PCA and all states unchanged; no decoder calls."
+}

@@ -1,0 +1,9 @@
+panel,code,method,p,shots,mean_seconds,relay_to_tempo_ratio,ratio_label,scope,source
+e,LP20,Relay-BP-5,0.00175,100,46.01250779721071,118.1592837274681,118×,single_worker_timing,data/lp20/summary.csv:row 11
+e,LP20,TEMPO-BP,0.00175,100,0.3894108558015432,118.1592837274681,118×,single_worker_timing,data/lp20/summary.csv:row 12
+e,Kasai-96,Relay-BP-5,0.0006875,100,5.14432385479915,11.738764141480935,12×,single_worker_timing,data/kasai/summary.csv:row 11
+e,Kasai-96,TEMPO-BP,0.0006875,100,0.43823385433061046,11.738764141480935,12×,single_worker_timing,data/kasai/summary.csv:row 12
+e,Coset-128,Relay-BP-5,0.004,100,0.707146393302828,4.371915100161089,4.4×,single decoder API,data/coset128/timing.csv:row 11
+e,Coset-128,TEMPO-BP,0.004,100,0.16174751272657886,4.371915100161089,4.4×,single decoder API,data/coset128/timing.csv:row 12
+e,Mitten-540,Relay-BP-5,0.001125,100,9.980403486269061,34.4035983524292,34×,single decoder API,data/mitten/timing.csv:row 11
+e,Mitten-540,TEMPO-BP,0.001125,100,0.2900976631580852,34.4035983524292,34×,single decoder API,data/mitten/timing.csv:row 12

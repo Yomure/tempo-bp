@@ -1,0 +1,9 @@
+name: quantum-decoders-rg
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - rust
+  - pip:
+      - -r requirements.txt

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["maturin>=1.5,<2"]
+build-backend = "maturin"
+
+[project]
+name = "tempo-bp"
+version = "0.1.0"
+description = "TEMPO-BP: tempered memory belief propagation for quantum LDPC codes"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+[project.optional-dependencies]
+stim = ["stim>=1.13"]
+test = ["pytest>=7", "stim>=1.13"]
+
+[tool.maturin]
+python-source = "python"
+module-name = "tempo_bp._core"
+manifest-path = "crates/tempo_bp_py/Cargo.toml"
+include = ["python/tempo_bp/profiles/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

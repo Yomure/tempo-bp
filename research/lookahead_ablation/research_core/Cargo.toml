@@ -1,0 +1,12 @@
+[workspace]
+resolver = "2"
+members = ["crates/tempo_bp", "crates/tempo_bp_py"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Research copy of TEMPO-BP with ablation switches (not the production core)"
+
+[profile.release]
+opt-level = 3

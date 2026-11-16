@@ -1,0 +1,1274 @@
+{
+  "schema": "sgam_qldpc_circuit_xmemory_design_v1",
+  "status": "design_only_not_launched",
+  "run_authorized": false,
+  "formal_authorized": false,
+  "old_campaigns_remain_paused": true,
+  "goal": "Transfer frozen BB SGAM and ensemble to two circuit-level X-memory codes under the BB protocol",
+  "codes": [
+    {
+      "id": "lp20",
+      "n": 1122,
+      "k": 148,
+      "distance_upper_bound": 20,
+      "rounds": 20,
+      "x_checks": 495,
+      "z_checks": 495,
+      "ancillas": 990,
+      "total_qubits": 2112,
+      "cnot_layers_per_round": 16,
+      "cnot_gates_per_round": 7920,
+      "x_detectors": 10395
+    },
+    {
+      "id": "kasai",
+      "n": 1152,
+      "k": 580,
+      "distance_upper_bound": 12,
+      "rounds": 12,
+      "x_checks": 288,
+      "z_checks": 288,
+      "ancillas": 576,
+      "total_qubits": 1728,
+      "cnot_layers_per_round": 24,
+      "cnot_gates_per_round": 6912,
+      "x_detectors": 3744
+    }
+  ],
+  "memory_basis": "X",
+  "xyz": false,
+  "noise": {
+    "model": "BB uniform_circuit",
+    "function": "relay_bp.stim.noise.insert_uniform_academic_circuit_noise",
+    "p_definition": "probability per specified circuit operation/location",
+    "idle": true,
+    "final_data_measurement_noisy": false,
+    "extra_phenomenological_noise": false,
+    "explicit_data_qubits": true
+  },
+  "schedule": {
+    "type": "separate X then Z bipartite edge coloration",
+    "algorithm": "deterministic Delta-regular completion and repeated perfect matching decomposition",
+    "node_order": "original H row and data-column indices",
+    "random_seed": 0,
+    "ticks": "one tick after each preparation stage, each CNOT color and each ancilla measurement stage",
+    "transport_noise": false,
+    "flags": false,
+    "circuit_distance_certified": false
+  },
+  "core": {
+    "path": "external-archive/releases/76b59d01ec16",
+    "head": "823d2403f19148e81a9ea8468439697104b06b9c",
+    "extension_sha256": "c089522ab008bbbe4b4c2033f4a7a05f66449e34a3cff022afa08c5ea586f83d"
+  },
+  "core_mutation": false,
+  "thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "RAYON_NUM_THREADS": "1"
+  },
+  "workers": {
+    "accuracy_max": 16,
+    "timing": 1,
+    "reserve_bytes": 42949672960
+  },
+  "arms": [
+    {
+      "id": "BP",
+      "kind": "standalone",
+      "kwargs": {
+        "total_iter": 10000,
+        "pre_iter": 0,
+        "alpha": 1.0,
+        "seed": 0,
+        "family": "bp"
+      },
+      "cap": 10000
+    },
+    {
+      "id": "Mem",
+      "kind": "standalone",
+      "kwargs": {
+        "total_iter": 10000,
+        "pre_iter": 0,
+        "alpha": 1.0,
+        "seed": 0,
+        "family": "mem",
+        "gamma0": 0.15
+      },
+      "cap": 10000
+    },
+    {
+      "id": "DMem",
+      "kind": "standalone",
+      "kwargs": {
+        "total_iter": 10000,
+        "pre_iter": 0,
+        "alpha": 1.0,
+        "seed": 0,
+        "family": "dmem",
+        "adaptive_gamma_initial_gamma_min": -0.22628432386414646,
+        "adaptive_gamma_initial_gamma_max": 0.6216020925981884,
+        "adaptive_gamma_gamma_min": -0.22628432386414646,
+        "adaptive_gamma_gamma_max": 0.6216020925981884
+      },
+      "cap": 10000
+    },
+    {
+      "id": "DMem-warm",
+      "kind": "relay",
+      "kwargs": {
+        "alpha": 1.0,
+        "gamma0": 0.15,
+        "pre_iter": 80,
+        "num_sets": 1,
+        "set_max_iter": 9920,
+        "gamma_dist_interval": [
+          -0.22628432386414646,
+          0.6216020925981884
+        ],
+        "stop_nconv": 1,
+        "stopping_criterion": "nconv",
+        "seed": 0
+      },
+      "cap": 10000
+    },
+    {
+      "id": "BP_OSD",
+      "kind": "bp_osd",
+      "kwargs": {},
+      "cap": 80,
+      "adapter": "relay_bp.ablation_bposd.BposdReferenceDecoder",
+      "requested": {
+        "max_bp_iters": 80,
+        "bp_method": "minimum_sum",
+        "osd_method": "osd_cs",
+        "osd_order": 10
+      },
+      "effective": {
+        "ms_scaling_factor": 1.0,
+        "schedule": "parallel",
+        "omp_thread_count": 1
+      },
+      "dependencies": {
+        "stimbposd": "0.2.0",
+        "ldpc": "2.4.1"
+      }
+    },
+    {
+      "id": "SGAM",
+      "kind": "standalone",
+      "kwargs": {
+        "family": "sgam",
+        "total_iter": 10000,
+        "pre_iter": 0,
+        "alpha": 1.0,
+        "seed": 0,
+        "adaptive_gamma_beta": 0.8013811466186258,
+        "adaptive_gamma_confidence_temperature": 2.944584622314502,
+        "adaptive_gamma_denominator_delta": 0.0001,
+        "adaptive_gamma_gamma_max": 0.8615232348902699,
+        "adaptive_gamma_gamma_min": -0.08357692248615148,
+        "adaptive_gamma_initial_gamma_max": 0.3512685975278257,
+        "adaptive_gamma_initial_gamma_min": 0.24417828626227486,
+        "adaptive_gamma_kappa0": 0.648176415108063,
+        "adaptive_gamma_target_temperature": 2.1141892046044597,
+        "adaptive_gamma_zeta": 0.042823093053742434,
+        "adaptive_gamma_update_interval": 4
+      },
+      "cap": 10000,
+      "parent_profile": "sgam-bb144-x-p004-20261027-r01-p0-k4-b3080"
+    },
+    {
+      "id": "Relay",
+      "kind": "relay",
+      "kwargs": {
+        "alpha": 1.0,
+        "gamma0": 0.15,
+        "pre_iter": 80,
+        "num_sets": 300,
+        "set_max_iter": 60,
+        "gamma_dist_interval": [
+          -0.22628432386414646,
+          0.6216020925981884
+        ],
+        "stop_nconv": 5,
+        "stopping_criterion": "nconv",
+        "seed": 0
+      },
+      "cap": 18080
+    }
+  ],
+  "control": {
+    "id": "SGAM-off",
+    "kind": "standalone",
+    "kwargs": {
+      "family": "dmem",
+      "total_iter": 10000,
+      "pre_iter": 0,
+      "alpha": 1.0,
+      "seed": 0,
+      "adaptive_gamma_beta": 0.8013811466186258,
+      "adaptive_gamma_confidence_temperature": 2.944584622314502,
+      "adaptive_gamma_denominator_delta": 0.0001,
+      "adaptive_gamma_gamma_max": 0.3512685975278257,
+      "adaptive_gamma_gamma_min": 0.24417828626227486,
+      "adaptive_gamma_initial_gamma_max": 0.3512685975278257,
+      "adaptive_gamma_initial_gamma_min": 0.24417828626227486,
+      "adaptive_gamma_kappa0": 0.648176415108063,
+      "adaptive_gamma_target_temperature": 2.1141892046044597,
+      "adaptive_gamma_zeta": 0.042823093053742434,
+      "adaptive_gamma_update_interval": 4
+    },
+    "cap": 10000
+  },
+  "ensemble": {
+    "id": "SGAM-ensemble",
+    "selector": "minprior",
+    "members": [
+      {
+        "id": "M01",
+        "parent_id": "848f9c3b2717b51cfa616de599d3ce8d06591551d77fedf0f199d4776994cec0",
+        "parent_record": {
+          "K": 4,
+          "basis": "X",
+          "family": "SGAM",
+          "id": "848f9c3b2717b51cfa616de599d3ce8d06591551d77fedf0f199d4776994cec0",
+          "main_cap": 3080,
+          "n": 144,
+          "p": 0.004,
+          "parameters": {
+            "alpha": 1.0,
+            "beta": 0.8013811466186258,
+            "confidence_temperature": 2.944584622314502,
+            "denominator_delta": 0.0001,
+            "gamma_max": 0.8615232348902699,
+            "gamma_min": -0.08357692248615148,
+            "initial_gamma_max": 0.3512685975278257,
+            "initial_gamma_min": 0.24417828626227486,
+            "kappa0": 0.648176415108063,
+            "seed": 0,
+            "target_temperature": 2.1141892046044597,
+            "zeta": 0.042823093053742434
+          },
+          "parent": {
+            "id": "32142cb0ff28d9e3e699e4def8807804256cb37ff3c06d808be2f3a93a07ffa6",
+            "manifest_path": "external-archive/setup/completed-pool-20261027-v1/training-manifest.json",
+            "manifest_sha256": "23a400ad7ed7ae494d7c514c6cfa63c3b3c0c380d056a8c0fe550f19c05d34e6"
+          },
+          "plan_sha256": "ef089f1082a44be86b5bd06649b279d94238e8cbce61d8a1474c59846db2398b",
+          "pre_iter": 0,
+          "prepass": "none",
+          "purpose": "joint_search",
+          "rounds": 12,
+          "sample_role": "structure_member_selection",
+          "schema_version": 1,
+          "stop": "first_valid_in_prepass_or_main",
+          "total_cap": 3080
+        },
+        "kwargs": {
+          "family": "sgam",
+          "total_iter": 1205,
+          "pre_iter": 0,
+          "alpha": 1.0,
+          "seed": 0,
+          "adaptive_gamma_update_interval": 4,
+          "adaptive_gamma_beta": 0.8013811466186258,
+          "adaptive_gamma_confidence_temperature": 2.944584622314502,
+          "adaptive_gamma_denominator_delta": 0.0001,
+          "adaptive_gamma_gamma_max": 0.8615232348902699,
+          "adaptive_gamma_gamma_min": -0.08357692248615148,
+          "adaptive_gamma_initial_gamma_max": 0.3512685975278257,
+          "adaptive_gamma_initial_gamma_min": 0.24417828626227486,
+          "adaptive_gamma_kappa0": 0.648176415108063,
+          "adaptive_gamma_target_temperature": 2.1141892046044597,
+          "adaptive_gamma_zeta": 0.042823093053742434
+        },
+        "cap": 1205
+      },
+      {
+        "id": "M02",
+        "parent_id": "66fe85ccdf9501adc1d930e9bd97d772c36b7770c0e2326f855c9519c1f533b5",
+        "parent_record": {
+          "K": 8,
+          "basis": "X",
+          "family": "SGAM",
+          "id": "66fe85ccdf9501adc1d930e9bd97d772c36b7770c0e2326f855c9519c1f533b5",
+          "main_cap": 3080,
+          "n": 144,
+          "p": 0.004,
+          "parameters": {
+            "alpha": 1.0,
+            "beta": 0.5741480248837199,
+            "confidence_temperature": 3.0462548044438127,
+            "denominator_delta": 0.0001,
+            "gamma_max": 1.2225228085277307,
+            "gamma_min": -0.0392616090504104,
+            "initial_gamma_max": 0.3621653315821515,
+            "initial_gamma_min": 0.1594990335553819,
+            "kappa0": 0.5170101260722276,
+            "seed": 0,
+            "target_temperature": 3.1902351107815727,
+            "zeta": 0.04959492291361228
+          },
+          "parent": {
+            "id": "78c2717602569d68d9735e259d9174ea461e9774b2d2b5fdd428b148e2d92496",
+            "manifest_path": "external-archive/setup/completed-pool-20261027-v1/training-manifest.json",
+            "manifest_sha256": "23a400ad7ed7ae494d7c514c6cfa63c3b3c0c380d056a8c0fe550f19c05d34e6"
+          },
+          "plan_sha256": "ef089f1082a44be86b5bd06649b279d94238e8cbce61d8a1474c59846db2398b",
+          "pre_iter": 0,
+          "prepass": "none",
+          "purpose": "joint_search",
+          "rounds": 12,
+          "sample_role": "structure_member_selection",
+          "schema_version": 1,
+          "stop": "first_valid_in_prepass_or_main",
+          "total_cap": 3080
+        },
+        "kwargs": {
+          "family": "sgam",
+          "total_iter": 1205,
+          "pre_iter": 0,
+          "alpha": 1.0,
+          "seed": 0,
+          "adaptive_gamma_update_interval": 8,
+          "adaptive_gamma_beta": 0.5741480248837199,
+          "adaptive_gamma_confidence_temperature": 3.0462548044438127,
+          "adaptive_gamma_denominator_delta": 0.0001,
+          "adaptive_gamma_gamma_max": 1.2225228085277307,
+          "adaptive_gamma_gamma_min": -0.0392616090504104,
+          "adaptive_gamma_initial_gamma_max": 0.3621653315821515,
+          "adaptive_gamma_initial_gamma_min": 0.1594990335553819,
+          "adaptive_gamma_kappa0": 0.5170101260722276,
+          "adaptive_gamma_target_temperature": 3.1902351107815727,
+          "adaptive_gamma_zeta": 0.04959492291361228
+        },
+        "cap": 1205
+      },
+      {
+        "id": "M03",
+        "parent_id": "836c4772484a2a7081a57285c3f711d441be47624fd75543da7c8f83733d8bad",
+        "parent_record": {
+          "K": 4,
+          "basis": "X",
+          "family": "SGAM",
+          "id": "836c4772484a2a7081a57285c3f711d441be47624fd75543da7c8f83733d8bad",
+          "main_cap": 3080,
+          "n": 144,
+          "p": 0.004,
+          "parameters": {
+            "alpha": 1.0,
+            "beta": 0.8433912670694166,
+            "confidence_temperature": 2.5265705772520106,
+            "denominator_delta": 0.0001,
+            "gamma_max": 1.0264676799626693,
+            "gamma_min": -0.10557762258667627,
+            "initial_gamma_max": 0.29449399111077246,
+            "initial_gamma_min": 0.2767081671769632,
+            "kappa0": 0.6276435778542819,
+            "seed": 0,
+            "target_temperature": 1.6778769744017707,
+            "zeta": 0.059216620572478146
+          },
+          "parent": {
+            "id": "d74c4b0665ec6c1c5e1a64fb6bc724cd5492ae85149bbca09ab7faf71c79a786",
+            "manifest_path": "external-archive/setup/completed-pool-20261027-v1/training-manifest.json",
+            "manifest_sha256": "23a400ad7ed7ae494d7c514c6cfa63c3b3c0c380d056a8c0fe550f19c05d34e6"
+          },
+          "plan_sha256": "ef089f1082a44be86b5bd06649b279d94238e8cbce61d8a1474c59846db2398b",
+          "pre_iter": 0,
+          "prepass": "none",
+          "purpose": "joint_search",
+          "rounds": 12,
+          "sample_role": "structure_member_selection",
+          "schema_version": 1,
+          "stop": "first_valid_in_prepass_or_main",
+          "total_cap": 3080
+        },
+        "kwargs": {
+          "family": "sgam",
+          "total_iter": 1205,
+          "pre_iter": 0,
+          "alpha": 1.0,
+          "seed": 0,
+          "adaptive_gamma_update_interval": 4,
+          "adaptive_gamma_beta": 0.8433912670694166,
+          "adaptive_gamma_confidence_temperature": 2.5265705772520106,
+          "adaptive_gamma_denominator_delta": 0.0001,
+          "adaptive_gamma_gamma_max": 1.0264676799626693,
+          "adaptive_gamma_gamma_min": -0.10557762258667627,
+          "adaptive_gamma_initial_gamma_max": 0.29449399111077246,
+          "adaptive_gamma_initial_gamma_min": 0.2767081671769632,
+          "adaptive_gamma_kappa0": 0.6276435778542819,
+          "adaptive_gamma_target_temperature": 1.6778769744017707,
+          "adaptive_gamma_zeta": 0.059216620572478146
+        },
+        "cap": 1205
+      },
+      {
+        "id": "M04",
+        "parent_id": "5064cd8b32f7017b358b96ef2977c44428a8b4da1c22f89629b157028d4ec6ae",
+        "parent_record": {
+          "K": 4,
+          "basis": "X",
+          "family": "SGAM",
+          "id": "5064cd8b32f7017b358b96ef2977c44428a8b4da1c22f89629b157028d4ec6ae",
+          "main_cap": 3080,
+          "n": 144,
+          "p": 0.004,
+          "parameters": {
+            "alpha": 1.0,
+            "beta": 0.8568236931311521,
+            "confidence_temperature": 2.681539001415428,
+            "denominator_delta": 0.0001,
+            "gamma_max": 1.0081431653783632,
+            "gamma_min": -0.10314339566061335,
+            "initial_gamma_max": 0.3098636678405235,
+            "initial_gamma_min": 0.2869643147296222,
+            "kappa0": 0.6361995995188798,
+            "seed": 0,
+            "target_temperature": 2.072907228460699,
+            "zeta": 0.058547026782354614
+          },
+          "parent": {
+            "id": "5a2e1ca54236c7f46a8fa0e6390e6fe5335c886b945187c58b8c7200edb30f7d",
+            "manifest_path": "external-archive/setup/completed-pool-20261027-v1/training-manifest.json",
+            "manifest_sha256": "23a400ad7ed7ae494d7c514c6cfa63c3b3c0c380d056a8c0fe550f19c05d34e6"
+          },
+          "plan_sha256": "ef089f1082a44be86b5bd06649b279d94238e8cbce61d8a1474c59846db2398b",
+          "pre_iter": 0,
+          "prepass": "none",
+          "purpose": "joint_search",
+          "rounds": 12,
+          "sample_role": "structure_member_selection",
+          "schema_version": 1,
+          "stop": "first_valid_in_prepass_or_main",
+          "total_cap": 3080
+        },
+        "kwargs": {
+          "family": "sgam",
+          "total_iter": 1205,
+          "pre_iter": 0,
+          "alpha": 1.0,
+          "seed": 0,
+          "adaptive_gamma_update_interval": 4,
+          "adaptive_gamma_beta": 0.8568236931311521,
+          "adaptive_gamma_confidence_temperature": 2.681539001415428,
+          "adaptive_gamma_denominator_delta": 0.0001,
+          "adaptive_gamma_gamma_max": 1.0081431653783632,
+          "adaptive_gamma_gamma_min": -0.10314339566061335,
+          "adaptive_gamma_initial_gamma_max": 0.3098636678405235,
+          "adaptive_gamma_initial_gamma_min": 0.2869643147296222,
+          "adaptive_gamma_kappa0": 0.6361995995188798,
+          "adaptive_gamma_target_temperature": 2.072907228460699,
+          "adaptive_gamma_zeta": 0.058547026782354614
+        },
+        "cap": 1205
+      },
+      {
+        "id": "M05",
+        "parent_id": "5693a76adf59bf817d2d26e4382605f809a43fbba3a44911223dad85ea4d026a",
+        "parent_record": {
+          "K": 4,
+          "basis": "X",
+          "family": "SGAM",
+          "id": "5693a76adf59bf817d2d26e4382605f809a43fbba3a44911223dad85ea4d026a",
+          "main_cap": 3080,
+          "n": 144,
+          "p": 0.004,
+          "parameters": {
+            "alpha": 1.0,
+            "beta": 0.8454797457767587,
+            "confidence_temperature": 2.491945167963748,
+            "denominator_delta": 0.0001,
+            "gamma_max": 0.967005199693432,
+            "gamma_min": -0.09162092084011643,
+            "initial_gamma_max": 0.3207668385495585,
+            "initial_gamma_min": 0.060101119132114814,
+            "kappa0": 0.6305192459389302,
+            "seed": 0,
+            "target_temperature": 1.708616565319766,
+            "zeta": 0.03809863254641507
+          },
+          "parent": {
+            "id": "eaaed0ff8b7cd8cf5a0dbe792bab9b8fae23c15ebe82351e6e2f5157e0a33d50",
+            "manifest_path": "external-archive/setup/completed-pool-20261027-v1/training-manifest.json",
+            "manifest_sha256": "23a400ad7ed7ae494d7c514c6cfa63c3b3c0c380d056a8c0fe550f19c05d34e6"
+          },
+          "plan_sha256": "ef089f1082a44be86b5bd06649b279d94238e8cbce61d8a1474c59846db2398b",
+          "pre_iter": 0,
+          "prepass": "none",
+          "purpose": "joint_search",
+          "rounds": 12,
+          "sample_role": "structure_member_selection",
+          "schema_version": 1,
+          "stop": "first_valid_in_prepass_or_main",
+          "total_cap": 3080
+        },
+        "kwargs": {
+          "family": "sgam",
+          "total_iter": 1205,
+          "pre_iter": 0,
+          "alpha": 1.0,
+          "seed": 0,
+          "adaptive_gamma_update_interval": 4,
+          "adaptive_gamma_beta": 0.8454797457767587,
+          "adaptive_gamma_confidence_temperature": 2.491945167963748,
+          "adaptive_gamma_denominator_delta": 0.0001,
+          "adaptive_gamma_gamma_max": 0.967005199693432,
+          "adaptive_gamma_gamma_min": -0.09162092084011643,
+          "adaptive_gamma_initial_gamma_max": 0.3207668385495585,
+          "adaptive_gamma_initial_gamma_min": 0.060101119132114814,
+          "adaptive_gamma_kappa0": 0.6305192459389302,
+          "adaptive_gamma_target_temperature": 1.708616565319766,
+          "adaptive_gamma_zeta": 0.03809863254641507
+        },
+        "cap": 1205
+      },
+      {
+        "id": "M06",
+        "parent_id": "b1163db377582559146ebb2d2e5968baae95ec4ead13be4eed12d53394b3048c",
+        "parent_record": {
+          "K": 4,
+          "basis": "X",
+          "family": "SGAM",
+          "id": "b1163db377582559146ebb2d2e5968baae95ec4ead13be4eed12d53394b3048c",
+          "main_cap": 3080,
+          "n": 144,
+          "p": 0.004,
+          "parameters": {
+            "alpha": 1.0,
+            "beta": 0.8277535455711612,
+            "confidence_temperature": 2.90199505322187,
+            "denominator_delta": 0.0001,
+            "gamma_max": 0.9703580906000114,
+            "gamma_min": -0.030847622089549165,
+            "initial_gamma_max": 0.37094140283830307,
+            "initial_gamma_min": 0.3120078740312982,
+            "kappa0": 0.5992427961517647,
+            "seed": 0,
+            "target_temperature": 2.0157859780657725,
+            "zeta": 0.051696488552194185
+          },
+          "parent": {
+            "id": "65b0d0b2747bfc21b105a643b84f78cf38b402b261fb55b7fa1b31eb8163cc54",
+            "manifest_path": "external-archive/setup/completed-pool-20261027-v1/training-manifest.json",
+            "manifest_sha256": "23a400ad7ed7ae494d7c514c6cfa63c3b3c0c380d056a8c0fe550f19c05d34e6"
+          },
+          "plan_sha256": "ef089f1082a44be86b5bd06649b279d94238e8cbce61d8a1474c59846db2398b",
+          "pre_iter": 0,
+          "prepass": "none",
+          "purpose": "joint_search",
+          "rounds": 12,
+          "sample_role": "structure_member_selection",
+          "schema_version": 1,
+          "stop": "first_valid_in_prepass_or_main",
+          "total_cap": 3080
+        },
+        "kwargs": {
+          "family": "sgam",
+          "total_iter": 1205,
+          "pre_iter": 0,
+          "alpha": 1.0,
+          "seed": 0,
+          "adaptive_gamma_update_interval": 4,
+          "adaptive_gamma_beta": 0.8277535455711612,
+          "adaptive_gamma_confidence_temperature": 2.90199505322187,
+          "adaptive_gamma_denominator_delta": 0.0001,
+          "adaptive_gamma_gamma_max": 0.9703580906000114,
+          "adaptive_gamma_gamma_min": -0.030847622089549165,
+          "adaptive_gamma_initial_gamma_max": 0.37094140283830307,
+          "adaptive_gamma_initial_gamma_min": 0.3120078740312982,
+          "adaptive_gamma_kappa0": 0.5992427961517647,
+          "adaptive_gamma_target_temperature": 2.0157859780657725,
+          "adaptive_gamma_zeta": 0.051696488552194185
+        },
+        "cap": 1205
+      },
+      {
+        "id": "M07",
+        "parent_id": "4e2163a37d4c38c192af6053bace380c507270d72978ed850cecfdbae7e55305",
+        "parent_record": {
+          "K": 8,
+          "basis": "X",
+          "family": "SGAM",
+          "id": "4e2163a37d4c38c192af6053bace380c507270d72978ed850cecfdbae7e55305",
+          "main_cap": 3080,
+          "n": 144,
+          "p": 0.004,
+          "parameters": {
+            "alpha": 1.0,
+            "beta": 0.5540039182480141,
+            "confidence_temperature": 3.797408571984839,
+            "denominator_delta": 0.0001,
+            "gamma_max": 1.187323590059294,
+            "gamma_min": -0.049456258628160436,
+            "initial_gamma_max": 0.4011002912594959,
+            "initial_gamma_min": -0.0018153056459910208,
+            "kappa0": 0.5286367127410879,
+            "seed": 0,
+            "target_temperature": 4.387961273741835,
+            "zeta": 0.04225906203783651
+          },
+          "parent": {
+            "id": "ebea652eaca9a19681f9d6c75ffcfb23f7591464eaaa2128ea523d9d205722d9",
+            "manifest_path": "external-archive/setup/completed-pool-20261027-v1/training-manifest.json",
+            "manifest_sha256": "23a400ad7ed7ae494d7c514c6cfa63c3b3c0c380d056a8c0fe550f19c05d34e6"
+          },
+          "plan_sha256": "ef089f1082a44be86b5bd06649b279d94238e8cbce61d8a1474c59846db2398b",
+          "pre_iter": 0,
+          "prepass": "none",
+          "purpose": "joint_search",
+          "rounds": 12,
+          "sample_role": "structure_member_selection",
+          "schema_version": 1,
+          "stop": "first_valid_in_prepass_or_main",
+          "total_cap": 3080
+        },
+        "kwargs": {
+          "family": "sgam",
+          "total_iter": 1205,
+          "pre_iter": 0,
+          "alpha": 1.0,
+          "seed": 0,
+          "adaptive_gamma_update_interval": 8,
+          "adaptive_gamma_beta": 0.5540039182480141,
+          "adaptive_gamma_confidence_temperature": 3.797408571984839,
+          "adaptive_gamma_denominator_delta": 0.0001,
+          "adaptive_gamma_gamma_max": 1.187323590059294,
+          "adaptive_gamma_gamma_min": -0.049456258628160436,
+          "adaptive_gamma_initial_gamma_max": 0.4011002912594959,
+          "adaptive_gamma_initial_gamma_min": -0.0018153056459910208,
+          "adaptive_gamma_kappa0": 0.5286367127410879,
+          "adaptive_gamma_target_temperature": 4.387961273741835,
+          "adaptive_gamma_zeta": 0.04225906203783651
+        },
+        "cap": 1205
+      },
+      {
+        "id": "M08",
+        "parent_id": "469a68957f91d8ce75b002a535d97a2b5dc79a1cba8b0526794e4e8eb60dc5db",
+        "parent_record": {
+          "K": 8,
+          "basis": "X",
+          "family": "SGAM",
+          "id": "469a68957f91d8ce75b002a535d97a2b5dc79a1cba8b0526794e4e8eb60dc5db",
+          "main_cap": 3080,
+          "n": 144,
+          "p": 0.004,
+          "parameters": {
+            "alpha": 1.0,
+            "beta": 0.624351020823532,
+            "confidence_temperature": 1.6076685172881078,
+            "denominator_delta": 0.0001,
+            "gamma_max": 0.8991044775936724,
+            "gamma_min": -0.07944118457998164,
+            "initial_gamma_max": 0.2425382523040938,
+            "initial_gamma_min": 0.05709474782555582,
+            "kappa0": 0.5213610307922101,
+            "seed": 0,
+            "target_temperature": 3.4320557099342586,
+            "zeta": 0.06854668676694677
+          },
+          "parent": {
+            "id": "229755cc38f6ebaf9be25b6821c6e778dffd382b5d5495032bd993fbcea100af",
+            "manifest_path": "external-archive/setup/completed-pool-20261027-v1/training-manifest.json",
+            "manifest_sha256": "23a400ad7ed7ae494d7c514c6cfa63c3b3c0c380d056a8c0fe550f19c05d34e6"
+          },
+          "plan_sha256": "ef089f1082a44be86b5bd06649b279d94238e8cbce61d8a1474c59846db2398b",
+          "pre_iter": 0,
+          "prepass": "none",
+          "purpose": "joint_search",
+          "rounds": 12,
+          "sample_role": "structure_member_selection",
+          "schema_version": 1,
+          "stop": "first_valid_in_prepass_or_main",
+          "total_cap": 3080
+        },
+        "kwargs": {
+          "family": "sgam",
+          "total_iter": 1205,
+          "pre_iter": 0,
+          "alpha": 1.0,
+          "seed": 0,
+          "adaptive_gamma_update_interval": 8,
+          "adaptive_gamma_beta": 0.624351020823532,
+          "adaptive_gamma_confidence_temperature": 1.6076685172881078,
+          "adaptive_gamma_denominator_delta": 0.0001,
+          "adaptive_gamma_gamma_max": 0.8991044775936724,
+          "adaptive_gamma_gamma_min": -0.07944118457998164,
+          "adaptive_gamma_initial_gamma_max": 0.2425382523040938,
+          "adaptive_gamma_initial_gamma_min": 0.05709474782555582,
+          "adaptive_gamma_kappa0": 0.5213610307922101,
+          "adaptive_gamma_target_temperature": 3.4320557099342586,
+          "adaptive_gamma_zeta": 0.06854668676694677
+        },
+        "cap": 1205
+      },
+      {
+        "id": "M09",
+        "parent_id": "7641cc956c2508e24b202fb1b2bc5ac74eafedf78c5510606912df53301372e2",
+        "parent_record": {
+          "K": 4,
+          "basis": "X",
+          "family": "SGAM",
+          "id": "7641cc956c2508e24b202fb1b2bc5ac74eafedf78c5510606912df53301372e2",
+          "main_cap": 3080,
+          "n": 144,
+          "p": 0.004,
+          "parameters": {
+            "alpha": 1.0,
+            "beta": 0.8923717549809489,
+            "confidence_temperature": 2.344936375948553,
+            "denominator_delta": 0.0001,
+            "gamma_max": 1.0339931817587424,
+            "gamma_min": -0.11164627884943502,
+            "initial_gamma_max": 0.390240023689709,
+            "initial_gamma_min": 0.22294845502010519,
+            "kappa0": 0.6150661708895634,
+            "seed": 0,
+            "target_temperature": 1.3289432090476734,
+            "zeta": 0.06635021323000398
+          },
+          "parent": {
+            "id": "24c177d326e3f15eda2150f0a3c67d0d3b95c6869fd0c5241f5cab8102bed86c",
+            "manifest_path": "external-archive/setup/completed-pool-20261027-v1/training-manifest.json",
+            "manifest_sha256": "23a400ad7ed7ae494d7c514c6cfa63c3b3c0c380d056a8c0fe550f19c05d34e6"
+          },
+          "plan_sha256": "ef089f1082a44be86b5bd06649b279d94238e8cbce61d8a1474c59846db2398b",
+          "pre_iter": 0,
+          "prepass": "none",
+          "purpose": "joint_search",
+          "rounds": 12,
+          "sample_role": "structure_member_selection",
+          "schema_version": 1,
+          "stop": "first_valid_in_prepass_or_main",
+          "total_cap": 3080
+        },
+        "kwargs": {
+          "family": "sgam",
+          "total_iter": 1205,
+          "pre_iter": 0,
+          "alpha": 1.0,
+          "seed": 0,
+          "adaptive_gamma_update_interval": 4,
+          "adaptive_gamma_beta": 0.8923717549809489,
+          "adaptive_gamma_confidence_temperature": 2.344936375948553,
+          "adaptive_gamma_denominator_delta": 0.0001,
+          "adaptive_gamma_gamma_max": 1.0339931817587424,
+          "adaptive_gamma_gamma_min": -0.11164627884943502,
+          "adaptive_gamma_initial_gamma_max": 0.390240023689709,
+          "adaptive_gamma_initial_gamma_min": 0.22294845502010519,
+          "adaptive_gamma_kappa0": 0.6150661708895634,
+          "adaptive_gamma_target_temperature": 1.3289432090476734,
+          "adaptive_gamma_zeta": 0.06635021323000398
+        },
+        "cap": 1205
+      },
+      {
+        "id": "M10",
+        "parent_id": "d8c6ce9e2f90f4b0e7184ddc8ad921dc8e4898e1448c00fcb5ba4d6b4bc13fc4",
+        "parent_record": {
+          "K": 8,
+          "basis": "X",
+          "family": "SGAM",
+          "id": "d8c6ce9e2f90f4b0e7184ddc8ad921dc8e4898e1448c00fcb5ba4d6b4bc13fc4",
+          "main_cap": 3080,
+          "n": 144,
+          "p": 0.004,
+          "parameters": {
+            "alpha": 1.0,
+            "beta": 0.6088571437412824,
+            "confidence_temperature": 2.3533136081540205,
+            "denominator_delta": 0.0001,
+            "gamma_max": 1.2998324422782166,
+            "gamma_min": -0.0662062229017802,
+            "initial_gamma_max": 0.4359978310347357,
+            "initial_gamma_min": 0.0477228421069751,
+            "kappa0": 0.5677642075351538,
+            "seed": 0,
+            "target_temperature": 3.0168669145348748,
+            "zeta": 0.04403618457832607
+          },
+          "parent": {
+            "id": "7d34e596553802fd0afc6370ade2d5172a807291ec602747feba05cdac03d5de",
+            "manifest_path": "external-archive/setup/completed-pool-20261027-v1/training-manifest.json",
+            "manifest_sha256": "23a400ad7ed7ae494d7c514c6cfa63c3b3c0c380d056a8c0fe550f19c05d34e6"
+          },
+          "plan_sha256": "ef089f1082a44be86b5bd06649b279d94238e8cbce61d8a1474c59846db2398b",
+          "pre_iter": 0,
+          "prepass": "none",
+          "purpose": "joint_search",
+          "rounds": 12,
+          "sample_role": "structure_member_selection",
+          "schema_version": 1,
+          "stop": "first_valid_in_prepass_or_main",
+          "total_cap": 3080
+        },
+        "kwargs": {
+          "family": "sgam",
+          "total_iter": 1205,
+          "pre_iter": 0,
+          "alpha": 1.0,
+          "seed": 0,
+          "adaptive_gamma_update_interval": 8,
+          "adaptive_gamma_beta": 0.6088571437412824,
+          "adaptive_gamma_confidence_temperature": 2.3533136081540205,
+          "adaptive_gamma_denominator_delta": 0.0001,
+          "adaptive_gamma_gamma_max": 1.2998324422782166,
+          "adaptive_gamma_gamma_min": -0.0662062229017802,
+          "adaptive_gamma_initial_gamma_max": 0.4359978310347357,
+          "adaptive_gamma_initial_gamma_min": 0.0477228421069751,
+          "adaptive_gamma_kappa0": 0.5677642075351538,
+          "adaptive_gamma_target_temperature": 3.0168669145348748,
+          "adaptive_gamma_zeta": 0.04403618457832607
+        },
+        "cap": 1205
+      },
+      {
+        "id": "M11",
+        "parent_id": "352930d291d64d4fd83495af2ebb455676c297011ed4d51300180171aa7a7c80",
+        "parent_record": {
+          "K": 8,
+          "basis": "X",
+          "family": "SGAM",
+          "id": "352930d291d64d4fd83495af2ebb455676c297011ed4d51300180171aa7a7c80",
+          "main_cap": 3080,
+          "n": 144,
+          "p": 0.004,
+          "parameters": {
+            "alpha": 1.0,
+            "beta": 0.5964389359226564,
+            "confidence_temperature": 1.743840280611424,
+            "denominator_delta": 0.0001,
+            "gamma_max": 0.8231350278218698,
+            "gamma_min": -0.08361137023077936,
+            "initial_gamma_max": 0.2593614265220502,
+            "initial_gamma_min": 0.1488712354354169,
+            "kappa0": 0.5212714108794699,
+            "seed": 0,
+            "target_temperature": 3.053269127474361,
+            "zeta": 0.07472011633580711
+          },
+          "parent": {
+            "id": "cc747ffdb4d0ae4e66fe3134747d0b5cef91275075c227f0440802e64a6ea374",
+            "manifest_path": "external-archive/setup/completed-pool-20261027-v1/training-manifest.json",
+            "manifest_sha256": "23a400ad7ed7ae494d7c514c6cfa63c3b3c0c380d056a8c0fe550f19c05d34e6"
+          },
+          "plan_sha256": "ef089f1082a44be86b5bd06649b279d94238e8cbce61d8a1474c59846db2398b",
+          "pre_iter": 0,
+          "prepass": "none",
+          "purpose": "joint_search",
+          "rounds": 12,
+          "sample_role": "structure_member_selection",
+          "schema_version": 1,
+          "stop": "first_valid_in_prepass_or_main",
+          "total_cap": 3080
+        },
+        "kwargs": {
+          "family": "sgam",
+          "total_iter": 1205,
+          "pre_iter": 0,
+          "alpha": 1.0,
+          "seed": 0,
+          "adaptive_gamma_update_interval": 8,
+          "adaptive_gamma_beta": 0.5964389359226564,
+          "adaptive_gamma_confidence_temperature": 1.743840280611424,
+          "adaptive_gamma_denominator_delta": 0.0001,
+          "adaptive_gamma_gamma_max": 0.8231350278218698,
+          "adaptive_gamma_gamma_min": -0.08361137023077936,
+          "adaptive_gamma_initial_gamma_max": 0.2593614265220502,
+          "adaptive_gamma_initial_gamma_min": 0.1488712354354169,
+          "adaptive_gamma_kappa0": 0.5212714108794699,
+          "adaptive_gamma_target_temperature": 3.053269127474361,
+          "adaptive_gamma_zeta": 0.07472011633580711
+        },
+        "cap": 1205
+      },
+      {
+        "id": "M12",
+        "parent_id": "c3997c5abb48f444dcefaff4cc13cc4e3c48cad90102edd17d931ef3a871e388",
+        "parent_record": {
+          "K": 4,
+          "basis": "X",
+          "family": "SGAM",
+          "id": "c3997c5abb48f444dcefaff4cc13cc4e3c48cad90102edd17d931ef3a871e388",
+          "main_cap": 3080,
+          "n": 144,
+          "p": 0.004,
+          "parameters": {
+            "alpha": 1.0,
+            "beta": 0.877760857941971,
+            "confidence_temperature": 2.605194950968504,
+            "denominator_delta": 0.0001,
+            "gamma_max": 1.0378318021285784,
+            "gamma_min": -0.10610822806347014,
+            "initial_gamma_max": 0.3113066290797675,
+            "initial_gamma_min": 0.29250551798450003,
+            "kappa0": 0.6148629556775846,
+            "seed": 0,
+            "target_temperature": 1.323437446993696,
+            "zeta": 0.058379349706022154
+          },
+          "parent": {
+            "id": "78e599e5be88511158cd19ddb5863251eab102c91ce413a00b87eed061bfeb3e",
+            "manifest_path": "external-archive/setup/completed-pool-20261027-v1/training-manifest.json",
+            "manifest_sha256": "23a400ad7ed7ae494d7c514c6cfa63c3b3c0c380d056a8c0fe550f19c05d34e6"
+          },
+          "plan_sha256": "ef089f1082a44be86b5bd06649b279d94238e8cbce61d8a1474c59846db2398b",
+          "pre_iter": 0,
+          "prepass": "none",
+          "purpose": "joint_search",
+          "rounds": 12,
+          "sample_role": "structure_member_selection",
+          "schema_version": 1,
+          "stop": "first_valid_in_prepass_or_main",
+          "total_cap": 3080
+        },
+        "kwargs": {
+          "family": "sgam",
+          "total_iter": 1205,
+          "pre_iter": 0,
+          "alpha": 1.0,
+          "seed": 0,
+          "adaptive_gamma_update_interval": 4,
+          "adaptive_gamma_beta": 0.877760857941971,
+          "adaptive_gamma_confidence_temperature": 2.605194950968504,
+          "adaptive_gamma_denominator_delta": 0.0001,
+          "adaptive_gamma_gamma_max": 1.0378318021285784,
+          "adaptive_gamma_gamma_min": -0.10610822806347014,
+          "adaptive_gamma_initial_gamma_max": 0.3113066290797675,
+          "adaptive_gamma_initial_gamma_min": 0.29250551798450003,
+          "adaptive_gamma_kappa0": 0.6148629556775846,
+          "adaptive_gamma_target_temperature": 1.323437446993696,
+          "adaptive_gamma_zeta": 0.058379349706022154
+        },
+        "cap": 1205
+      },
+      {
+        "id": "M13",
+        "parent_id": "16474d4deb445b4de4153b050ab49785c341a702c8fb782098af05424aff5858",
+        "parent_record": {
+          "K": 8,
+          "basis": "X",
+          "family": "SGAM",
+          "id": "16474d4deb445b4de4153b050ab49785c341a702c8fb782098af05424aff5858",
+          "main_cap": 3080,
+          "n": 144,
+          "p": 0.004,
+          "parameters": {
+            "alpha": 1.0,
+            "beta": 0.5806805675941755,
+            "confidence_temperature": 2.989513061018141,
+            "denominator_delta": 0.0001,
+            "gamma_max": 1.299175052153442,
+            "gamma_min": -0.039170319114919916,
+            "initial_gamma_max": 0.31592654283824195,
+            "initial_gamma_min": -0.035518377972662336,
+            "kappa0": 0.5323553693457128,
+            "seed": 0,
+            "target_temperature": 3.588071675839623,
+            "zeta": 0.051608787615329534
+          },
+          "parent": {
+            "id": "2b6c701b1d205b8e9e81cebfeaef71c54be00dac2e609885c01c2e67dadc0349",
+            "manifest_path": "external-archive/setup/completed-pool-20261027-v1/training-manifest.json",
+            "manifest_sha256": "23a400ad7ed7ae494d7c514c6cfa63c3b3c0c380d056a8c0fe550f19c05d34e6"
+          },
+          "plan_sha256": "ef089f1082a44be86b5bd06649b279d94238e8cbce61d8a1474c59846db2398b",
+          "pre_iter": 0,
+          "prepass": "none",
+          "purpose": "joint_search",
+          "rounds": 12,
+          "sample_role": "structure_member_selection",
+          "schema_version": 1,
+          "stop": "first_valid_in_prepass_or_main",
+          "total_cap": 3080
+        },
+        "kwargs": {
+          "family": "sgam",
+          "total_iter": 1205,
+          "pre_iter": 0,
+          "alpha": 1.0,
+          "seed": 0,
+          "adaptive_gamma_update_interval": 8,
+          "adaptive_gamma_beta": 0.5806805675941755,
+          "adaptive_gamma_confidence_temperature": 2.989513061018141,
+          "adaptive_gamma_denominator_delta": 0.0001,
+          "adaptive_gamma_gamma_max": 1.299175052153442,
+          "adaptive_gamma_gamma_min": -0.039170319114919916,
+          "adaptive_gamma_initial_gamma_max": 0.31592654283824195,
+          "adaptive_gamma_initial_gamma_min": -0.035518377972662336,
+          "adaptive_gamma_kappa0": 0.5323553693457128,
+          "adaptive_gamma_target_temperature": 3.588071675839623,
+          "adaptive_gamma_zeta": 0.051608787615329534
+        },
+        "cap": 1205
+      },
+      {
+        "id": "M14",
+        "parent_id": "2d951194f305d10ad6f541bc85ede2eb20934054f1ab1f3f68b8e812237005eb",
+        "parent_record": {
+          "K": 8,
+          "basis": "X",
+          "family": "SGAM",
+          "id": "2d951194f305d10ad6f541bc85ede2eb20934054f1ab1f3f68b8e812237005eb",
+          "main_cap": 3080,
+          "n": 144,
+          "p": 0.004,
+          "parameters": {
+            "alpha": 1.0,
+            "beta": 0.6453477666839809,
+            "confidence_temperature": 1.6049615130083554,
+            "denominator_delta": 0.0001,
+            "gamma_max": 0.7999056632200089,
+            "gamma_min": -0.053857965730373894,
+            "initial_gamma_max": 0.22859324069650372,
+            "initial_gamma_min": 0.18469857708296905,
+            "kappa0": 0.5563488536760093,
+            "seed": 0,
+            "target_temperature": 2.7697983300214477,
+            "zeta": 0.05111764623206813
+          },
+          "parent": {
+            "id": "8cf616f8b70109016a35d4c70b5763118547d3ef9e076cefe78ead1ad756661f",
+            "manifest_path": "external-archive/setup/completed-pool-20261027-v1/training-manifest.json",
+            "manifest_sha256": "23a400ad7ed7ae494d7c514c6cfa63c3b3c0c380d056a8c0fe550f19c05d34e6"
+          },
+          "plan_sha256": "ef089f1082a44be86b5bd06649b279d94238e8cbce61d8a1474c59846db2398b",
+          "pre_iter": 0,
+          "prepass": "none",
+          "purpose": "joint_search",
+          "rounds": 12,
+          "sample_role": "structure_member_selection",
+          "schema_version": 1,
+          "stop": "first_valid_in_prepass_or_main",
+          "total_cap": 3080
+        },
+        "kwargs": {
+          "family": "sgam",
+          "total_iter": 1205,
+          "pre_iter": 0,
+          "alpha": 1.0,
+          "seed": 0,
+          "adaptive_gamma_update_interval": 8,
+          "adaptive_gamma_beta": 0.6453477666839809,
+          "adaptive_gamma_confidence_temperature": 1.6049615130083554,
+          "adaptive_gamma_denominator_delta": 0.0001,
+          "adaptive_gamma_gamma_max": 0.7999056632200089,
+          "adaptive_gamma_gamma_min": -0.053857965730373894,
+          "adaptive_gamma_initial_gamma_max": 0.22859324069650372,
+          "adaptive_gamma_initial_gamma_min": 0.18469857708296905,
+          "adaptive_gamma_kappa0": 0.5563488536760093,
+          "adaptive_gamma_target_temperature": 2.7697983300214477,
+          "adaptive_gamma_zeta": 0.05111764623206813
+        },
+        "cap": 1205
+      },
+      {
+        "id": "M15",
+        "parent_id": "690d7e91beee1174b2aae1552b3ecb35c95b50aff3510f842287893a81eb8240",
+        "parent_record": {
+          "K": 4,
+          "basis": "X",
+          "family": "SGAM",
+          "id": "690d7e91beee1174b2aae1552b3ecb35c95b50aff3510f842287893a81eb8240",
+          "main_cap": 3080,
+          "n": 144,
+          "p": 0.004,
+          "parameters": {
+            "alpha": 1.0,
+            "beta": 0.8064114070729447,
+            "confidence_temperature": 2.815207027526326,
+            "denominator_delta": 0.0001,
+            "gamma_max": 0.9734281622231465,
+            "gamma_min": -0.08190589243603137,
+            "initial_gamma_max": 0.3455387872593675,
+            "initial_gamma_min": 0.06561846145041499,
+            "kappa0": 0.6484366625243677,
+            "seed": 0,
+            "target_temperature": 1.6366720936535935,
+            "zeta": 0.03844867877004253
+          },
+          "parent": {
+            "id": "21dbe464af12f934e3841400c2594e807007ba0a5ed50d8855db2526da6a94e1",
+            "manifest_path": "external-archive/setup/completed-pool-20261027-v1/training-manifest.json",
+            "manifest_sha256": "23a400ad7ed7ae494d7c514c6cfa63c3b3c0c380d056a8c0fe550f19c05d34e6"
+          },
+          "plan_sha256": "ef089f1082a44be86b5bd06649b279d94238e8cbce61d8a1474c59846db2398b",
+          "pre_iter": 0,
+          "prepass": "none",
+          "purpose": "joint_search",
+          "rounds": 12,
+          "sample_role": "structure_member_selection",
+          "schema_version": 1,
+          "stop": "first_valid_in_prepass_or_main",
+          "total_cap": 3080
+        },
+        "kwargs": {
+          "family": "sgam",
+          "total_iter": 1205,
+          "pre_iter": 0,
+          "alpha": 1.0,
+          "seed": 0,
+          "adaptive_gamma_update_interval": 4,
+          "adaptive_gamma_beta": 0.8064114070729447,
+          "adaptive_gamma_confidence_temperature": 2.815207027526326,
+          "adaptive_gamma_denominator_delta": 0.0001,
+          "adaptive_gamma_gamma_max": 0.9734281622231465,
+          "adaptive_gamma_gamma_min": -0.08190589243603137,
+          "adaptive_gamma_initial_gamma_max": 0.3455387872593675,
+          "adaptive_gamma_initial_gamma_min": 0.06561846145041499,
+          "adaptive_gamma_kappa0": 0.6484366625243677,
+          "adaptive_gamma_target_temperature": 1.6366720936535935,
+          "adaptive_gamma_zeta": 0.03844867877004253
+        },
+        "cap": 1205
+      }
+    ],
+    "roster_source": "docs/experiments/plans/sgam_compact_ensemble_validation_20261029_v1.json:rosters_by_size.144.m15",
+    "per_member_cap": 1205,
+    "total_cap": 18075,
+    "wait_all_members": true,
+    "empty_valid_set": "strict failure; preserve first member actual hard decision at this cap"
+  },
+  "decoder_seed_policy": "templates use seed0; actual replicate seeds are 1,2 or 1,2,3 for every stochastic arm; original global_shot_id within each replicate is preserved",
+  "numerical_policy": "score unchanged native hard decisions with H/O; nonfinite posterior separate, crashes/unreturned outputs execution errors",
+  "locator": {
+    "initial_p": [
+      0.0005,
+      0.001,
+      0.002
+    ],
+    "shots_per_point": 1000,
+    "replicates": 2,
+    "shots_per_seed": 500,
+    "arms": [
+      "Relay"
+    ],
+    "target_relay_strict": 0.05,
+    "admissible_relay_strict": [
+      0.02,
+      0.1
+    ],
+    "max_additional_p_per_code": 2,
+    "additional_rule": "midpoint of adjacent p bracketing .05; if all below target first double the largest p, if all above target first halve the smallest p; choose pc by Relay only, never by SGAM advantage",
+    "if_no_suitable_point": "report unresolved range; no automatic full curve",
+    "fresh_data_not_in_formal": true,
+    "data_seed_formula": "LP20:64111000+10*trial_index+replicate; Kasai:64111500+10*trial_index+replicate; trial_index1..5, replicate1..2"
+  },
+  "adapter_cost_check": {
+    "shots_per_code": 20,
+    "p": "chosen pc",
+    "all_arms": true,
+    "include_control": true,
+    "maximum_native_api_calls": 920,
+    "not_accuracy_denominator": true,
+    "data_seeds": {
+      "lp20": 64110001,
+      "kasai": 64110002
+    }
+  },
+  "pilot": {
+    "p": "one code-specific pc selected above",
+    "shots_per_code": 2000,
+    "replicates": 2,
+    "shots_per_seed": 1000,
+    "arms": "seven base arms plus fifteen members and control",
+    "derived_methods": 9,
+    "accuracy_native_api_calls": 92000,
+    "timing_shots_per_code": 100,
+    "timing_shots_per_seed": 50,
+    "timing_native_api_calls": 4600,
+    "data_seeds": {
+      "lp20": [
+        64112011,
+        64112012
+      ],
+      "kasai": [
+        64112021,
+        64112022
+      ]
+    },
+    "purpose": "exploratory direction and cost, not final significance confirmation"
+  },
+  "progression": {
+    "unit": "each code and single/ensemble objective separately",
+    "suggestive_effect": "consistent paired direction across two seeds, roughly 10-20 percent fewer strict failures against the relevant strong baseline, or at least 20 percent faster measured serial API with no clear accuracy loss",
+    "not_a_significance_gate": true,
+    "never": "change theta/roster to win on the pilot, rerun old once, or automatically launch formal"
+  },
+  "formal": {
+    "status": "provisional_until_pilot_readout",
+    "p_multipliers": [
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5
+    ],
+    "shots_per_code": [
+      50000,
+      20000,
+      30000,
+      10000,
+      10000
+    ],
+    "replicate_shots_per_code": [
+      [
+        25000,
+        25000
+      ],
+      [
+        10000,
+        10000
+      ],
+      [
+        10000,
+        10000,
+        10000
+      ],
+      [
+        5000,
+        5000
+      ],
+      [
+        5000,
+        5000
+      ]
+    ],
+    "all_8_main_methods": true,
+    "control_at_center_only": true,
+    "timing_center_only": true,
+    "timing_shots_per_code": 1500,
+    "timing_shots_per_seed": 500,
+    "data_seed_formula": "LP20:64113000+10*point_index+replicate; Kasai:64114000+10*point_index+replicate; point_index1..5, replicate1..2/3",
+    "new_physical_shots_if_both_codes": 240000,
+    "accuracy_native_api_calls": 5340000,
+    "timing_native_api_calls": 69000,
+    "primary_endpoint": "X-memory block strict",
+    "interval": "Wilson95%; zero also one-sided CP95 upper bound",
+    "center_comparisons": "per code SGAM vs BP/Mem/DMem/DMem-warm/BP_OSD/SGAM-off and ensemble vs Relay;14 exact paired McNemar comparisons total, Holm family",
+    "pilot_excluded_from_formal": true,
+    "parameter_tuning": false
+  },
+  "figures": [
+    "Four-code faceted single-decoder strict LER vs circuit p; shared method colors, independent p ranges",
+    "Single-decoder central-point serial API time; mean and tail quantiles reported with same timing boundary",
+    "Central first-valid budget curves and SGAM-off control",
+    "Ensemble vs Relay strict LER plus ideal max member iteration depth and actual sum work"
+  ],
+  "optional_experiments_not_in_first_run": [
+    "60-member ensembles",
+    "classmass or ML selector transfer",
+    "M5/M10/M15 sweep",
+    "new parameter search",
+    "Tiered/MLE or neural baselines"
+  ],
+  "sample_reuse": "old phenomenological samples and partial returns not reused as new circuit-level accuracy data",
+  "time_estimate": "not available from old graph; determine from real locator,20-shot adapter cost and pilot throughput before formal"
+}

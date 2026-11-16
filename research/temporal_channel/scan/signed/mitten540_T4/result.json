@@ -1,0 +1,20 @@
+{
+  "code": "mitten540",
+  "T": 4,
+  "seed": 20261113,
+  "batch": 32,
+  "index": 31,
+  "cap": 1000,
+  "used": 47,
+  "stopamp": 1e+100,
+  "peak": 1928.1750599863406,
+  "unsatisfied": 0,
+  "runaway_probe": false,
+  "H_sha256": "b92368528a1135964013075aacf24e684c823723afa2a8f87676fc1e05d5ebb4",
+  "probe_sha256": "60c1ea5fdce38a3ee21aa7cab2a592b0164d6af8dfaa1fbc7b36f07944054198",
+  "qualified_rate": null,
+  "certificate": false,
+  "limit": "One prespecified finite diagnostic only; no incidence, logical result, attraction or absence inference.",
+  "observed_later_syndrome_stop": null,
+  "seconds": 0.11172890663146973
+}

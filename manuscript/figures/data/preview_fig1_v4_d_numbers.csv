@@ -1,0 +1,20 @@
+key,value,source
+bp_rate,0.09836,data/bb/accuracy.csv:row 11
+tempo_rate,0.0073,data/bb/accuracy.csv:row 15
+ens_fail,169,data/bb/accuracy.csv:row 19
+relay_fail,227,data/bb/accuracy.csv:row 18
+member_cap,1205,paperdata.CODES['BB144'].member_cap
+members,15,paperdata.CODES['BB144'].members
+relay_cap,18080,data/lp20/provenance/combined-run/design.json scientific_protocol
+cap_ratio,15.004149377593361,derived: relay_cap / member_cap
+ens_no_more_points,10,paperdata.bb_accuracy(): ensemble <= Relay-BP-5 failures
+ens_points,10,same
+lp20_ratio,118.1592837274681,data/lp20/summary.csv:row 11 ; data/lp20/summary.csv:row 12
+transfer_wins,12,paperdata.transfer_accuracy(code)
+transfer_points,12,same
+transfer_codes,4,same
+tempo_mean_iter,91.68531,data/bb/accuracy.csv:row 15
+relay1_mean_iter,153.87795833333334,data/bb/relay1-accuracy.csv:row 3
+tile_text,"accurate | 0.73% | logical failures, one run gross code, $p$ = 0.4% | 9.84% BP on the same shots",rendered from the values above
+tile_text,"shallow | 15× | lower iteration limit than Relay-BP-5 1,205 vs 18,080; 15 runs, no more failures | 92 vs 154 mean iterations, TEMPO-BP vs Relay-BP-1",rendered from the values above
+tile_text,"transferable | 12/12 | points with fewer failures than Relay-BP-5 4 other code families, gross-code parameters | 118× faster on LP20, one CPU core",rendered from the values above

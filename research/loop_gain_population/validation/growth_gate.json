@@ -1,0 +1,30 @@
+{
+  "growth_validated": true,
+  "checked_utc": "2026-11-13T06:12:53Z",
+  "arms": 120,
+  "trace_analysis_sha256": "3ef33fa36edef6b5ea6e9758934e858f1680167eb2aef96ed884c03e71521931",
+  "delivery_audit_sha256": "470e7e448c464f5122aa0a57aa036288e3600398e763a012bf6e8f93295570a5",
+  "growth_branch_audit_sha256": "b6fce2d9524ce672395703a08638a512c4bbd27867b98da9345fe93621509230",
+  "manifest_status": "complete",
+  "manifest_arms": 120,
+  "result_hashes": {
+    "growth_rates.csv": "b379190d58701fbd51b82f95b857f17fead24a6bed72b264bf95de9460f451ef",
+    "b_fit.csv": "2ee26ccb35cb1404d24880b8832c08f4ef3c40fd5950f64251ea4da652d12536",
+    "ceilings.csv": "9b7f18df0440f204ea6b9da064a0ff91312bfba3e1c3ac74562efee16455eb1c",
+    "speed.csv": "decc52babfedda1f2b8a656d1bfa345499262aaf458d1ab45d7c0a236a4ce46a",
+    "nesting.csv": "023e1ce3f42b52b0708db36cddcf6d7b5a64537c09c6375801584a38eb624738",
+    "tempo_axis.csv": "d56a7e155a9d692244dc76719d41fc9a8f7a6f741f588b0a2f03a395767a80ca",
+    "growth_branch.csv": "baea54479888d491cdc64850de2571a9f437474244a5e5e7bcc923048f631fab",
+    "growth_branch_hist.csv": "7e4d0a4faf105dfd32a12fce59e42c122d3d870931fa18f2c90a780dbcbc4403",
+    "candidate_rates.csv": "ad983e01486526d5a234abe7cd2b03bcf529d80de2d392ae88348865a43dc3af",
+    "candidate_assignment.csv": "ea1e24bc649721d94b501535ea45b9d0d6a94b3e0c2f466b32949389990c2606",
+    "unexplained_clusters.csv": "978b882825929f525c8ec975dea7f6889ed10e942c0f759f26f2345cde560d57",
+    "below_zero_growth.csv": "40adaced8ef0e7eca327fe096f7c3dba34d23a92e5cbaeb18efce1728d72509c",
+    "per_shot_growth_gross.csv": "fc8dc766e67e33d17d8402b66a0ec3282637d8833f9fdc7e6e95415028ed474a",
+    "per_shot_growth_coset128.csv": "80ae471697676bfe825fd3a01767f86067dee69d79a6d5a396d05e045d316fe9",
+    "per_shot_growth_lp20.csv": "d66d3f12a18138d206c6047bcb2db6897f0fef96bd7b7633af3a906ab58e3a0b",
+    "median_speed.csv": "ec646339b07cc129cfb18962faf5e88d1014521233117db58f1b8da4474262c1"
+  },
+  "native_jobs_remaining": [],
+  "scope": "Growth-rate deliverables complete and independently audited before diversity sampling."
+}

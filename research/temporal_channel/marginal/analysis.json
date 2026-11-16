@@ -1,0 +1,568 @@
+[
+  {
+    "code": "bb144",
+    "source": "examples/circuits/bb144_memory_x_p0.004.stim",
+    "source_sha256": "8b0094bc7be35eb6595ed41efdcecf253a876e013a8a72c5784f8a64b27bb305",
+    "circuit": "examples/circuits/bb144_memory_x_p0.004.stim",
+    "circuit_sha256": "8b0094bc7be35eb6595ed41efdcecf253a876e013a8a72c5784f8a64b27bb305",
+    "rounds": 12,
+    "width": 72,
+    "H_shape": [
+      936,
+      8784
+    ],
+    "edges": 30672,
+    "fixed_degree_minus_one": false,
+    "periodic_relations": [
+      [
+        13,
+        2
+      ],
+      [
+        26,
+        4
+      ]
+    ],
+    "degree_histogram": {
+      "2": 864,
+      "3": 5328,
+      "4": 864,
+      "5": 864,
+      "6": 864
+    },
+    "degree_two_columns": 864,
+    "degree_two_time_edges": 864,
+    "degree_two_same_layer_edges": 0,
+    "degree_two_counts_by_layer": {
+      "0": {
+        "1": 72
+      },
+      "1": {
+        "2": 72
+      },
+      "2": {
+        "2": 72
+      },
+      "3": {
+        "2": 72
+      },
+      "4": {
+        "2": 72
+      },
+      "5": {
+        "2": 72
+      },
+      "6": {
+        "2": 72
+      },
+      "7": {
+        "2": 72
+      },
+      "8": {
+        "2": 72
+      },
+      "9": {
+        "2": 72
+      },
+      "10": {
+        "2": 72
+      },
+      "11": {
+        "2": 72
+      },
+      "12": {
+        "1": 72
+      }
+    },
+    "degree_two_component_sizes": {
+      "13": 72
+    },
+    "degree_two_component_edge_minus_vertex_histogram": {
+      "-1": 72
+    },
+    "all_checks_have_two_degree_two_neighbors": false,
+    "cone_rate": 1.0547660764816467,
+    "certificate": "bb144_positive_cycle.npz",
+    "certificate_sha256": "fa03308fe5e3f7f63541e1d5929b4fcbc4a92c61418fc509268ee0432b33bd0d",
+    "H_sha256": "d7fa29bd854d55c30b7907b5b0c82d09c0db7effe0f9f5a20f3e76b086f2b259"
+  },
+  {
+    "code": "bb72",
+    "source": "examples/circuits/bb72_memory_x_p0.004.stim",
+    "source_sha256": "73d77549e2ec17302a2044c5ac2ed76f589cac902b64c8b2586bafb1dba9fd6c",
+    "circuit": "examples/circuits/bb72_memory_x_p0.004.stim",
+    "circuit_sha256": "73d77549e2ec17302a2044c5ac2ed76f589cac902b64c8b2586bafb1dba9fd6c",
+    "rounds": 6,
+    "width": 36,
+    "H_shape": [
+      252,
+      2232
+    ],
+    "edges": 7776,
+    "fixed_degree_minus_one": false,
+    "periodic_relations": [
+      [
+        7,
+        2
+      ],
+      [
+        14,
+        4
+      ]
+    ],
+    "degree_histogram": {
+      "2": 216,
+      "3": 1368,
+      "4": 216,
+      "5": 216,
+      "6": 216
+    },
+    "degree_two_columns": 216,
+    "degree_two_time_edges": 216,
+    "degree_two_same_layer_edges": 0,
+    "degree_two_counts_by_layer": {
+      "0": {
+        "1": 36
+      },
+      "1": {
+        "2": 36
+      },
+      "2": {
+        "2": 36
+      },
+      "3": {
+        "2": 36
+      },
+      "4": {
+        "2": 36
+      },
+      "5": {
+        "2": 36
+      },
+      "6": {
+        "1": 36
+      }
+    },
+    "degree_two_component_sizes": {
+      "7": 36
+    },
+    "degree_two_component_edge_minus_vertex_histogram": {
+      "-1": 36
+    },
+    "all_checks_have_two_degree_two_neighbors": false,
+    "cone_rate": 1.1040895136738123,
+    "certificate": "bb72_positive_cycle.npz",
+    "certificate_sha256": "c648a91bf95272c1c28b4e841bf08e7349f28c0be0cd0c44456bdc7cc173c76e",
+    "H_sha256": "05e8cdacc7718e670cc21c189d47de9d7d2a850b0ebf588536baf348de018db7"
+  },
+  {
+    "code": "kasai",
+    "source": "research/inputs/transfer/kasai/H.npz",
+    "source_sha256": "eb6ad80746d3781710fa069f137af0b9ccde82d75739e642df8f13ae25dfe49b",
+    "circuit": "research/inputs/transfer/kasai/circuit.stim",
+    "circuit_sha256": "82e676477a8a6cea63219bb92bd21d137bbba07208884899fccac135b8e30cda",
+    "rounds": 12,
+    "width": 288,
+    "H_shape": [
+      3744,
+      77184
+    ],
+    "edges": 386040,
+    "fixed_degree_minus_one": false,
+    "periodic_relations": [
+      [
+        13,
+        2
+      ],
+      [
+        26,
+        4
+      ]
+    ],
+    "degree_histogram": {
+      "2": 3456,
+      "3": 42624,
+      "4": 1752,
+      "5": 1584,
+      "6": 6768,
+      "7": 3600,
+      "8": 3108,
+      "9": 5748,
+      "10": 3516,
+      "11": 2256,
+      "12": 2112,
+      "13": 636,
+      "14": 24
+    },
+    "degree_two_columns": 3456,
+    "degree_two_time_edges": 3456,
+    "degree_two_same_layer_edges": 0,
+    "degree_two_counts_by_layer": {
+      "0": {
+        "1": 288
+      },
+      "1": {
+        "2": 288
+      },
+      "2": {
+        "2": 288
+      },
+      "3": {
+        "2": 288
+      },
+      "4": {
+        "2": 288
+      },
+      "5": {
+        "2": 288
+      },
+      "6": {
+        "2": 288
+      },
+      "7": {
+        "2": 288
+      },
+      "8": {
+        "2": 288
+      },
+      "9": {
+        "2": 288
+      },
+      "10": {
+        "2": 288
+      },
+      "11": {
+        "2": 288
+      },
+      "12": {
+        "1": 288
+      }
+    },
+    "degree_two_component_sizes": {
+      "13": 288
+    },
+    "degree_two_component_edge_minus_vertex_histogram": {
+      "-1": 288
+    },
+    "all_checks_have_two_degree_two_neighbors": false,
+    "cone_rate": 1.0547660764816467,
+    "certificate": "kasai_positive_cycle.npz",
+    "certificate_sha256": "f1caa8a03e0ab85ef45258a9a5e0790efc79f2d3102b7fff676261c99b96352a",
+    "H_sha256": "1556299728f39794b35ca431fefab4f3e971899b462a0dd6d8aeeeb3f2708058"
+  },
+  {
+    "code": "lp20",
+    "source": "research/inputs/transfer/lp20/H.npz",
+    "source_sha256": "7d5729b86956a6fa5f535ed1efca8ff97666bd13997e56723bae8e912a041b60",
+    "circuit": "research/inputs/transfer/lp20/circuit.stim",
+    "circuit_sha256": "5ac0cde2b737cd96101310a6b505afdf467bc7bfd59c7cd0302e3ab59e3d472d",
+    "rounds": 20,
+    "width": 495,
+    "H_shape": [
+      10395,
+      139722
+    ],
+    "edges": 700800,
+    "fixed_degree_minus_one": false,
+    "periodic_relations": [
+      [
+        21,
+        2
+      ],
+      [
+        42,
+        4
+      ]
+    ],
+    "degree_histogram": {
+      "2": 9900,
+      "3": 50325,
+      "5": 29997,
+      "6": 17440,
+      "7": 9540,
+      "8": 7700,
+      "9": 9480,
+      "10": 2360,
+      "12": 2200,
+      "15": 780
+    },
+    "degree_two_columns": 9900,
+    "degree_two_time_edges": 9900,
+    "degree_two_same_layer_edges": 0,
+    "degree_two_counts_by_layer": {
+      "0": {
+        "1": 495
+      },
+      "1": {
+        "2": 495
+      },
+      "2": {
+        "2": 495
+      },
+      "3": {
+        "2": 495
+      },
+      "4": {
+        "2": 495
+      },
+      "5": {
+        "2": 495
+      },
+      "6": {
+        "2": 495
+      },
+      "7": {
+        "2": 495
+      },
+      "8": {
+        "2": 495
+      },
+      "9": {
+        "2": 495
+      },
+      "10": {
+        "2": 495
+      },
+      "11": {
+        "2": 495
+      },
+      "12": {
+        "2": 495
+      },
+      "13": {
+        "2": 495
+      },
+      "14": {
+        "2": 495
+      },
+      "15": {
+        "2": 495
+      },
+      "16": {
+        "2": 495
+      },
+      "17": {
+        "2": 495
+      },
+      "18": {
+        "2": 495
+      },
+      "19": {
+        "2": 495
+      },
+      "20": {
+        "1": 495
+      }
+    },
+    "degree_two_component_sizes": {
+      "21": 495
+    },
+    "degree_two_component_edge_minus_vertex_histogram": {
+      "-1": 495
+    },
+    "all_checks_have_two_degree_two_neighbors": false,
+    "cone_rate": 1.0335577830070277,
+    "certificate": "lp20_positive_cycle.npz",
+    "certificate_sha256": "e2eb179be04de8ff958e5c994bbb2bdc702e8a0cf1c7353010951f4c683291ec",
+    "H_sha256": "516c921f706ab9c323a9be82e178caeabb367ef56a007983d6d720d1a78afdbc"
+  },
+  {
+    "code": "mitten540",
+    "source": "research/inputs/transfer/mitten540/H.npz",
+    "source_sha256": "8df441c0c7811d870abd49571e489ea318a96dfb10f99080de3d891ae2666f28",
+    "circuit": "research/inputs/transfer/mitten540/circuit.stim",
+    "circuit_sha256": "3ea657252f9e9145a5cc67528fca76ad95a3851e5736bbcbd743463da27f96d7",
+    "rounds": 18,
+    "width": 216,
+    "H_shape": [
+      4104,
+      62748
+    ],
+    "edges": 424656,
+    "fixed_degree_minus_one": false,
+    "periodic_relations": [
+      [
+        19,
+        2
+      ],
+      [
+        38,
+        4
+      ]
+    ],
+    "degree_histogram": {
+      "2": 3888,
+      "3": 23760,
+      "4": 324,
+      "6": 15336,
+      "7": 324,
+      "9": 3564,
+      "10": 540,
+      "11": 36,
+      "12": 7236,
+      "13": 468,
+      "14": 72,
+      "15": 3384,
+      "16": 612,
+      "18": 3204
+    },
+    "degree_two_columns": 3888,
+    "degree_two_time_edges": 3888,
+    "degree_two_same_layer_edges": 0,
+    "degree_two_counts_by_layer": {
+      "0": {
+        "1": 216
+      },
+      "1": {
+        "2": 216
+      },
+      "2": {
+        "2": 216
+      },
+      "3": {
+        "2": 216
+      },
+      "4": {
+        "2": 216
+      },
+      "5": {
+        "2": 216
+      },
+      "6": {
+        "2": 216
+      },
+      "7": {
+        "2": 216
+      },
+      "8": {
+        "2": 216
+      },
+      "9": {
+        "2": 216
+      },
+      "10": {
+        "2": 216
+      },
+      "11": {
+        "2": 216
+      },
+      "12": {
+        "2": 216
+      },
+      "13": {
+        "2": 216
+      },
+      "14": {
+        "2": 216
+      },
+      "15": {
+        "2": 216
+      },
+      "16": {
+        "2": 216
+      },
+      "17": {
+        "2": 216
+      },
+      "18": {
+        "1": 216
+      }
+    },
+    "degree_two_component_sizes": {
+      "19": 216
+    },
+    "degree_two_component_edge_minus_vertex_histogram": {
+      "-1": 216
+    },
+    "all_checks_have_two_degree_two_neighbors": false,
+    "cone_rate": 1.0371550444461919,
+    "certificate": "mitten540_positive_cycle.npz",
+    "certificate_sha256": "3f97cd367b5473a64f4bed21825b79949ebdc0b7f19711e16cb7f10e0b050e69",
+    "H_sha256": "595eea7198ab668db6ed82314cd25c8d94de069296a965d1204db1a8d869102d"
+  },
+  {
+    "code": "coset128",
+    "source": "research/inputs/transfer/coset128/H.npz",
+    "source_sha256": "64a7d6cf31ccfa8f584e8d76ce506c1fc65436b01c25c91ffb76be4ecb058d27",
+    "circuit": "research/inputs/transfer/coset128/circuit.stim",
+    "circuit_sha256": "6149d2a58a7ea9ccad3405f6aeccebc9fce4601d6d65754dc7ccd4cbebf6d8a5",
+    "rounds": 12,
+    "width": 64,
+    "H_shape": [
+      832,
+      10880
+    ],
+    "edges": 57344,
+    "fixed_degree_minus_one": false,
+    "periodic_relations": [
+      [
+        13,
+        3
+      ],
+      [
+        26,
+        9
+      ]
+    ],
+    "degree_histogram": {
+      "2": 768,
+      "4": 6272,
+      "8": 3840
+    },
+    "degree_two_columns": 768,
+    "degree_two_time_edges": 768,
+    "degree_two_same_layer_edges": 0,
+    "degree_two_counts_by_layer": {
+      "0": {
+        "1": 64
+      },
+      "1": {
+        "2": 64
+      },
+      "2": {
+        "2": 64
+      },
+      "3": {
+        "2": 64
+      },
+      "4": {
+        "2": 64
+      },
+      "5": {
+        "2": 64
+      },
+      "6": {
+        "2": 64
+      },
+      "7": {
+        "2": 64
+      },
+      "8": {
+        "2": 64
+      },
+      "9": {
+        "2": 64
+      },
+      "10": {
+        "2": 64
+      },
+      "11": {
+        "2": 64
+      },
+      "12": {
+        "1": 64
+      }
+    },
+    "degree_two_component_sizes": {
+      "13": 64
+    },
+    "degree_two_component_edge_minus_vertex_histogram": {
+      "-1": 64
+    },
+    "all_checks_have_two_degree_two_neighbors": false,
+    "cone_rate": 1.0881822434633168,
+    "certificate": "coset128_positive_cycle.npz",
+    "certificate_sha256": "e687acb31ccb0c01bf478e3250fb873bd525ea91436f004fdf84399d9a402874",
+    "H_sha256": "7864b6835b71fe3af9db4e49742431c618b3b1616a9f58c47de6d1d10cef7f1f"
+  }
+]

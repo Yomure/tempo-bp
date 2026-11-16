@@ -1,0 +1,80 @@
+{
+  "code": "lp20",
+  "T": 12,
+  "p": 0.00175,
+  "H_shape": [
+    6435,
+    84282
+  ],
+  "H_nnz": 422064,
+  "H_sha256": "211f72dca330133bb26866fb4acca4090502bd1afd97a1169ce5c9226abb9238",
+  "certificate_sha256": "c57c204f438c7ea42fdaab28e0f0b694bd7ab99aa931140ca914a8d425549fc7",
+  "period": 13,
+  "multiplier": 2,
+  "exact_period_pass": true,
+  "actual_ratios": [
+    2.0
+  ],
+  "positive_seed_min": 1,
+  "positive_seed_max": 14,
+  "degree2": 5940,
+  "per_phase_min_max": [
+    [
+      1,
+      14
+    ],
+    [
+      1,
+      14
+    ],
+    [
+      1,
+      14
+    ],
+    [
+      1,
+      14
+    ],
+    [
+      1,
+      14
+    ],
+    [
+      1,
+      14
+    ],
+    [
+      1,
+      28
+    ],
+    [
+      1,
+      28
+    ],
+    [
+      1,
+      28
+    ],
+    [
+      1,
+      28
+    ],
+    [
+      1,
+      28
+    ],
+    [
+      2,
+      28
+    ],
+    [
+      2,
+      28
+    ]
+  ],
+  "b": 1.0547660764816467,
+  "power_period_rate": 1.0547660764816467,
+  "power_iterations": 53,
+  "seconds": 0.7141740322113037,
+  "status": "exact positive cycle plus monotone homogeneous squeezing"
+}

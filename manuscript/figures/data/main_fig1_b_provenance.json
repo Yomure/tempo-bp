@@ -1,0 +1,149 @@
+{
+  "config": {
+    "circuit": "examples/circuits/bb144_memory_x_p0.004.stim",
+    "physical_error_rate": 0.004,
+    "sampler_seed": 777,
+    "sample_batch_size": 128,
+    "sample_index_zero_based": 5,
+    "decoder_seed": 0,
+    "decoder_shot_id": 0,
+    "diagnostic_cap": 300,
+    "surface_grid_size": 180,
+    "surface_smoothing_sigma_pixels": 1.25
+  },
+  "results": {
+    "BP": {
+      "iterations": 300,
+      "valid": false,
+      "final_unsatisfied_checks": 16,
+      "logically_correct": false,
+      "final_observable_match": false,
+      "max_abs_free_R": 548.8490510550547
+    },
+    "Mem-BP": {
+      "iterations": 300,
+      "valid": false,
+      "final_unsatisfied_checks": 9,
+      "logically_correct": false,
+      "final_observable_match": false,
+      "max_abs_free_R": 3.2925905513874215e+30
+    },
+    "Relay-BP-1": {
+      "iterations": 126,
+      "valid": true,
+      "final_unsatisfied_checks": 0,
+      "logically_correct": true,
+      "final_observable_match": true,
+      "max_abs_free_R": 55582355.39115944
+    },
+    "TEMPO-BP": {
+      "iterations": 16,
+      "valid": true,
+      "final_unsatisfied_checks": 0,
+      "logically_correct": true,
+      "final_observable_match": true,
+      "max_abs_free_R": 1222.4535210139773
+    }
+  },
+  "decode_seconds": 13.887628624914214,
+  "stim_version": "1.16.0",
+  "numpy_version": "2.5.3",
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 08:22:19) [Clang 14.0.6 ]",
+  "shape": [
+    936,
+    8784
+  ],
+  "syndrome_weight": 128,
+  "syndrome_sha256": "341a0fa96655972db2299bb13ace72b2a88beaf77726080248da5742346fc090",
+  "source_sha256": {
+    "examples/circuits/bb144_memory_x_p0.004.stim": "8b0094bc7be35eb6595ed41efdcecf253a876e013a8a72c5784f8a64b27bb305",
+    "research/mechanism_population/research_core/crates/tempo_bp/src/decoder.rs": "991a39f50d09cb42be66cc193c309d0923e4a5c45c9b1c250db0a5205658e5be",
+    "research/mechanism_population/research_core/python/tempo_ablate/profiles/bb144.json": "c804fb5c706d2762589bd6fae6d6454755a0421b4817e763d3d6e1502516e9b4",
+    "reproduce/frozen_core/crates/relay_bp/src/bp/min_sum.rs": "3115b2c9e56f9ce64677d706b40516eab54531b59a9f545ee242e8db654f7608",
+    "reproduce/frozen_core/crates/relay_bp/src/bp/relay.rs": "f3355ef580e45f68ec2b2dda0bd339d96aeb2a5fbc9a219ce85904e7f4b926cc",
+    "data/bb/provenance/relay1/manifest.json": "bdfe8a11f1ec24047928a3832858225a280ad513a6c66fd26d09b3e80a77eb10",
+    "manuscript/figscripts/extract_main_fig1_landscape.py": "49ab4b9c82c89dd283dd376a23587d61cc0a15ec988df3e82c75b2abf47dba12",
+    "manuscript/figures/data/main_fig1_b_extraction_config.json": "cc1da5c92f89d82c208724868ac1fc796f836d7d038a87895b590c48a3325fc3"
+  },
+  "instrumented_source_sha256": {
+    "tmp/s4_landscape/tempo/crates/tempo_bp/src/decoder.rs": "3640a6f3f289150f4f7e1e92227255943c32cf6158d34f67ddd8a1363e41cad4",
+    "tmp/s4_landscape/relay/crates/relay_bp/src/bp/min_sum.rs": "64f4f595bdade0d8c0c56bb617bfee17bb5e90bf5714c22aea19c6831a7231f8"
+  },
+  "profiles": {
+    "TEMPO-BP": {
+      "total_iter": 300,
+      "warmup_iter": 0,
+      "update_interval": 4,
+      "alpha": 1.0,
+      "gamma_min": -0.08357692248615148,
+      "gamma_max": 0.8615232348902699,
+      "init_gamma_min": 0.24417828626227486,
+      "init_gamma_max": 0.3512685975278257,
+      "kappa0": 0.648176415108063,
+      "confidence_temperature": 2.944584622314502,
+      "beta": 0.8013811466186258,
+      "zeta": 0.042823093053742434,
+      "target_temperature": 2.1141892046044597,
+      "denominator_eps": 0.0001,
+      "seed": 0,
+      "adapt": true,
+      "control_mode": 0
+    },
+    "Relay-BP-1": {
+      "alpha": 1.0,
+      "gamma0": 0.15,
+      "gamma_dist_interval": [
+        -0.22628432386414646,
+        0.6216020925981884
+      ],
+      "num_sets": 300,
+      "pre_iter": 80,
+      "seed": 0,
+      "set_max_iter": 60,
+      "stop_nconv": 1,
+      "stopping_criterion": "nconv",
+      "logging": true,
+      "logging_path": "manuscript/figures/data/main_fig1_b_relay_legs.txt"
+    },
+    "BP": {
+      "alpha": 1.0,
+      "gamma": null,
+      "cap": 300
+    },
+    "Mem-BP": {
+      "alpha": 1.0,
+      "gamma": 0.15,
+      "cap": 300
+    }
+  },
+  "pca": {
+    "normalization": "tanh(R/2), then per-variable pooled mean subtraction; no variance scaling; every saved state equal weight",
+    "explained_variance_ratio": [
+      0.41292851370621814,
+      0.08200882867031431
+    ],
+    "rows": 746,
+    "fixed_variables": "Exact parity-conditioned +/-infinity maps to +/-1; constant columns contribute zero variance."
+  },
+  "surface": {
+    "method": "Delaunay piecewise-linear interpolation of mean heights at identical coordinates, then masked normalized Gaussian smoothing with positive weights; outside convex hull remains blank",
+    "interpretation": "Descriptive interpolated residual-check count, not energy, objective function, or unobserved decoder evaluations; projected heights need not be single-valued.",
+    "unique_points": 662,
+    "range": [
+      43.55741649360611,
+      479.47182694689434
+    ]
+  },
+  "selection": "Old shot 59 lacks sampler seed/syndrome/full beliefs. Reuse the previously frozen diagnostic seed and shot index; one deliberately selected hard example, not a typicality or performance estimate.",
+  "artifacts": {
+    "main_fig1_b_trajectories.csv": "f7d4c890804f8f0bb704b0ec90418f1ceee4df5cc94c8b8c3665e4d4b25366b7",
+    "main_fig1_b_surface.npz": "21fa85d07236899ded3d699d1668325061f273dd37f12484458e3d83d8d04aad",
+    "main_fig1_b_beliefs.npz": "ce54a4c142b0c029b2bdb6f5cf4031ad8f5dc670a981c02a824b9c347b0b4bb7",
+    "main_fig1_b_relay_legs.txt": "59879d55c4fdf84f86110770cd85731420bbf47ce4304fe33cee441f11571031"
+  },
+  "configuration_note": "Extraction-time config is frozen separately; main_fig1_b_config.json additionally carries later display-only settings.",
+  "native_binary_sha256": {
+    "tmp/s4_landscape/tempo/python/tempo_ablate/_core.so": "8588449ee56b45787dce60d975fec3151793c579bbb6ecb6188645d872b0274a",
+    "tmp/s4_landscape/relay/src/relay_bp/_relay_bp.so": "0f1b83dd23bbe045b940389af4d06a78ce197adb6135b55fddf99237182bc73d"
+  }
+}

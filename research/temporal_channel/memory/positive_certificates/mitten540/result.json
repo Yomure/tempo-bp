@@ -1,0 +1,19 @@
+{
+  "code": "mitten540",
+  "T": 18,
+  "m": 2,
+  "gamma": "1/100000",
+  "b": 1.0371550444461919,
+  "proved_derivative": 2.043027572694397,
+  "transfer_lambda": 1.0371754745221402,
+  "diagnostic_difference_quotient": 2.0430075948318915,
+  "exact_lower": "4629403474754133/4463471792900000",
+  "exact_upper": "1388931109037067/1339147659325000",
+  "lower": 1.0371754745080004,
+  "upper": 1.0371754745381554,
+  "width": 3.0154998444153477e-11,
+  "H_path": "research/temporal_channel/scan/circuits/mitten540_T18/H.npz",
+  "H_sha256": "8df441c0c7811d870abd49571e489ea318a96dfb10f99080de3d891ae2666f28",
+  "certificate_sha256": "6505321ee933b33df2d7ec4278b7f240d877623f051d4a27136334bd6982d7cb",
+  "meaning": "Exact rational CW enclosure for full positive map; transfer root and quotient are numerical diagnostics."
+}

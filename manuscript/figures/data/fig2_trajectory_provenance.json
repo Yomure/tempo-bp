@@ -1,0 +1,98 @@
+{
+  "kind": "Selected real single-syndrome NumPy diagnostic, not a benchmark or population estimate",
+  "source_sha256": {
+    "examples/circuits/bb144_memory_x_p0.004.stim": "8b0094bc7be35eb6595ed41efdcecf253a876e013a8a72c5784f8a64b27bb305",
+    "research/mechanism/sim.py": "45ea8a0a4b11e4fc3480c899f11ae78dca42971f5618acd657104302472825c0",
+    "python/tempo_bp/profiles/bb144.json": "c804fb5c706d2762589bd6fae6d6454755a0421b4817e763d3d6e1502516e9b4",
+    "python/tempo_bp/dem.py": "3b2d4a8f3238f010972611c47f88e6291ce8d2544ee579186404654317ea64a3",
+    "manuscript/figscripts/extract_fig2_trajectories.py": "8122fa6dcc64a59896623865a5ca36391dd9d682107e8a9f83301b4db096acaf"
+  },
+  "runtime": {
+    "python": "3.12.7",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "stim": "1.16.0"
+  },
+  "circuit": "examples/circuits/bb144_memory_x_p0.004.stim",
+  "physical_error_rate": 0.004,
+  "code": "gross [[144,12,12]], X-memory",
+  "detectors": 936,
+  "variables": 8784,
+  "free_variables": 8784,
+  "edges": 30672,
+  "sampler_seed": 777,
+  "sample_batch_size": 128,
+  "sample_index_zero_based": 5,
+  "tempo_rng_seed": 0,
+  "syndrome_sha256_uint8": "341a0fa96655972db2299bb13ace72b2a88beaf77726080248da5742346fc090",
+  "tempo_initial_gamma_sha256_float64": "5977285494573df7f11fa8ee2c9086c30f3cda8b0e8b8af57cf8f31fa0203059",
+  "iteration_cap": 300,
+  "params": {
+    "beta": 0.8013811466186258,
+    "confidence_temperature": 2.944584622314502,
+    "denominator_eps": 0.0001,
+    "gamma_max": 0.8615232348902699,
+    "gamma_min": -0.08357692248615148,
+    "init_gamma_max": 0.3512685975278257,
+    "init_gamma_min": 0.24417828626227486,
+    "kappa0": 0.648176415108063,
+    "target_temperature": 2.1141892046044597,
+    "update_interval": 4,
+    "zeta": 0.042823093053742434,
+    "alpha": 1.0,
+    "warmup_iter": 0,
+    "total_iter": 10000
+  },
+  "selection": {
+    "initial_screen": "32 syndromes with Stim seed 7; four arms at cap 300. Sample 1 had fixed-arm failure and TEMPO success, but did not show persistent amplitude growth. Eight TEMPO seeds were screened on that initial candidate (0:193, 1:59, 2:42, 3:89, 4:55, 5:128, 6:41, 7:unconverged at 300). That candidate was rejected as uninformative about runaway, not as a performance failure.",
+    "bounded_additional_screen": "128 fresh syndromes with Stim seed 777. Of 24 BP failures at cap 300, four also failed under uniform +0.1 with final median amplitude >1e10. The four were followed up with TEMPO seed 0 and uniform -0.1. Sample 5 is the lowest-index qualifying syndrome with TEMPO convergence after 50 and at most 300 iterations and no uniform -0.1 convergence. Its TEMPO trajectory converges at 199. Full intermediate outcomes are in fig2_additional_screen.json; this is illustrative post-selection, not a representative sample.",
+    "response_selection": "At the same control step, choose positive-current-belief variables with response slopes >0.25, raw targets respectively below and above Gamma, old next-belief predictions respectively above +zeta and below -zeta, and absolute applied gamma changes >0.1. Minimize the largest endpoint amplitude over the two lines and all control steps. This selects step 84 and variables 3502 and 3446.",
+    "post_selection": true
+  },
+  "amplitude_definition": "Median and maximum of |R| over all 8784 detector-error-model variables; median over free variables also supplied. No normalization, smoothing, rescaling, extrapolation, or continuation past convergence.",
+  "response_identity": "R_next(gamma) = (L + Q_next) + gamma * (R_current - L); lines condition on the same real saved look-ahead check update.",
+  "applied_gamma": "Actual applied gamma is the clipped convex blend of old gamma and the projected raw target, with kappa. It is not the endpoint itself.",
+  "prediction_max_abs_error": 4.440892098500626e-16,
+  "summaries": {
+    "BP": {
+      "iterations": 300,
+      "converged": false,
+      "final_unsatisfied_checks": 12,
+      "logical_observable_match": false,
+      "final_median_abs_R": 216.6360449842233,
+      "final_max_abs_R": 651.0889041601417
+    },
+    "uniform_positive": {
+      "iterations": 300,
+      "converged": false,
+      "final_unsatisfied_checks": 7,
+      "logical_observable_match": false,
+      "final_median_abs_R": 2.9667868842574993e+21,
+      "final_max_abs_R": 1.0382360099592067e+22
+    },
+    "uniform_negative": {
+      "iterations": 300,
+      "converged": false,
+      "final_unsatisfied_checks": 18,
+      "logical_observable_match": false,
+      "final_median_abs_R": 27.002012538712542,
+      "final_max_abs_R": 93.90488745746372
+    },
+    "TEMPO-BP": {
+      "iterations": 199,
+      "converged": true,
+      "final_unsatisfied_checks": 0,
+      "logical_observable_match": true,
+      "final_median_abs_R": 43.39848083906858,
+      "final_max_abs_R": 125.6556199237502
+    }
+  },
+  "limitations": [
+    "A single deliberately selected syndrome and initialization; no statistical or representative-trajectory claim.",
+    "The NumPy transcription differs from the native decoder in floating-point summation order; individual chaotic paths need not be bit-identical.",
+    "The upper action mitigates the next negative belief but does not prevent its immediate sign flip or attain the target band.",
+    "The two projected endpoint targets are outside the open-loop target crossings; finite blend steps need not attain the target band.",
+    "No new native decoder calls and no benchmark-table data were used."
+  ],
+  "additional_screen_sha256": "dd8ee27cd1af7fb1378e155aedbe39323c9631e4e86d947f18d6991d65adad4e"
+}

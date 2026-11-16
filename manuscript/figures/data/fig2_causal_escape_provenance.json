@@ -1,0 +1,20 @@
+{
+  "source": "research/tempo_causal_escape_20261112/escape_conditions_checks.json",
+  "source_sha256": "53fdd237d0fb2e7f486ca2c905298aac98e70500596ce44cc35d259e8b90c7b6",
+  "source_pointer": "sample7_all_subsets.microscopic_certificate",
+  "method": "Extract stored exact values; no simulation or replay was run.",
+  "sample_index_zero_based": 7,
+  "control_time": 12,
+  "variable_index_zero_based": 6901,
+  "branch_comparison": "All seven original upper targets replaced by lower targets versus only variable 6901 retaining its original upper target; the branches differ in exactly one actual blended control action.",
+  "selection_scope": "Post-selected terminal four-step window, exact dyadic arithmetic on the saved binary64 state and gains; not a population estimate or an exact-arithmetic certification of all preceding history.",
+  "same_decisions_first_three_steps": true,
+  "fourth_step_only_changed_variable": 6901,
+  "final_low_residual_checks": [
+    676,
+    754,
+    757
+  ],
+  "new_syndrome_samples": 0,
+  "new_decoder_calls": 0
+}

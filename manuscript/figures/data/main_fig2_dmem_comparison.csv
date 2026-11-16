@@ -1,0 +1,41 @@
+code,method,p,p_percent,failures,shots,rate_per_shot,mean_iterations_at_centre,p99_iterations_at_centre,cohort,source
+BB144,DMem-BP,0.002,0.2,1412,500000,0.002824,,,side-point shared cohort,data/bb/accuracy.csv:row 62
+BB144,DMem-BP,0.003,0.3,2947,100000,0.02947,,,side-point shared cohort,data/bb/accuracy.csv:row 30
+BB144,DMem-BP,0.004,0.4,15264,100000,0.15264,1657.16629,10000.0,centre single-path cohort (100000 shots),data/bb/accuracy.csv:row 13
+BB144,DMem-BP,0.005,0.5,6379,15000,0.4252666666666667,,,side-point shared cohort,data/bb/accuracy.csv:row 46
+BB144,DMem-BP,0.006,0.6,7421,10000,0.7421,,,side-point shared cohort,data/bb/accuracy.csv:row 78
+BB144,DMem-warm,0.002,0.2,296,500000,0.000592,,,side-point shared cohort,data/bb/accuracy.csv:row 63
+BB144,DMem-warm,0.003,0.3,722,100000,0.00722,,,side-point shared cohort,data/bb/accuracy.csv:row 31
+BB144,DMem-warm,0.004,0.4,4818,100000,0.04818,532.95248,10000.0,centre single-path cohort (100000 shots),data/bb/accuracy.csv:row 14
+BB144,DMem-warm,0.005,0.5,2946,15000,0.1964,,,side-point shared cohort,data/bb/accuracy.csv:row 47
+BB144,DMem-warm,0.006,0.6,4780,10000,0.478,,,side-point shared cohort,data/bb/accuracy.csv:row 79
+BB144,Relay-BP-1,0.002,0.2,21,500000,4.2e-05,,,side-point shared cohort,data/bb/relay1-accuracy.csv:row 9
+BB144,Relay-BP-1,0.003,0.3,72,100000,0.00072,,,side-point shared cohort,data/bb/relay1-accuracy.csv:row 5
+BB144,Relay-BP-1,0.004,0.4,327,48000,0.0068125,153.87795833333334,2458.040000000008,"centre ensemble cohort (48000 shots, 3 seeds)",data/bb/relay1-accuracy.csv:row 3
+BB144,Relay-BP-1,0.005,0.5,762,15000,0.0508,,,side-point shared cohort,data/bb/relay1-accuracy.csv:row 7
+BB144,Relay-BP-1,0.006,0.6,2136,10000,0.2136,,,side-point shared cohort,data/bb/relay1-accuracy.csv:row 11
+BB144,TEMPO-BP,0.002,0.2,31,500000,6.2e-05,,,side-point shared cohort,data/bb/accuracy.csv:row 64
+BB144,TEMPO-BP,0.003,0.3,84,100000,0.00084,,,side-point shared cohort,data/bb/accuracy.csv:row 32
+BB144,TEMPO-BP,0.004,0.4,730,100000,0.0073,91.68531,1278.0,centre single-path cohort (100000 shots),data/bb/accuracy.csv:row 15
+BB144,TEMPO-BP,0.005,0.5,616,15000,0.04106666666666667,,,side-point shared cohort,data/bb/accuracy.csv:row 48
+BB144,TEMPO-BP,0.006,0.6,1686,10000,0.1686,,,side-point shared cohort,data/bb/accuracy.csv:row 80
+BB72,DMem-BP,0.002,0.2,274,30000,0.009133333333333334,,,side-point shared cohort,data/bb/accuracy.csv:row 54
+BB72,DMem-BP,0.003,0.3,646,15000,0.04306666666666667,,,side-point shared cohort,data/bb/accuracy.csv:row 22
+BB72,DMem-BP,0.004,0.4,2440,20000,0.122,125.68405,3140.029999999995,centre single-path cohort (20000 shots),data/bb/accuracy.csv:row 4
+BB72,DMem-BP,0.005,0.5,3810,15000,0.254,,,side-point shared cohort,data/bb/accuracy.csv:row 38
+BB72,DMem-BP,0.006,0.6,4263,10000,0.4263,,,side-point shared cohort,data/bb/accuracy.csv:row 70
+BB72,DMem-warm,0.002,0.2,96,30000,0.0032,,,side-point shared cohort,data/bb/accuracy.csv:row 55
+BB72,DMem-warm,0.003,0.3,283,15000,0.018866666666666667,,,side-point shared cohort,data/bb/accuracy.csv:row 23
+BB72,DMem-warm,0.004,0.4,1150,20000,0.0575,49.70945,315.0099999999984,centre single-path cohort (20000 shots),data/bb/accuracy.csv:row 5
+BB72,DMem-warm,0.005,0.5,2061,15000,0.1374,,,side-point shared cohort,data/bb/accuracy.csv:row 39
+BB72,DMem-warm,0.006,0.6,2661,10000,0.2661,,,side-point shared cohort,data/bb/accuracy.csv:row 71
+BB72,Relay-BP-1,0.002,0.2,94,30000,0.0031333333333333335,,,side-point shared cohort,data/bb/relay1-accuracy.csv:row 8
+BB72,Relay-BP-1,0.003,0.3,272,15000,0.018133333333333335,,,side-point shared cohort,data/bb/relay1-accuracy.csv:row 4
+BB72,Relay-BP-1,0.004,0.4,2545,48000,0.053020833333333336,21.733208333333334,236.0,"centre ensemble cohort (48000 shots, 3 seeds)",data/bb/relay1-accuracy.csv:row 2
+BB72,Relay-BP-1,0.005,0.5,1948,15000,0.12986666666666666,,,side-point shared cohort,data/bb/relay1-accuracy.csv:row 6
+BB72,Relay-BP-1,0.006,0.6,2517,10000,0.2517,,,side-point shared cohort,data/bb/relay1-accuracy.csv:row 10
+BB72,TEMPO-BP,0.002,0.2,77,30000,0.0025666666666666667,,,side-point shared cohort,data/bb/accuracy.csv:row 56
+BB72,TEMPO-BP,0.003,0.3,232,15000,0.015466666666666667,,,side-point shared cohort,data/bb/accuracy.csv:row 24
+BB72,TEMPO-BP,0.004,0.4,929,20000,0.04645,67.7163,871.0399999999936,centre single-path cohort (20000 shots),data/bb/accuracy.csv:row 6
+BB72,TEMPO-BP,0.005,0.5,1702,15000,0.11346666666666666,,,side-point shared cohort,data/bb/accuracy.csv:row 40
+BB72,TEMPO-BP,0.006,0.6,2234,10000,0.2234,,,side-point shared cohort,data/bb/accuracy.csv:row 72

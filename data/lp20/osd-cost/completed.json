@@ -1,0 +1,17 @@
+{
+  "run_identity": "73b01b42ff2f1e7d3cd02cab405a32eb07cc43e344b30f432cc9d90deec7e732",
+  "spec": {
+    "code": "lp20",
+    "data_seeds": [
+      64110001
+    ],
+    "id": "cost-lp20-00-p001750000",
+    "p": 0.00175,
+    "rounds": 20,
+    "scope": "cost",
+    "shots_per_seed": 20,
+    "stage": "cost",
+    "timing_per_seed": 0
+  },
+  "time": "2026-11-03T19:53:57.783559+00:00"
+}

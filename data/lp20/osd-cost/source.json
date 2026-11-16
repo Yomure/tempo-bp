@@ -1,0 +1,13 @@
+{
+  "archive": "lp20-transfer-complete.tar.gz",
+  "member_prefix": "server/results/sgam-qldpc-circuit-xmemory-pilot-20261103-v1/cost-lp20-00-p001750000/",
+  "original_member_sha256": {
+    "blocks/accuracy-BP_OSD-64110001-000000.json": "f5d61b27f67558a4ec9554542c63356f5bf5f1e4818ad8c27492f4feae7ff4cb",
+    "blocks/accuracy-BP_OSD-64110001-000000.npz": "2febb9d59558dea91026d79dc12cdd270562856bd34e32fff91631ab8f1c616a",
+    "blocks/accuracy-BP_OSD-64110001-000016.json": "41e404a02f7abff42e5e1e136a8ff0a2808281817ad467d5e4aa5f150c034a72",
+    "blocks/accuracy-BP_OSD-64110001-000016.npz": "3bec5649e6a24825d02e912117bbb76f3473057eb2486621554f1db4432ed08f",
+    "completed.json": "cbf84a16e05c116f3a6ae616f372c1c450b65a2f0961234b5cacc606d2f525f4",
+    "summary.json": "e770b63a28674567057a8ac96d9c964b2893ec69c885f52478d24fc44b41fa6e"
+  },
+  "selection": "cost-stage summary, completion record, and BP_OSD saved-return blocks for 20 timing inputs"
+}

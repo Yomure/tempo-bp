@@ -1,0 +1,1636 @@
+{
+  "spec": {
+    "schema_version": 2,
+    "code": "gross_bb144",
+    "p": 0.004,
+    "shots": 100000,
+    "primary_test": {
+      "m": 15,
+      "outcome": "failures",
+      "test": "two-sided exact McNemar",
+      "alpha": 0.05
+    },
+    "sample_seed": 2026111303,
+    "member_seeds": [
+      1000,
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008,
+      1009,
+      1010,
+      1011,
+      1012,
+      1013,
+      1014
+    ],
+    "cap_per_member": 1205,
+    "members": 15,
+    "circuit_sha256": "8b0094bc7be35eb6595ed41efdcecf253a876e013a8a72c5784f8a64b27bb305",
+    "profile_sha256": "484554ac35e44814e973c1b4168bcea005f4dd6a1c0ea87575b0131e23dc4df5",
+    "runner_sha256": "2ca7538fcb239263dad5b75c62994e2914cb2b52eaedbfc987d282a246f4a83f",
+    "research_sources_sha256": {
+      "Cargo.lock": "6c92fd94d7f00b8a362ef98c3527a4c170d96c70cdcf55ad66e73ace020a6eb1",
+      "Cargo.toml": "ae99b4e95d8ef979d9c75271b4d41fe90f554a8528e423b3188411bb3f44e1d1",
+      "crates/tempo_bp/Cargo.toml": "49b065125c08c1ebc295a7828d3a3f3826f77959697c41eb50c426a36c0bfeae",
+      "crates/tempo_bp/src/decoder.rs": "991a39f50d09cb42be66cc193c309d0923e4a5c45c9b1c250db0a5205658e5be",
+      "crates/tempo_bp/src/graph.rs": "a9cd757e6ee36d7959eed8acdb0b5cb64948c61c2b0d93208aa3b52a8797462d",
+      "crates/tempo_bp/src/lib.rs": "a2224cfacfd75e6f941216934f7b9ed7ed7f6732d4662e143f315ab4a01f1c97",
+      "crates/tempo_bp/src/params.rs": "b1f9a05ab19aa9a8aaf995415ae409e42e9572257b957aeb2948317f0d578b75",
+      "crates/tempo_bp/src/peeling.rs": "e6d66382797624128cdbdb593786036e9260c4940dbca49d43fea6ca2f161a00",
+      "crates/tempo_bp/src/tests.rs": "23a519d76d5672acc87b0287b72af2c8b817e4c6f7ef14ebb503c35c897a65b2",
+      "crates/tempo_bp_py/Cargo.toml": "486b48ff83eef12d991323ee180a4cb55aee50b45f70ba1a0db12d4c2b8b769c",
+      "crates/tempo_bp_py/src/lib.rs": "d4217f3bd407f691036888d7331cee436fee65af8f7294d8203b5ba14e41128e",
+      "pyproject.toml": "428ac438edc0185db2b711d4359944c0eb2958b43774a77be0d24e7375d84a0b",
+      "python/tempo_ablate/__init__.py": "8859426ef1c39da3d46448ac3820390fecddc50c5663e98ae92831c932ed6c23",
+      "python/tempo_ablate/decoder.py": "6c6fd52f7861a618aacc9a687650ab7c4153a3f2110014ea6a29b78212085bea",
+      "python/tempo_ablate/dem.py": "3b2d4a8f3238f010972611c47f88e6291ce8d2544ee579186404654317ea64a3",
+      "python/tempo_ablate/ensemble.py": "3d3c2c59480c042dd9a6b0b4b5c450b71b20f6e16c00d79e88631137a89dd753",
+      "python/tempo_ablate/profiles/bb144-m15.json": "484554ac35e44814e973c1b4168bcea005f4dd6a1c0ea87575b0131e23dc4df5",
+      "python/tempo_ablate/profiles/bb144.json": "c804fb5c706d2762589bd6fae6d6454755a0421b4817e763d3d6e1502516e9b4",
+      "python/tempo_ablate/profiles/bb72-m10.json": "b4cd40ef83e30a35d057ea72ddf2f77cb6cca5a1d42d3747640edb7903d511d4",
+      "python/tempo_ablate/profiles/bb72.json": "aa553be76ac385c8a325db25da233a8fb3041d0582a45958548383d633e51d04",
+      "python/tempo_ablate/profiles.py": "ed63c1a3f6c110ccf65eed61242a099c95bf5a5f7c63db39796f5460f22f6583"
+    },
+    "core_binary_sha256": "141296dda53ad4e8598553432a8f0b40f2f232322a633a390c291e4a2bd13134",
+    "identity_receipt_sha256": "72b9c4bce5175965768c4078dd4d595e8b6f4d858786eff7a0ecc790fffccbdb",
+    "num_detectors": 936,
+    "num_observables": 12,
+    "num_dem_faults": 8784,
+    "diverse_params": [
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 4,
+        "alpha": 1.0,
+        "gamma_min": -0.08357692248615148,
+        "gamma_max": 0.8615232348902699,
+        "init_gamma_min": 0.24417828626227486,
+        "init_gamma_max": 0.3512685975278257,
+        "kappa0": 0.648176415108063,
+        "confidence_temperature": 2.944584622314502,
+        "beta": 0.8013811466186258,
+        "zeta": 0.042823093053742434,
+        "target_temperature": 2.1141892046044597,
+        "denominator_eps": 0.0001,
+        "seed": 1000,
+        "adapt": true,
+        "control_mode": 0
+      },
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 8,
+        "alpha": 1.0,
+        "gamma_min": -0.0392616090504104,
+        "gamma_max": 1.2225228085277307,
+        "init_gamma_min": 0.1594990335553819,
+        "init_gamma_max": 0.3621653315821515,
+        "kappa0": 0.5170101260722276,
+        "confidence_temperature": 3.0462548044438127,
+        "beta": 0.5741480248837199,
+        "zeta": 0.04959492291361228,
+        "target_temperature": 3.1902351107815727,
+        "denominator_eps": 0.0001,
+        "seed": 1001,
+        "adapt": true,
+        "control_mode": 0
+      },
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 4,
+        "alpha": 1.0,
+        "gamma_min": -0.10557762258667627,
+        "gamma_max": 1.0264676799626693,
+        "init_gamma_min": 0.2767081671769632,
+        "init_gamma_max": 0.29449399111077246,
+        "kappa0": 0.6276435778542819,
+        "confidence_temperature": 2.5265705772520106,
+        "beta": 0.8433912670694166,
+        "zeta": 0.059216620572478146,
+        "target_temperature": 1.6778769744017707,
+        "denominator_eps": 0.0001,
+        "seed": 1002,
+        "adapt": true,
+        "control_mode": 0
+      },
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 4,
+        "alpha": 1.0,
+        "gamma_min": -0.10314339566061335,
+        "gamma_max": 1.0081431653783632,
+        "init_gamma_min": 0.2869643147296222,
+        "init_gamma_max": 0.3098636678405235,
+        "kappa0": 0.6361995995188798,
+        "confidence_temperature": 2.681539001415428,
+        "beta": 0.8568236931311521,
+        "zeta": 0.058547026782354614,
+        "target_temperature": 2.072907228460699,
+        "denominator_eps": 0.0001,
+        "seed": 1003,
+        "adapt": true,
+        "control_mode": 0
+      },
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 4,
+        "alpha": 1.0,
+        "gamma_min": -0.09162092084011643,
+        "gamma_max": 0.967005199693432,
+        "init_gamma_min": 0.060101119132114814,
+        "init_gamma_max": 0.3207668385495585,
+        "kappa0": 0.6305192459389302,
+        "confidence_temperature": 2.491945167963748,
+        "beta": 0.8454797457767587,
+        "zeta": 0.03809863254641507,
+        "target_temperature": 1.708616565319766,
+        "denominator_eps": 0.0001,
+        "seed": 1004,
+        "adapt": true,
+        "control_mode": 0
+      },
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 4,
+        "alpha": 1.0,
+        "gamma_min": -0.030847622089549165,
+        "gamma_max": 0.9703580906000114,
+        "init_gamma_min": 0.3120078740312982,
+        "init_gamma_max": 0.37094140283830307,
+        "kappa0": 0.5992427961517647,
+        "confidence_temperature": 2.90199505322187,
+        "beta": 0.8277535455711612,
+        "zeta": 0.051696488552194185,
+        "target_temperature": 2.0157859780657725,
+        "denominator_eps": 0.0001,
+        "seed": 1005,
+        "adapt": true,
+        "control_mode": 0
+      },
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 8,
+        "alpha": 1.0,
+        "gamma_min": -0.049456258628160436,
+        "gamma_max": 1.187323590059294,
+        "init_gamma_min": -0.0018153056459910208,
+        "init_gamma_max": 0.4011002912594959,
+        "kappa0": 0.5286367127410879,
+        "confidence_temperature": 3.797408571984839,
+        "beta": 0.5540039182480141,
+        "zeta": 0.04225906203783651,
+        "target_temperature": 4.387961273741835,
+        "denominator_eps": 0.0001,
+        "seed": 1006,
+        "adapt": true,
+        "control_mode": 0
+      },
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 8,
+        "alpha": 1.0,
+        "gamma_min": -0.07944118457998164,
+        "gamma_max": 0.8991044775936724,
+        "init_gamma_min": 0.05709474782555582,
+        "init_gamma_max": 0.2425382523040938,
+        "kappa0": 0.5213610307922101,
+        "confidence_temperature": 1.6076685172881078,
+        "beta": 0.624351020823532,
+        "zeta": 0.06854668676694677,
+        "target_temperature": 3.4320557099342586,
+        "denominator_eps": 0.0001,
+        "seed": 1007,
+        "adapt": true,
+        "control_mode": 0
+      },
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 4,
+        "alpha": 1.0,
+        "gamma_min": -0.11164627884943502,
+        "gamma_max": 1.0339931817587424,
+        "init_gamma_min": 0.22294845502010519,
+        "init_gamma_max": 0.390240023689709,
+        "kappa0": 0.6150661708895634,
+        "confidence_temperature": 2.344936375948553,
+        "beta": 0.8923717549809489,
+        "zeta": 0.06635021323000398,
+        "target_temperature": 1.3289432090476734,
+        "denominator_eps": 0.0001,
+        "seed": 1008,
+        "adapt": true,
+        "control_mode": 0
+      },
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 8,
+        "alpha": 1.0,
+        "gamma_min": -0.0662062229017802,
+        "gamma_max": 1.2998324422782166,
+        "init_gamma_min": 0.0477228421069751,
+        "init_gamma_max": 0.4359978310347357,
+        "kappa0": 0.5677642075351538,
+        "confidence_temperature": 2.3533136081540205,
+        "beta": 0.6088571437412824,
+        "zeta": 0.04403618457832607,
+        "target_temperature": 3.0168669145348748,
+        "denominator_eps": 0.0001,
+        "seed": 1009,
+        "adapt": true,
+        "control_mode": 0
+      },
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 8,
+        "alpha": 1.0,
+        "gamma_min": -0.08361137023077936,
+        "gamma_max": 0.8231350278218698,
+        "init_gamma_min": 0.1488712354354169,
+        "init_gamma_max": 0.2593614265220502,
+        "kappa0": 0.5212714108794699,
+        "confidence_temperature": 1.743840280611424,
+        "beta": 0.5964389359226564,
+        "zeta": 0.07472011633580711,
+        "target_temperature": 3.053269127474361,
+        "denominator_eps": 0.0001,
+        "seed": 1010,
+        "adapt": true,
+        "control_mode": 0
+      },
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 4,
+        "alpha": 1.0,
+        "gamma_min": -0.10610822806347014,
+        "gamma_max": 1.0378318021285784,
+        "init_gamma_min": 0.29250551798450003,
+        "init_gamma_max": 0.3113066290797675,
+        "kappa0": 0.6148629556775846,
+        "confidence_temperature": 2.605194950968504,
+        "beta": 0.877760857941971,
+        "zeta": 0.058379349706022154,
+        "target_temperature": 1.323437446993696,
+        "denominator_eps": 0.0001,
+        "seed": 1011,
+        "adapt": true,
+        "control_mode": 0
+      },
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 8,
+        "alpha": 1.0,
+        "gamma_min": -0.039170319114919916,
+        "gamma_max": 1.299175052153442,
+        "init_gamma_min": -0.035518377972662336,
+        "init_gamma_max": 0.31592654283824195,
+        "kappa0": 0.5323553693457128,
+        "confidence_temperature": 2.989513061018141,
+        "beta": 0.5806805675941755,
+        "zeta": 0.051608787615329534,
+        "target_temperature": 3.588071675839623,
+        "denominator_eps": 0.0001,
+        "seed": 1012,
+        "adapt": true,
+        "control_mode": 0
+      },
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 8,
+        "alpha": 1.0,
+        "gamma_min": -0.053857965730373894,
+        "gamma_max": 0.7999056632200089,
+        "init_gamma_min": 0.18469857708296905,
+        "init_gamma_max": 0.22859324069650372,
+        "kappa0": 0.5563488536760093,
+        "confidence_temperature": 1.6049615130083554,
+        "beta": 0.6453477666839809,
+        "zeta": 0.05111764623206813,
+        "target_temperature": 2.7697983300214477,
+        "denominator_eps": 0.0001,
+        "seed": 1013,
+        "adapt": true,
+        "control_mode": 0
+      },
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 4,
+        "alpha": 1.0,
+        "gamma_min": -0.08190589243603137,
+        "gamma_max": 0.9734281622231465,
+        "init_gamma_min": 0.06561846145041499,
+        "init_gamma_max": 0.3455387872593675,
+        "kappa0": 0.6484366625243677,
+        "confidence_temperature": 2.815207027526326,
+        "beta": 0.8064114070729447,
+        "zeta": 0.03844867877004253,
+        "target_temperature": 1.6366720936535935,
+        "denominator_eps": 0.0001,
+        "seed": 1014,
+        "adapt": true,
+        "control_mode": 0
+      }
+    ],
+    "replica_params": [
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 4,
+        "alpha": 1.0,
+        "gamma_min": -0.08357692248615148,
+        "gamma_max": 0.8615232348902699,
+        "init_gamma_min": 0.24417828626227486,
+        "init_gamma_max": 0.3512685975278257,
+        "kappa0": 0.648176415108063,
+        "confidence_temperature": 2.944584622314502,
+        "beta": 0.8013811466186258,
+        "zeta": 0.042823093053742434,
+        "target_temperature": 2.1141892046044597,
+        "denominator_eps": 0.0001,
+        "seed": 1000,
+        "adapt": true,
+        "control_mode": 0
+      },
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 4,
+        "alpha": 1.0,
+        "gamma_min": -0.08357692248615148,
+        "gamma_max": 0.8615232348902699,
+        "init_gamma_min": 0.24417828626227486,
+        "init_gamma_max": 0.3512685975278257,
+        "kappa0": 0.648176415108063,
+        "confidence_temperature": 2.944584622314502,
+        "beta": 0.8013811466186258,
+        "zeta": 0.042823093053742434,
+        "target_temperature": 2.1141892046044597,
+        "denominator_eps": 0.0001,
+        "seed": 1001,
+        "adapt": true,
+        "control_mode": 0
+      },
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 4,
+        "alpha": 1.0,
+        "gamma_min": -0.08357692248615148,
+        "gamma_max": 0.8615232348902699,
+        "init_gamma_min": 0.24417828626227486,
+        "init_gamma_max": 0.3512685975278257,
+        "kappa0": 0.648176415108063,
+        "confidence_temperature": 2.944584622314502,
+        "beta": 0.8013811466186258,
+        "zeta": 0.042823093053742434,
+        "target_temperature": 2.1141892046044597,
+        "denominator_eps": 0.0001,
+        "seed": 1002,
+        "adapt": true,
+        "control_mode": 0
+      },
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 4,
+        "alpha": 1.0,
+        "gamma_min": -0.08357692248615148,
+        "gamma_max": 0.8615232348902699,
+        "init_gamma_min": 0.24417828626227486,
+        "init_gamma_max": 0.3512685975278257,
+        "kappa0": 0.648176415108063,
+        "confidence_temperature": 2.944584622314502,
+        "beta": 0.8013811466186258,
+        "zeta": 0.042823093053742434,
+        "target_temperature": 2.1141892046044597,
+        "denominator_eps": 0.0001,
+        "seed": 1003,
+        "adapt": true,
+        "control_mode": 0
+      },
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 4,
+        "alpha": 1.0,
+        "gamma_min": -0.08357692248615148,
+        "gamma_max": 0.8615232348902699,
+        "init_gamma_min": 0.24417828626227486,
+        "init_gamma_max": 0.3512685975278257,
+        "kappa0": 0.648176415108063,
+        "confidence_temperature": 2.944584622314502,
+        "beta": 0.8013811466186258,
+        "zeta": 0.042823093053742434,
+        "target_temperature": 2.1141892046044597,
+        "denominator_eps": 0.0001,
+        "seed": 1004,
+        "adapt": true,
+        "control_mode": 0
+      },
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 4,
+        "alpha": 1.0,
+        "gamma_min": -0.08357692248615148,
+        "gamma_max": 0.8615232348902699,
+        "init_gamma_min": 0.24417828626227486,
+        "init_gamma_max": 0.3512685975278257,
+        "kappa0": 0.648176415108063,
+        "confidence_temperature": 2.944584622314502,
+        "beta": 0.8013811466186258,
+        "zeta": 0.042823093053742434,
+        "target_temperature": 2.1141892046044597,
+        "denominator_eps": 0.0001,
+        "seed": 1005,
+        "adapt": true,
+        "control_mode": 0
+      },
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 4,
+        "alpha": 1.0,
+        "gamma_min": -0.08357692248615148,
+        "gamma_max": 0.8615232348902699,
+        "init_gamma_min": 0.24417828626227486,
+        "init_gamma_max": 0.3512685975278257,
+        "kappa0": 0.648176415108063,
+        "confidence_temperature": 2.944584622314502,
+        "beta": 0.8013811466186258,
+        "zeta": 0.042823093053742434,
+        "target_temperature": 2.1141892046044597,
+        "denominator_eps": 0.0001,
+        "seed": 1006,
+        "adapt": true,
+        "control_mode": 0
+      },
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 4,
+        "alpha": 1.0,
+        "gamma_min": -0.08357692248615148,
+        "gamma_max": 0.8615232348902699,
+        "init_gamma_min": 0.24417828626227486,
+        "init_gamma_max": 0.3512685975278257,
+        "kappa0": 0.648176415108063,
+        "confidence_temperature": 2.944584622314502,
+        "beta": 0.8013811466186258,
+        "zeta": 0.042823093053742434,
+        "target_temperature": 2.1141892046044597,
+        "denominator_eps": 0.0001,
+        "seed": 1007,
+        "adapt": true,
+        "control_mode": 0
+      },
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 4,
+        "alpha": 1.0,
+        "gamma_min": -0.08357692248615148,
+        "gamma_max": 0.8615232348902699,
+        "init_gamma_min": 0.24417828626227486,
+        "init_gamma_max": 0.3512685975278257,
+        "kappa0": 0.648176415108063,
+        "confidence_temperature": 2.944584622314502,
+        "beta": 0.8013811466186258,
+        "zeta": 0.042823093053742434,
+        "target_temperature": 2.1141892046044597,
+        "denominator_eps": 0.0001,
+        "seed": 1008,
+        "adapt": true,
+        "control_mode": 0
+      },
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 4,
+        "alpha": 1.0,
+        "gamma_min": -0.08357692248615148,
+        "gamma_max": 0.8615232348902699,
+        "init_gamma_min": 0.24417828626227486,
+        "init_gamma_max": 0.3512685975278257,
+        "kappa0": 0.648176415108063,
+        "confidence_temperature": 2.944584622314502,
+        "beta": 0.8013811466186258,
+        "zeta": 0.042823093053742434,
+        "target_temperature": 2.1141892046044597,
+        "denominator_eps": 0.0001,
+        "seed": 1009,
+        "adapt": true,
+        "control_mode": 0
+      },
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 4,
+        "alpha": 1.0,
+        "gamma_min": -0.08357692248615148,
+        "gamma_max": 0.8615232348902699,
+        "init_gamma_min": 0.24417828626227486,
+        "init_gamma_max": 0.3512685975278257,
+        "kappa0": 0.648176415108063,
+        "confidence_temperature": 2.944584622314502,
+        "beta": 0.8013811466186258,
+        "zeta": 0.042823093053742434,
+        "target_temperature": 2.1141892046044597,
+        "denominator_eps": 0.0001,
+        "seed": 1010,
+        "adapt": true,
+        "control_mode": 0
+      },
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 4,
+        "alpha": 1.0,
+        "gamma_min": -0.08357692248615148,
+        "gamma_max": 0.8615232348902699,
+        "init_gamma_min": 0.24417828626227486,
+        "init_gamma_max": 0.3512685975278257,
+        "kappa0": 0.648176415108063,
+        "confidence_temperature": 2.944584622314502,
+        "beta": 0.8013811466186258,
+        "zeta": 0.042823093053742434,
+        "target_temperature": 2.1141892046044597,
+        "denominator_eps": 0.0001,
+        "seed": 1011,
+        "adapt": true,
+        "control_mode": 0
+      },
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 4,
+        "alpha": 1.0,
+        "gamma_min": -0.08357692248615148,
+        "gamma_max": 0.8615232348902699,
+        "init_gamma_min": 0.24417828626227486,
+        "init_gamma_max": 0.3512685975278257,
+        "kappa0": 0.648176415108063,
+        "confidence_temperature": 2.944584622314502,
+        "beta": 0.8013811466186258,
+        "zeta": 0.042823093053742434,
+        "target_temperature": 2.1141892046044597,
+        "denominator_eps": 0.0001,
+        "seed": 1012,
+        "adapt": true,
+        "control_mode": 0
+      },
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 4,
+        "alpha": 1.0,
+        "gamma_min": -0.08357692248615148,
+        "gamma_max": 0.8615232348902699,
+        "init_gamma_min": 0.24417828626227486,
+        "init_gamma_max": 0.3512685975278257,
+        "kappa0": 0.648176415108063,
+        "confidence_temperature": 2.944584622314502,
+        "beta": 0.8013811466186258,
+        "zeta": 0.042823093053742434,
+        "target_temperature": 2.1141892046044597,
+        "denominator_eps": 0.0001,
+        "seed": 1013,
+        "adapt": true,
+        "control_mode": 0
+      },
+      {
+        "total_iter": 1205,
+        "warmup_iter": 0,
+        "update_interval": 4,
+        "alpha": 1.0,
+        "gamma_min": -0.08357692248615148,
+        "gamma_max": 0.8615232348902699,
+        "init_gamma_min": 0.24417828626227486,
+        "init_gamma_max": 0.3512685975278257,
+        "kappa0": 0.648176415108063,
+        "confidence_temperature": 2.944584622314502,
+        "beta": 0.8013811466186258,
+        "zeta": 0.042823093053742434,
+        "target_temperature": 2.1141892046044597,
+        "denominator_eps": 0.0001,
+        "seed": 1014,
+        "adapt": true,
+        "control_mode": 0
+      }
+    ]
+  },
+  "created_utc": "2026-11-13T06:13:14Z",
+  "machine": {
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 08:22:19) [Clang 14.0.6 ]",
+    "logical_cpus": 10,
+    "RAYON_NUM_THREADS": "8",
+    "versions": {
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "stim": "1.16.0",
+      "tempo-bp": "0.1.0",
+      "tempo-ablate": "0.1.0"
+    }
+  },
+  "input_paths": {
+    "circuit": "research/loop_gain_population/diversity_100k/inputs/circuit.stim",
+    "profile_json": "research/loop_gain_population/diversity_100k/research_core/python/tempo_ablate/profiles/bb144-m15.json",
+    "core_dir": "research/loop_gain_population/diversity_100k/research_core",
+    "identity_json": "research/loop_gain_population/diversity_100k/validation/identity.json"
+  },
+  "bit_identity_check": {
+    "passed": true,
+    "shots": 1000,
+    "cap": 1205,
+    "sample_seed": 2026111304,
+    "decoder_seed": 1000,
+    "member": 1,
+    "params": {
+      "total_iter": 1205,
+      "warmup_iter": 0,
+      "update_interval": 4,
+      "alpha": 1.0,
+      "gamma_min": -0.08357692248615148,
+      "gamma_max": 0.8615232348902699,
+      "init_gamma_min": 0.24417828626227486,
+      "init_gamma_max": 0.3512685975278257,
+      "kappa0": 0.648176415108063,
+      "confidence_temperature": 2.944584622314502,
+      "beta": 0.8013811466186258,
+      "zeta": 0.042823093053742434,
+      "target_temperature": 2.1141892046044597,
+      "denominator_eps": 0.0001,
+      "seed": 1000,
+      "adapt": true
+    },
+    "fields": {
+      "decoding": true,
+      "valid": true,
+      "iterations": true,
+      "gamma_updates": true,
+      "prior_cost": true,
+      "warmup_iterations": true,
+      "main_iterations": true
+    },
+    "initial_memory_bit_identical": true,
+    "initial_memory_shots": [
+      0,
+      1,
+      17,
+      999
+    ],
+    "production_binary": "research/loop_gain_population/research_core/venv/lib/python3.12/site-packages/tempo_bp/_core.cpython-312-darwin.so",
+    "research_binary": "research/loop_gain_population/diversity_100k/venv/lib/python3.12/site-packages/tempo_ablate/_core.cpython-312-darwin.so",
+    "production_binary_sha256": "b75b67e5cc9e1d8e01a20d7c7bd963bda4b4b15cb8983c59b879ee294be33cf1",
+    "research_binary_sha256": "141296dda53ad4e8598553432a8f0b40f2f232322a633a390c291e4a2bd13134",
+    "circuit_sha256": "8b0094bc7be35eb6595ed41efdcecf253a876e013a8a72c5784f8a64b27bb305",
+    "profile_sha256": "484554ac35e44814e973c1b4168bcea005f4dd6a1c0ea87575b0131e23dc4df5",
+    "arrays_sha256": "82fbb025f087c2dc1bee65a3e0870bd50a85fcb95f119f38a516114e6ea22bdb",
+    "plan_sha256": "010814f0d649686c59478f7d5caf30a2ee4c6bab511ecf021c586e66b080a271",
+    "script_sha256": "b9857435ed2b567c5105b06ef46e8b20b66272946d309ef25cfca7de5fe0c521",
+    "seconds": 7.255013917107135,
+    "machine": {
+      "system": "Darwin",
+      "release": "25.6.0",
+      "version": "Darwin Kernel Version 25.6.0: Fri Jul 31 19:18:49 PDT 2026; root:xnu-12377.161.14~5/RELEASE_ARM64_T6000",
+      "machine": "arm64",
+      "processor": "arm"
+    },
+    "python": "3.12.7",
+    "versions": {
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "stim": "1.16.0"
+    },
+    "threads": "8",
+    "scope": "Finite tested trajectories of frozen member 1; no universal floating-point equivalence claim."
+  },
+  "arm_parameter_audit": [
+    {
+      "member": 1,
+      "paired_seed": 1000,
+      "parameter_differences": {}
+    },
+    {
+      "member": 2,
+      "paired_seed": 1001,
+      "parameter_differences": {
+        "update_interval": [
+          8,
+          4
+        ],
+        "gamma_min": [
+          -0.0392616090504104,
+          -0.08357692248615148
+        ],
+        "gamma_max": [
+          1.2225228085277307,
+          0.8615232348902699
+        ],
+        "init_gamma_min": [
+          0.1594990335553819,
+          0.24417828626227486
+        ],
+        "init_gamma_max": [
+          0.3621653315821515,
+          0.3512685975278257
+        ],
+        "kappa0": [
+          0.5170101260722276,
+          0.648176415108063
+        ],
+        "confidence_temperature": [
+          3.0462548044438127,
+          2.944584622314502
+        ],
+        "beta": [
+          0.5741480248837199,
+          0.8013811466186258
+        ],
+        "zeta": [
+          0.04959492291361228,
+          0.042823093053742434
+        ],
+        "target_temperature": [
+          3.1902351107815727,
+          2.1141892046044597
+        ]
+      }
+    },
+    {
+      "member": 3,
+      "paired_seed": 1002,
+      "parameter_differences": {
+        "gamma_min": [
+          -0.10557762258667627,
+          -0.08357692248615148
+        ],
+        "gamma_max": [
+          1.0264676799626693,
+          0.8615232348902699
+        ],
+        "init_gamma_min": [
+          0.2767081671769632,
+          0.24417828626227486
+        ],
+        "init_gamma_max": [
+          0.29449399111077246,
+          0.3512685975278257
+        ],
+        "kappa0": [
+          0.6276435778542819,
+          0.648176415108063
+        ],
+        "confidence_temperature": [
+          2.5265705772520106,
+          2.944584622314502
+        ],
+        "beta": [
+          0.8433912670694166,
+          0.8013811466186258
+        ],
+        "zeta": [
+          0.059216620572478146,
+          0.042823093053742434
+        ],
+        "target_temperature": [
+          1.6778769744017707,
+          2.1141892046044597
+        ]
+      }
+    },
+    {
+      "member": 4,
+      "paired_seed": 1003,
+      "parameter_differences": {
+        "gamma_min": [
+          -0.10314339566061335,
+          -0.08357692248615148
+        ],
+        "gamma_max": [
+          1.0081431653783632,
+          0.8615232348902699
+        ],
+        "init_gamma_min": [
+          0.2869643147296222,
+          0.24417828626227486
+        ],
+        "init_gamma_max": [
+          0.3098636678405235,
+          0.3512685975278257
+        ],
+        "kappa0": [
+          0.6361995995188798,
+          0.648176415108063
+        ],
+        "confidence_temperature": [
+          2.681539001415428,
+          2.944584622314502
+        ],
+        "beta": [
+          0.8568236931311521,
+          0.8013811466186258
+        ],
+        "zeta": [
+          0.058547026782354614,
+          0.042823093053742434
+        ],
+        "target_temperature": [
+          2.072907228460699,
+          2.1141892046044597
+        ]
+      }
+    },
+    {
+      "member": 5,
+      "paired_seed": 1004,
+      "parameter_differences": {
+        "gamma_min": [
+          -0.09162092084011643,
+          -0.08357692248615148
+        ],
+        "gamma_max": [
+          0.967005199693432,
+          0.8615232348902699
+        ],
+        "init_gamma_min": [
+          0.060101119132114814,
+          0.24417828626227486
+        ],
+        "init_gamma_max": [
+          0.3207668385495585,
+          0.3512685975278257
+        ],
+        "kappa0": [
+          0.6305192459389302,
+          0.648176415108063
+        ],
+        "confidence_temperature": [
+          2.491945167963748,
+          2.944584622314502
+        ],
+        "beta": [
+          0.8454797457767587,
+          0.8013811466186258
+        ],
+        "zeta": [
+          0.03809863254641507,
+          0.042823093053742434
+        ],
+        "target_temperature": [
+          1.708616565319766,
+          2.1141892046044597
+        ]
+      }
+    },
+    {
+      "member": 6,
+      "paired_seed": 1005,
+      "parameter_differences": {
+        "gamma_min": [
+          -0.030847622089549165,
+          -0.08357692248615148
+        ],
+        "gamma_max": [
+          0.9703580906000114,
+          0.8615232348902699
+        ],
+        "init_gamma_min": [
+          0.3120078740312982,
+          0.24417828626227486
+        ],
+        "init_gamma_max": [
+          0.37094140283830307,
+          0.3512685975278257
+        ],
+        "kappa0": [
+          0.5992427961517647,
+          0.648176415108063
+        ],
+        "confidence_temperature": [
+          2.90199505322187,
+          2.944584622314502
+        ],
+        "beta": [
+          0.8277535455711612,
+          0.8013811466186258
+        ],
+        "zeta": [
+          0.051696488552194185,
+          0.042823093053742434
+        ],
+        "target_temperature": [
+          2.0157859780657725,
+          2.1141892046044597
+        ]
+      }
+    },
+    {
+      "member": 7,
+      "paired_seed": 1006,
+      "parameter_differences": {
+        "update_interval": [
+          8,
+          4
+        ],
+        "gamma_min": [
+          -0.049456258628160436,
+          -0.08357692248615148
+        ],
+        "gamma_max": [
+          1.187323590059294,
+          0.8615232348902699
+        ],
+        "init_gamma_min": [
+          -0.0018153056459910208,
+          0.24417828626227486
+        ],
+        "init_gamma_max": [
+          0.4011002912594959,
+          0.3512685975278257
+        ],
+        "kappa0": [
+          0.5286367127410879,
+          0.648176415108063
+        ],
+        "confidence_temperature": [
+          3.797408571984839,
+          2.944584622314502
+        ],
+        "beta": [
+          0.5540039182480141,
+          0.8013811466186258
+        ],
+        "zeta": [
+          0.04225906203783651,
+          0.042823093053742434
+        ],
+        "target_temperature": [
+          4.387961273741835,
+          2.1141892046044597
+        ]
+      }
+    },
+    {
+      "member": 8,
+      "paired_seed": 1007,
+      "parameter_differences": {
+        "update_interval": [
+          8,
+          4
+        ],
+        "gamma_min": [
+          -0.07944118457998164,
+          -0.08357692248615148
+        ],
+        "gamma_max": [
+          0.8991044775936724,
+          0.8615232348902699
+        ],
+        "init_gamma_min": [
+          0.05709474782555582,
+          0.24417828626227486
+        ],
+        "init_gamma_max": [
+          0.2425382523040938,
+          0.3512685975278257
+        ],
+        "kappa0": [
+          0.5213610307922101,
+          0.648176415108063
+        ],
+        "confidence_temperature": [
+          1.6076685172881078,
+          2.944584622314502
+        ],
+        "beta": [
+          0.624351020823532,
+          0.8013811466186258
+        ],
+        "zeta": [
+          0.06854668676694677,
+          0.042823093053742434
+        ],
+        "target_temperature": [
+          3.4320557099342586,
+          2.1141892046044597
+        ]
+      }
+    },
+    {
+      "member": 9,
+      "paired_seed": 1008,
+      "parameter_differences": {
+        "gamma_min": [
+          -0.11164627884943502,
+          -0.08357692248615148
+        ],
+        "gamma_max": [
+          1.0339931817587424,
+          0.8615232348902699
+        ],
+        "init_gamma_min": [
+          0.22294845502010519,
+          0.24417828626227486
+        ],
+        "init_gamma_max": [
+          0.390240023689709,
+          0.3512685975278257
+        ],
+        "kappa0": [
+          0.6150661708895634,
+          0.648176415108063
+        ],
+        "confidence_temperature": [
+          2.344936375948553,
+          2.944584622314502
+        ],
+        "beta": [
+          0.8923717549809489,
+          0.8013811466186258
+        ],
+        "zeta": [
+          0.06635021323000398,
+          0.042823093053742434
+        ],
+        "target_temperature": [
+          1.3289432090476734,
+          2.1141892046044597
+        ]
+      }
+    },
+    {
+      "member": 10,
+      "paired_seed": 1009,
+      "parameter_differences": {
+        "update_interval": [
+          8,
+          4
+        ],
+        "gamma_min": [
+          -0.0662062229017802,
+          -0.08357692248615148
+        ],
+        "gamma_max": [
+          1.2998324422782166,
+          0.8615232348902699
+        ],
+        "init_gamma_min": [
+          0.0477228421069751,
+          0.24417828626227486
+        ],
+        "init_gamma_max": [
+          0.4359978310347357,
+          0.3512685975278257
+        ],
+        "kappa0": [
+          0.5677642075351538,
+          0.648176415108063
+        ],
+        "confidence_temperature": [
+          2.3533136081540205,
+          2.944584622314502
+        ],
+        "beta": [
+          0.6088571437412824,
+          0.8013811466186258
+        ],
+        "zeta": [
+          0.04403618457832607,
+          0.042823093053742434
+        ],
+        "target_temperature": [
+          3.0168669145348748,
+          2.1141892046044597
+        ]
+      }
+    },
+    {
+      "member": 11,
+      "paired_seed": 1010,
+      "parameter_differences": {
+        "update_interval": [
+          8,
+          4
+        ],
+        "gamma_min": [
+          -0.08361137023077936,
+          -0.08357692248615148
+        ],
+        "gamma_max": [
+          0.8231350278218698,
+          0.8615232348902699
+        ],
+        "init_gamma_min": [
+          0.1488712354354169,
+          0.24417828626227486
+        ],
+        "init_gamma_max": [
+          0.2593614265220502,
+          0.3512685975278257
+        ],
+        "kappa0": [
+          0.5212714108794699,
+          0.648176415108063
+        ],
+        "confidence_temperature": [
+          1.743840280611424,
+          2.944584622314502
+        ],
+        "beta": [
+          0.5964389359226564,
+          0.8013811466186258
+        ],
+        "zeta": [
+          0.07472011633580711,
+          0.042823093053742434
+        ],
+        "target_temperature": [
+          3.053269127474361,
+          2.1141892046044597
+        ]
+      }
+    },
+    {
+      "member": 12,
+      "paired_seed": 1011,
+      "parameter_differences": {
+        "gamma_min": [
+          -0.10610822806347014,
+          -0.08357692248615148
+        ],
+        "gamma_max": [
+          1.0378318021285784,
+          0.8615232348902699
+        ],
+        "init_gamma_min": [
+          0.29250551798450003,
+          0.24417828626227486
+        ],
+        "init_gamma_max": [
+          0.3113066290797675,
+          0.3512685975278257
+        ],
+        "kappa0": [
+          0.6148629556775846,
+          0.648176415108063
+        ],
+        "confidence_temperature": [
+          2.605194950968504,
+          2.944584622314502
+        ],
+        "beta": [
+          0.877760857941971,
+          0.8013811466186258
+        ],
+        "zeta": [
+          0.058379349706022154,
+          0.042823093053742434
+        ],
+        "target_temperature": [
+          1.323437446993696,
+          2.1141892046044597
+        ]
+      }
+    },
+    {
+      "member": 13,
+      "paired_seed": 1012,
+      "parameter_differences": {
+        "update_interval": [
+          8,
+          4
+        ],
+        "gamma_min": [
+          -0.039170319114919916,
+          -0.08357692248615148
+        ],
+        "gamma_max": [
+          1.299175052153442,
+          0.8615232348902699
+        ],
+        "init_gamma_min": [
+          -0.035518377972662336,
+          0.24417828626227486
+        ],
+        "init_gamma_max": [
+          0.31592654283824195,
+          0.3512685975278257
+        ],
+        "kappa0": [
+          0.5323553693457128,
+          0.648176415108063
+        ],
+        "confidence_temperature": [
+          2.989513061018141,
+          2.944584622314502
+        ],
+        "beta": [
+          0.5806805675941755,
+          0.8013811466186258
+        ],
+        "zeta": [
+          0.051608787615329534,
+          0.042823093053742434
+        ],
+        "target_temperature": [
+          3.588071675839623,
+          2.1141892046044597
+        ]
+      }
+    },
+    {
+      "member": 14,
+      "paired_seed": 1013,
+      "parameter_differences": {
+        "update_interval": [
+          8,
+          4
+        ],
+        "gamma_min": [
+          -0.053857965730373894,
+          -0.08357692248615148
+        ],
+        "gamma_max": [
+          0.7999056632200089,
+          0.8615232348902699
+        ],
+        "init_gamma_min": [
+          0.18469857708296905,
+          0.24417828626227486
+        ],
+        "init_gamma_max": [
+          0.22859324069650372,
+          0.3512685975278257
+        ],
+        "kappa0": [
+          0.5563488536760093,
+          0.648176415108063
+        ],
+        "confidence_temperature": [
+          1.6049615130083554,
+          2.944584622314502
+        ],
+        "beta": [
+          0.6453477666839809,
+          0.8013811466186258
+        ],
+        "zeta": [
+          0.05111764623206813,
+          0.042823093053742434
+        ],
+        "target_temperature": [
+          2.7697983300214477,
+          2.1141892046044597
+        ]
+      }
+    },
+    {
+      "member": 15,
+      "paired_seed": 1014,
+      "parameter_differences": {
+        "gamma_min": [
+          -0.08190589243603137,
+          -0.08357692248615148
+        ],
+        "gamma_max": [
+          0.9734281622231465,
+          0.8615232348902699
+        ],
+        "init_gamma_min": [
+          0.06561846145041499,
+          0.24417828626227486
+        ],
+        "init_gamma_max": [
+          0.3455387872593675,
+          0.3512685975278257
+        ],
+        "kappa0": [
+          0.6484366625243677,
+          0.648176415108063
+        ],
+        "confidence_temperature": [
+          2.815207027526326,
+          2.944584622314502
+        ],
+        "beta": [
+          0.8064114070729447,
+          0.8013811466186258
+        ],
+        "zeta": [
+          0.03844867877004253,
+          0.042823093053742434
+        ],
+        "target_temperature": [
+          1.6366720936535935,
+          2.1141892046044597
+        ]
+      }
+    }
+  ],
+  "initialization_coupling_check": [
+    {
+      "member": 1,
+      "normalized_uniform_max_abs_difference": 0.0
+    },
+    {
+      "member": 2,
+      "normalized_uniform_max_abs_difference": 6.661338147750939e-16
+    },
+    {
+      "member": 3,
+      "normalized_uniform_max_abs_difference": 3.3306690738754696e-15
+    },
+    {
+      "member": 4,
+      "normalized_uniform_max_abs_difference": 2.55351295663786e-15
+    },
+    {
+      "member": 5,
+      "normalized_uniform_max_abs_difference": 5.551115123125783e-16
+    },
+    {
+      "member": 6,
+      "normalized_uniform_max_abs_difference": 9.992007221626409e-16
+    },
+    {
+      "member": 7,
+      "normalized_uniform_max_abs_difference": 5.551115123125783e-16
+    },
+    {
+      "member": 8,
+      "normalized_uniform_max_abs_difference": 5.551115123125783e-16
+    },
+    {
+      "member": 9,
+      "normalized_uniform_max_abs_difference": 6.661338147750939e-16
+    },
+    {
+      "member": 10,
+      "normalized_uniform_max_abs_difference": 5.551115123125783e-16
+    },
+    {
+      "member": 11,
+      "normalized_uniform_max_abs_difference": 6.661338147750939e-16
+    },
+    {
+      "member": 12,
+      "normalized_uniform_max_abs_difference": 2.886579864025407e-15
+    },
+    {
+      "member": 13,
+      "normalized_uniform_max_abs_difference": 5.551115123125783e-16
+    },
+    {
+      "member": 14,
+      "normalized_uniform_max_abs_difference": 8.881784197001252e-16
+    },
+    {
+      "member": 15,
+      "normalized_uniform_max_abs_difference": 5.551115123125783e-16
+    }
+  ],
+  "method": {
+    "random_pairing": "Same per-position seed and global shot index; same underlying uniform variates.",
+    "initial_fields": "Different frozen initialization intervals give different actual gamma fields for members 2-15.",
+    "selection": "Minimum prior LLR cost among valid corrections; exact ties choose earliest member.",
+    "invalid_fallback": "Member 1 when all members are invalid; always counted as failure.",
+    "oracle": "At least one valid correction has the true observable class; diagnostic only.",
+    "depth": "Per-shot maximum executed iterations over prefix; ideal parallel iteration depth, not wall time.",
+    "distinct": "Exact byte equality of packed complete DEM-fault correction vectors, valid members only.",
+    "confidence": "Marginal rate intervals are 95% Wilson; paired tests are two-sided exact McNemar.",
+    "multiplicity": "One pre-specified primary test: selected failure at m=15, two-sided exact McNemar, alpha=0.05; all other curves are descriptive."
+  },
+  "cohort_sha256": "5b5a86e079f02387b70d98ea58e52d272049c2acdf641856143a08c8afa60330",
+  "completed_members": {
+    "diverse_01": {
+      "sha256": "bdd1564eac1b6f08f4b99f90a3160e99994cba908156a6bebb1a6a53e45a6504",
+      "seconds": 231.48443287494592,
+      "failures": 1360,
+      "not_converged": 1002,
+      "nonfinite": 0
+    },
+    "replicas_01": {
+      "sha256": "bdd1564eac1b6f08f4b99f90a3160e99994cba908156a6bebb1a6a53e45a6504",
+      "seconds": 0.0,
+      "failures": 1360,
+      "not_converged": 1002,
+      "nonfinite": 0,
+      "reused_identical_member": "diverse_01"
+    },
+    "diverse_02": {
+      "sha256": "4f374f34f255ef6e0a6a63655c907e5a32afc092712cf0e57a795d9520be6e90",
+      "seconds": 206.0428565419279,
+      "failures": 1460,
+      "not_converged": 801,
+      "nonfinite": 0
+    },
+    "replicas_02": {
+      "sha256": "82f9129469d9a95fd77d0c35460433d47801ea5206f0629f9c5320cd8b8e16be",
+      "seconds": 231.14460833417252,
+      "failures": 1359,
+      "not_converged": 1023,
+      "nonfinite": 0
+    },
+    "diverse_03": {
+      "sha256": "57ca4fd9b4ab182ecc579c20b3faa370ab5fc71d81a5be25dde16149183f96df",
+      "seconds": 226.08985979203135,
+      "failures": 1383,
+      "not_converged": 865,
+      "nonfinite": 0
+    },
+    "replicas_03": {
+      "sha256": "6c57ed689b0ef12eaa649aa9c73644efd661247b299644c86e682299147a0c6d",
+      "seconds": 231.8535265000537,
+      "failures": 1373,
+      "not_converged": 1017,
+      "nonfinite": 0
+    },
+    "diverse_04": {
+      "sha256": "39c1f2165c728fc722fbd48e08ac599daf5f2b7cf0e4b9491961eecb1eef6725",
+      "seconds": 229.00539833400398,
+      "failures": 1375,
+      "not_converged": 861,
+      "nonfinite": 0
+    },
+    "replicas_04": {
+      "sha256": "36e22fc422bf1962ceb022c6b8f5f00bb0ff0a73c6ccca00ce5f53c2f7cbc500",
+      "seconds": 233.1083253750112,
+      "failures": 1389,
+      "not_converged": 1044,
+      "nonfinite": 0
+    },
+    "diverse_05": {
+      "sha256": "662b353273d9d002d358c59530915e5153166a4fcb8527e6f8c7c01000b31fd2",
+      "seconds": 229.88401050004177,
+      "failures": 1311,
+      "not_converged": 841,
+      "nonfinite": 0
+    },
+    "replicas_05": {
+      "sha256": "c23ce111a08846442238fd167dcc550fa1e4730b4a0913a88fab153c0a1f6115",
+      "seconds": 230.30567966704257,
+      "failures": 1339,
+      "not_converged": 983,
+      "nonfinite": 0
+    },
+    "diverse_06": {
+      "sha256": "94a0b2c62c8713c233b2b1a015d0ffd858ac8010b52ad2eeeac814773839178d",
+      "seconds": 234.87837891606614,
+      "failures": 1628,
+      "not_converged": 1031,
+      "nonfinite": 0
+    },
+    "replicas_06": {
+      "sha256": "dccced7ec3f2b3121794839ae797fd859d3cb7ae038a9957f19a82c2ab1b11b2",
+      "seconds": 230.2355754999444,
+      "failures": 1344,
+      "not_converged": 1003,
+      "nonfinite": 0
+    },
+    "diverse_07": {
+      "sha256": "54817d92e1428bdaa1091ca9d89b1eae1b74d6ac711e588edf3d0bda8df38dca",
+      "seconds": 213.44492833386175,
+      "failures": 1421,
+      "not_converged": 826,
+      "nonfinite": 0
+    },
+    "replicas_07": {
+      "sha256": "19d00042d4e115fba9e38b44f2d6eefe9e6b1364ba20ff064f5629c0b8fe4342",
+      "seconds": 231.53838545782492,
+      "failures": 1371,
+      "not_converged": 1025,
+      "nonfinite": 0
+    },
+    "diverse_08": {
+      "sha256": "806799c20182b007b18347d0331c8458d316c1a94bb5bcc191a58587a35166b9",
+      "seconds": 214.5000451670494,
+      "failures": 1354,
+      "not_converged": 971,
+      "nonfinite": 0
+    },
+    "replicas_08": {
+      "sha256": "8c00c615dacc282e0d185343a2accd3d2245b408a7b0a14139ccd949895f5bb3",
+      "seconds": 232.490615000017,
+      "failures": 1395,
+      "not_converged": 998,
+      "nonfinite": 0
+    },
+    "diverse_09": {
+      "sha256": "b0451386b0acee31934d009021c237ad2c8132d76bed672db558c4ddad8837d3",
+      "seconds": 230.01310545788147,
+      "failures": 1465,
+      "not_converged": 848,
+      "nonfinite": 0
+    },
+    "replicas_09": {
+      "sha256": "6def38abc8abd403b14c8ff570c22b5ecb591b64fdcc5ec5c04d06464a128d93",
+      "seconds": 229.625954791205,
+      "failures": 1365,
+      "not_converged": 1014,
+      "nonfinite": 0
+    },
+    "diverse_10": {
+      "sha256": "ba023bf0cc7942c1cd72b57c7fec13526ec5c7c5bc0bd5b640acb5a93d25ab9e",
+      "seconds": 207.64583741687238,
+      "failures": 1512,
+      "not_converged": 677,
+      "nonfinite": 0
+    },
+    "replicas_10": {
+      "sha256": "62660c648a108c6106c286e28958490ee54d47bd3f95a870e64d4f53ab962f70",
+      "seconds": 229.4056536660064,
+      "failures": 1353,
+      "not_converged": 990,
+      "nonfinite": 0
+    },
+    "diverse_11": {
+      "sha256": "d04db74f5a5256a2c4f59052e53fef70c21ed28699ada62334da6dfa6c26e7a2",
+      "seconds": 211.20090316585265,
+      "failures": 1428,
+      "not_converged": 1086,
+      "nonfinite": 0
+    },
+    "replicas_11": {
+      "sha256": "bb0866649c26ede855d3be1c28c34a49d9b394827ef39108e6db92835511ee73",
+      "seconds": 229.175322790863,
+      "failures": 1364,
+      "not_converged": 991,
+      "nonfinite": 0
+    },
+    "diverse_12": {
+      "sha256": "aa0487feb738be6e9ec78b8c2be262aa137d9fba9c05ad7d4d36028e47e9777a",
+      "seconds": 226.90475312503986,
+      "failures": 1444,
+      "not_converged": 850,
+      "nonfinite": 0
+    },
+    "replicas_12": {
+      "sha256": "842ea2b31e317552c2eb6ed6ce64e440d8d1ec466f72612ec938a6bd004128b0",
+      "seconds": 228.75772920786403,
+      "failures": 1348,
+      "not_converged": 992,
+      "nonfinite": 0
+    },
+    "diverse_13": {
+      "sha256": "7ad8e19d1bd9356d62a71690c25c620464543fb4da8be0ac6cbf61c9063110a3",
+      "seconds": 213.03614579117857,
+      "failures": 1567,
+      "not_converged": 742,
+      "nonfinite": 0
+    },
+    "replicas_13": {
+      "sha256": "185efd25e0dfad005be61f893479e028fb86a3d848d8d068c11e270a4cf14944",
+      "seconds": 233.0625047921203,
+      "failures": 1416,
+      "not_converged": 1034,
+      "nonfinite": 0
+    },
+    "diverse_14": {
+      "sha256": "192b61c9b8c0ae39ba00d287cc8c0ae5a4df6d761d48f73b3c01dc3be005fb32",
+      "seconds": 209.12076491699554,
+      "failures": 1348,
+      "not_converged": 975,
+      "nonfinite": 0
+    },
+    "replicas_14": {
+      "sha256": "656ff23d60a7e1d99d300d8926e21dc2ef3e5d2f4a292de4512e7b9eda72ec87",
+      "seconds": 233.8023430830799,
+      "failures": 1345,
+      "not_converged": 999,
+      "nonfinite": 0
+    },
+    "diverse_15": {
+      "sha256": "aa580ce0244cd65daee99434259c2cbfd22369bf3f681e0410d776982250a28b",
+      "seconds": 231.90372549998574,
+      "failures": 1285,
+      "not_converged": 852,
+      "nonfinite": 0
+    },
+    "replicas_15": {
+      "sha256": "3fecbe8c9ab3bb5d15e451a19e0de329aa9d663dbd66cbfba96ed0331a1d3f5d",
+      "seconds": 248.01130625000224,
+      "failures": 1375,
+      "not_converged": 1018,
+      "nonfinite": 0
+    }
+  }
+}

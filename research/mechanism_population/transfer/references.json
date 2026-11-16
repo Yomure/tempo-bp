@@ -1,0 +1,230 @@
+{
+  "kasai": {
+    "original_circuit_sha256": "82e676477a8a6cea63219bb92bd21d137bbba07208884899fccac135b8e30cda",
+    "original_input_metadata": {
+      "sha256": "61e4c7fa4609042e1444fec9355df0e1946e958ab3214ca753dfe4769f029934",
+      "H_shape": [
+        3744,
+        77184
+      ],
+      "H_nnz": 386040,
+      "O_shape": [
+        580,
+        77184
+      ]
+    },
+    "p": 0.0006875,
+    "rounds": 12,
+    "paper_cap": 10000,
+    "rates_source": "data/kasai/accuracy-rates.csv",
+    "rates_source_sha256": "c09fbca49a1e690dba751c212685b3eccb9f59d8db0f43e24d0d5a31c302a10c",
+    "paper_rates": {
+      "BP": {
+        "code": "kasai",
+        "p": "0.0006875",
+        "method": "BP",
+        "N": "2000",
+        "failures": "301",
+        "rate": "0.1505",
+        "wilson_low": "0.13550019863222196",
+        "wilson_high": "0.1668398174173738",
+        "zero_one_sided_upper95": "",
+        "origin": "reused_center",
+        "invalid": "301",
+        "valid_logical": "0",
+        "numeric_nonfinite": "0"
+      },
+      "SGAM": {
+        "code": "kasai",
+        "p": "0.0006875",
+        "method": "SGAM",
+        "N": "2000",
+        "failures": "36",
+        "rate": "0.018",
+        "wilson_low": "0.01302999144428223",
+        "wilson_high": "0.024818042134845595",
+        "zero_one_sided_upper95": "",
+        "origin": "reused_center",
+        "invalid": "36",
+        "valid_logical": "0",
+        "numeric_nonfinite": "0"
+      }
+    }
+  },
+  "lp20": {
+    "original_circuit_sha256": "5ac0cde2b737cd96101310a6b505afdf467bc7bfd59c7cd0302e3ab59e3d472d",
+    "original_input_metadata": {
+      "sha256": "a63a4552c225a0a8fe5ea9bca7d1bb776f460ab7d075a90648c80f0bb860b927",
+      "H_shape": [
+        10395,
+        139722
+      ],
+      "H_nnz": 700800,
+      "O_shape": [
+        148,
+        139722
+      ]
+    },
+    "p": 0.00175,
+    "rounds": 20,
+    "paper_cap": 10000,
+    "rates_source": "data/lp20/accuracy-rates.csv",
+    "rates_source_sha256": "0e000e3068ba15c1e44f99917054fc10b6e28a82c2b7a1c380696f977dfa383c",
+    "paper_rates": {
+      "BP": {
+        "code": "lp20",
+        "p": "0.00175",
+        "method": "BP",
+        "N": "2000",
+        "failures": "300",
+        "rate": "0.15",
+        "wilson_low": "0.1350225249497082",
+        "wilson_high": "0.1663194081471688",
+        "zero_one_sided_upper95": "",
+        "origin": "reused_center",
+        "invalid": "300",
+        "valid_logical": "0",
+        "numeric_nonfinite": "0"
+      },
+      "SGAM": {
+        "code": "lp20",
+        "p": "0.00175",
+        "method": "SGAM",
+        "N": "2000",
+        "failures": "17",
+        "rate": "0.0085",
+        "wilson_low": "0.005313767739685552",
+        "wilson_high": "0.013570689737786079",
+        "zero_one_sided_upper95": "",
+        "origin": "reused_center",
+        "invalid": "17",
+        "valid_logical": "0",
+        "numeric_nonfinite": "0"
+      }
+    }
+  },
+  "coset128": {
+    "original_input_metadata": {
+      "sha256": "7b2df886a2ac5e25b838a0926299553073e9b2a1fda159266638cf9229ad64e1",
+      "H_shape": [
+        832,
+        10880
+      ],
+      "H_nnz": 57344,
+      "O_shape": [
+        16,
+        10880
+      ]
+    },
+    "original_circuit_sha256": "6149d2a58a7ea9ccad3405f6aeccebc9fce4601d6d65754dc7ccd4cbebf6d8a5",
+    "p": 0.004,
+    "rounds": 12,
+    "paper_cap": 10000,
+    "rates_source": "data/coset128/accuracy-rates.csv",
+    "rates_source_sha256": "1758a6dcb47610b46eb748b9c2e25c044d0c3e80a3089f2718eb0ac45ec845e4",
+    "paper_rates": {
+      "BP": {
+        "code": "coset128",
+        "p": "0.004",
+        "method": "BP",
+        "display_method": "BP",
+        "N": "10000",
+        "failures": "2631",
+        "rate": "0.2631",
+        "wilson_low": "0.25456210710668414",
+        "wilson_high": "0.27181983132134235",
+        "zero_one_sided_upper95": "",
+        "origin": "post_observation_pooled10000",
+        "rounds": "12",
+        "logical_X_components": "16",
+        "invalid": "2627",
+        "valid_logical": "4",
+        "observable_mismatch": "2593",
+        "numeric_nonfinite": "0"
+      },
+      "SGAM": {
+        "code": "coset128",
+        "p": "0.004",
+        "method": "SGAM",
+        "display_method": "SGAM",
+        "N": "10000",
+        "failures": "330",
+        "rate": "0.033",
+        "wilson_low": "0.02967419810234849",
+        "wilson_high": "0.03668445637586344",
+        "zero_one_sided_upper95": "",
+        "origin": "post_observation_pooled10000",
+        "rounds": "12",
+        "logical_X_components": "16",
+        "invalid": "225",
+        "valid_logical": "105",
+        "observable_mismatch": "330",
+        "numeric_nonfinite": "0"
+      }
+    }
+  },
+  "mitten540": {
+    "original_input_metadata": {
+      "sha256": "cf2bde7f7ee80d2cbf8754a36a0cc95b426c73b0d015866b3bfd6c29e04ccfa5",
+      "H_shape": [
+        4104,
+        62748
+      ],
+      "H_nnz": 424656,
+      "O_shape": [
+        108,
+        62748
+      ]
+    },
+    "p": 0.0011250000000000001,
+    "rounds": 18,
+    "paper_cap": 10000,
+    "rates_source": "data/mitten/accuracy-rates.csv",
+    "rates_source_sha256": "410a87410ce6efc79459d926528aeff2bb224679b4575e23c890f1ce5ab7e8ea",
+    "paper_rates": {
+      "BP": {
+        "code": "mitten540",
+        "p": "0.0011250000000000001",
+        "method": "BP",
+        "display_method": "BP",
+        "N": "2000",
+        "failures": "170",
+        "rate": "0.085",
+        "wilson_low": "0.07355910081272696",
+        "wilson_high": "0.09803204843071298",
+        "zero_one_sided_upper95": "",
+        "origin": "new_formal",
+        "rounds": "18",
+        "logical_X_components": "108",
+        "invalid": "170",
+        "valid_logical": "0",
+        "observable_mismatch": "146",
+        "numeric_nonfinite": "0"
+      },
+      "SGAM": {
+        "code": "mitten540",
+        "p": "0.0011250000000000001",
+        "method": "SGAM",
+        "display_method": "TEMPO-BP",
+        "N": "2000",
+        "failures": "8",
+        "rate": "0.004",
+        "wilson_low": "0.0020282466069651696",
+        "wilson_high": "0.007873464296037741",
+        "zero_one_sided_upper95": "",
+        "origin": "new_formal",
+        "rounds": "18",
+        "logical_X_components": "108",
+        "invalid": "8",
+        "valid_logical": "0",
+        "observable_mismatch": "5",
+        "numeric_nonfinite": "0"
+      }
+    },
+    "original_circuit_sha256": "3ea657252f9e9145a5cc67528fca76ad95a3851e5736bbcbd743463da27f96d7",
+    "original_circuit_source": {
+      "archive": "data/mitten/raw/mitten540-complete.tar.gz",
+      "member": "results/tempo-mitten540-transfer-uniform-20261110-v1/formal-mitten540-02-p001125000/circuit.stim"
+    }
+  }
+}

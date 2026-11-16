@@ -1,0 +1,772 @@
+{
+  "scope": "All final control windows of the six successful paths in the existing eight-input cohort",
+  "sample_indices": [
+    7,
+    25,
+    27,
+    29,
+    34,
+    43,
+    53,
+    55
+  ],
+  "seed": 2026111208,
+  "cap": 400,
+  "prefix_iterations": [
+    16,
+    132,
+    67,
+    400,
+    280,
+    31,
+    167,
+    400
+  ],
+  "prefix_active_shot_iterations": 1493,
+  "prefix_reproduced": true,
+  "new_syndrome_samples": 0,
+  "native_decoder_calls": 0,
+  "windows": [
+    {
+      "shot": 0,
+      "sample_index": 7,
+      "t": 12,
+      "horizon": 4,
+      "upper_count": 7,
+      "interior_count": 1,
+      "variants": {
+        "tempo": {
+          "valid": true,
+          "first_hit": 4,
+          "steps": [
+            {
+              "offset": 1,
+              "unsatisfied": 5,
+              "minimum_belief_margin": 1.009280135915347,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 2,
+              "unsatisfied": 3,
+              "minimum_belief_margin": 1.2038637997545343,
+              "observable_mismatch": false
+            },
+            {
+              "offset": 3,
+              "unsatisfied": 3,
+              "minimum_belief_margin": 0.17728668796195324,
+              "observable_mismatch": false
+            },
+            {
+              "offset": 4,
+              "unsatisfied": 0,
+              "minimum_belief_margin": 0.09731033820791346,
+              "observable_mismatch": false
+            }
+          ]
+        },
+        "remove_upper": {
+          "valid": false,
+          "first_hit": null,
+          "steps": [
+            {
+              "offset": 1,
+              "unsatisfied": 5,
+              "minimum_belief_margin": 1.3600304266629006,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 2,
+              "unsatisfied": 3,
+              "minimum_belief_margin": 1.2616400219329766,
+              "observable_mismatch": false
+            },
+            {
+              "offset": 3,
+              "unsatisfied": 2,
+              "minimum_belief_margin": 1.4704473920117946,
+              "observable_mismatch": false
+            },
+            {
+              "offset": 4,
+              "unsatisfied": 3,
+              "minimum_belief_margin": 0.59223062649348,
+              "observable_mismatch": false
+            }
+          ]
+        },
+        "remove_interior": {
+          "valid": true,
+          "first_hit": 4,
+          "steps": [
+            {
+              "offset": 1,
+              "unsatisfied": 5,
+              "minimum_belief_margin": 1.009280135915347,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 2,
+              "unsatisfied": 3,
+              "minimum_belief_margin": 1.2038637997545343,
+              "observable_mismatch": false
+            },
+            {
+              "offset": 3,
+              "unsatisfied": 3,
+              "minimum_belief_margin": 0.17728668796195324,
+              "observable_mismatch": false
+            },
+            {
+              "offset": 4,
+              "unsatisfied": 0,
+              "minimum_belief_margin": 0.09731033820791346,
+              "observable_mismatch": false
+            }
+          ]
+        },
+        "always_lower": {
+          "valid": false,
+          "first_hit": null,
+          "steps": [
+            {
+              "offset": 1,
+              "unsatisfied": 5,
+              "minimum_belief_margin": 1.3600304266629006,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 2,
+              "unsatisfied": 3,
+              "minimum_belief_margin": 1.2616400219329766,
+              "observable_mismatch": false
+            },
+            {
+              "offset": 3,
+              "unsatisfied": 2,
+              "minimum_belief_margin": 1.4704473920117946,
+              "observable_mismatch": false
+            },
+            {
+              "offset": 4,
+              "unsatisfied": 3,
+              "minimum_belief_margin": 0.59223062649348,
+              "observable_mismatch": false
+            }
+          ]
+        }
+      },
+      "final_decision_difference": {
+        "tempo": 0,
+        "remove_upper": 1,
+        "remove_interior": 0,
+        "always_lower": 1
+      },
+      "packet": "tmp/tempo_causal_escape_20261112/terminal_shot0_t12.npz",
+      "packet_sha256": "2ec284cad0f9000b9102b49bf9572d7c5df9406ae71d7159f76646b666acf429"
+    },
+    {
+      "shot": 1,
+      "sample_index": 25,
+      "t": 128,
+      "horizon": 4,
+      "upper_count": 29,
+      "interior_count": 11,
+      "variants": {
+        "tempo": {
+          "valid": true,
+          "first_hit": 4,
+          "steps": [
+            {
+              "offset": 1,
+              "unsatisfied": 6,
+              "minimum_belief_margin": 0.06458848882592338,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 2,
+              "unsatisfied": 8,
+              "minimum_belief_margin": 0.10593405771830255,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 3,
+              "unsatisfied": 5,
+              "minimum_belief_margin": 0.7255923384331986,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 4,
+              "unsatisfied": 0,
+              "minimum_belief_margin": 2.2816582192611534,
+              "observable_mismatch": false
+            }
+          ]
+        },
+        "remove_upper": {
+          "valid": false,
+          "first_hit": null,
+          "steps": [
+            {
+              "offset": 1,
+              "unsatisfied": 6,
+              "minimum_belief_margin": 0.06458848882592338,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 2,
+              "unsatisfied": 8,
+              "minimum_belief_margin": 0.2146334466231279,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 3,
+              "unsatisfied": 5,
+              "minimum_belief_margin": 0.5268854549359272,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 4,
+              "unsatisfied": 3,
+              "minimum_belief_margin": 0.4078441111489113,
+              "observable_mismatch": false
+            }
+          ]
+        },
+        "remove_interior": {
+          "valid": false,
+          "first_hit": null,
+          "steps": [
+            {
+              "offset": 1,
+              "unsatisfied": 8,
+              "minimum_belief_margin": 0.1285715901063691,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 2,
+              "unsatisfied": 6,
+              "minimum_belief_margin": 0.48992434115314065,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 3,
+              "unsatisfied": 2,
+              "minimum_belief_margin": 0.1229375443418097,
+              "observable_mismatch": false
+            },
+            {
+              "offset": 4,
+              "unsatisfied": 6,
+              "minimum_belief_margin": 1.171408643892618,
+              "observable_mismatch": true
+            }
+          ]
+        },
+        "always_lower": {
+          "valid": false,
+          "first_hit": null,
+          "steps": [
+            {
+              "offset": 1,
+              "unsatisfied": 8,
+              "minimum_belief_margin": 0.1285715901063691,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 2,
+              "unsatisfied": 6,
+              "minimum_belief_margin": 0.9191075428356883,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 3,
+              "unsatisfied": 5,
+              "minimum_belief_margin": 0.4465758253313732,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 4,
+              "unsatisfied": 3,
+              "minimum_belief_margin": 0.911498549855382,
+              "observable_mismatch": false
+            }
+          ]
+        }
+      },
+      "final_decision_difference": {
+        "tempo": 0,
+        "remove_upper": 1,
+        "remove_interior": 1,
+        "always_lower": 2
+      },
+      "packet": "tmp/tempo_causal_escape_20261112/terminal_shot1_t128.npz",
+      "packet_sha256": "ec4052bd5fef790c915f27cc7597359ba251f19dd91f5e03567ea9b4ac4646cf"
+    },
+    {
+      "shot": 2,
+      "sample_index": 27,
+      "t": 64,
+      "horizon": 3,
+      "upper_count": 9,
+      "interior_count": 0,
+      "variants": {
+        "tempo": {
+          "valid": true,
+          "first_hit": 3,
+          "steps": [
+            {
+              "offset": 1,
+              "unsatisfied": 2,
+              "minimum_belief_margin": 0.2273914734596474,
+              "observable_mismatch": false
+            },
+            {
+              "offset": 2,
+              "unsatisfied": 3,
+              "minimum_belief_margin": 0.30727413267475523,
+              "observable_mismatch": false
+            },
+            {
+              "offset": 3,
+              "unsatisfied": 0,
+              "minimum_belief_margin": 2.014238516143694,
+              "observable_mismatch": false
+            }
+          ]
+        },
+        "remove_upper": {
+          "valid": true,
+          "first_hit": 2,
+          "steps": [
+            {
+              "offset": 1,
+              "unsatisfied": 2,
+              "minimum_belief_margin": 0.2273914734596474,
+              "observable_mismatch": false
+            },
+            {
+              "offset": 2,
+              "unsatisfied": 0,
+              "minimum_belief_margin": 0.34894864187046615,
+              "observable_mismatch": false
+            }
+          ]
+        },
+        "remove_interior": {
+          "valid": true,
+          "first_hit": 3,
+          "steps": [
+            {
+              "offset": 1,
+              "unsatisfied": 2,
+              "minimum_belief_margin": 0.2273914734596474,
+              "observable_mismatch": false
+            },
+            {
+              "offset": 2,
+              "unsatisfied": 3,
+              "minimum_belief_margin": 0.30727413267475523,
+              "observable_mismatch": false
+            },
+            {
+              "offset": 3,
+              "unsatisfied": 0,
+              "minimum_belief_margin": 2.014238516143694,
+              "observable_mismatch": false
+            }
+          ]
+        },
+        "always_lower": {
+          "valid": true,
+          "first_hit": 2,
+          "steps": [
+            {
+              "offset": 1,
+              "unsatisfied": 2,
+              "minimum_belief_margin": 0.2273914734596474,
+              "observable_mismatch": false
+            },
+            {
+              "offset": 2,
+              "unsatisfied": 0,
+              "minimum_belief_margin": 0.34894864187046615,
+              "observable_mismatch": false
+            }
+          ]
+        }
+      },
+      "final_decision_difference": {
+        "tempo": 0,
+        "remove_upper": 0,
+        "remove_interior": 0,
+        "always_lower": 0
+      },
+      "packet": "tmp/tempo_causal_escape_20261112/terminal_shot2_t64.npz",
+      "packet_sha256": "003d151252455e713411e05529d781af1bf4ecdc666444c18cb2155d6a3efab3"
+    },
+    {
+      "shot": 4,
+      "sample_index": 34,
+      "t": 276,
+      "horizon": 4,
+      "upper_count": 9,
+      "interior_count": 5,
+      "variants": {
+        "tempo": {
+          "valid": true,
+          "first_hit": 4,
+          "steps": [
+            {
+              "offset": 1,
+              "unsatisfied": 7,
+              "minimum_belief_margin": 0.266945295858537,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 2,
+              "unsatisfied": 4,
+              "minimum_belief_margin": 0.6432499151892141,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 3,
+              "unsatisfied": 4,
+              "minimum_belief_margin": 0.4202544479355126,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 4,
+              "unsatisfied": 0,
+              "minimum_belief_margin": 0.8054595553421926,
+              "observable_mismatch": false
+            }
+          ]
+        },
+        "remove_upper": {
+          "valid": false,
+          "first_hit": null,
+          "steps": [
+            {
+              "offset": 1,
+              "unsatisfied": 7,
+              "minimum_belief_margin": 0.266945295858537,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 2,
+              "unsatisfied": 4,
+              "minimum_belief_margin": 1.490210401365954,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 3,
+              "unsatisfied": 4,
+              "minimum_belief_margin": 0.48729452718084776,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 4,
+              "unsatisfied": 4,
+              "minimum_belief_margin": 0.442613127116525,
+              "observable_mismatch": true
+            }
+          ]
+        },
+        "remove_interior": {
+          "valid": false,
+          "first_hit": null,
+          "steps": [
+            {
+              "offset": 1,
+              "unsatisfied": 7,
+              "minimum_belief_margin": 0.1776242285220233,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 2,
+              "unsatisfied": 3,
+              "minimum_belief_margin": 0.4254693546823347,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 3,
+              "unsatisfied": 6,
+              "minimum_belief_margin": 0.6174644142167263,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 4,
+              "unsatisfied": 5,
+              "minimum_belief_margin": 0.29765458516618803,
+              "observable_mismatch": true
+            }
+          ]
+        },
+        "always_lower": {
+          "valid": false,
+          "first_hit": null,
+          "steps": [
+            {
+              "offset": 1,
+              "unsatisfied": 7,
+              "minimum_belief_margin": 0.1776242285220233,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 2,
+              "unsatisfied": 3,
+              "minimum_belief_margin": 0.6807862333470975,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 3,
+              "unsatisfied": 7,
+              "minimum_belief_margin": 0.316077588912159,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 4,
+              "unsatisfied": 7,
+              "minimum_belief_margin": 0.21099008577617973,
+              "observable_mismatch": true
+            }
+          ]
+        }
+      },
+      "final_decision_difference": {
+        "tempo": 0,
+        "remove_upper": 2,
+        "remove_interior": 2,
+        "always_lower": 5
+      },
+      "packet": "tmp/tempo_causal_escape_20261112/terminal_shot4_t276.npz",
+      "packet_sha256": "1d6747dcbe9afd9363186323ad1dc6f989d0d06177fd9703d994538e1c36ab92"
+    },
+    {
+      "shot": 5,
+      "sample_index": 43,
+      "t": 28,
+      "horizon": 3,
+      "upper_count": 7,
+      "interior_count": 2,
+      "variants": {
+        "tempo": {
+          "valid": true,
+          "first_hit": 3,
+          "steps": [
+            {
+              "offset": 1,
+              "unsatisfied": 3,
+              "minimum_belief_margin": 0.17357658076634408,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 2,
+              "unsatisfied": 3,
+              "minimum_belief_margin": 0.3607877844292524,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 3,
+              "unsatisfied": 0,
+              "minimum_belief_margin": 0.23005611012330407,
+              "observable_mismatch": false
+            }
+          ]
+        },
+        "remove_upper": {
+          "valid": true,
+          "first_hit": 2,
+          "steps": [
+            {
+              "offset": 1,
+              "unsatisfied": 3,
+              "minimum_belief_margin": 0.17357658076634408,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 2,
+              "unsatisfied": 0,
+              "minimum_belief_margin": 0.09135088190043339,
+              "observable_mismatch": false
+            }
+          ]
+        },
+        "remove_interior": {
+          "valid": true,
+          "first_hit": 3,
+          "steps": [
+            {
+              "offset": 1,
+              "unsatisfied": 3,
+              "minimum_belief_margin": 0.14646924038198694,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 2,
+              "unsatisfied": 3,
+              "minimum_belief_margin": 0.3373192793756532,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 3,
+              "unsatisfied": 0,
+              "minimum_belief_margin": 0.34645437264023027,
+              "observable_mismatch": false
+            }
+          ]
+        },
+        "always_lower": {
+          "valid": true,
+          "first_hit": 2,
+          "steps": [
+            {
+              "offset": 1,
+              "unsatisfied": 3,
+              "minimum_belief_margin": 0.14646924038198694,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 2,
+              "unsatisfied": 0,
+              "minimum_belief_margin": 0.19951295283190573,
+              "observable_mismatch": false
+            }
+          ]
+        }
+      },
+      "final_decision_difference": {
+        "tempo": 0,
+        "remove_upper": 0,
+        "remove_interior": 0,
+        "always_lower": 0
+      },
+      "packet": "tmp/tempo_causal_escape_20261112/terminal_shot5_t28.npz",
+      "packet_sha256": "a90732e8f3122e3562127fe058e058bca22190448c3d8e8a8ce7af99e6184dae"
+    },
+    {
+      "shot": 6,
+      "sample_index": 53,
+      "t": 164,
+      "horizon": 3,
+      "upper_count": 16,
+      "interior_count": 8,
+      "variants": {
+        "tempo": {
+          "valid": true,
+          "first_hit": 3,
+          "steps": [
+            {
+              "offset": 1,
+              "unsatisfied": 6,
+              "minimum_belief_margin": 0.468470655218336,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 2,
+              "unsatisfied": 2,
+              "minimum_belief_margin": 1.3408171623251643,
+              "observable_mismatch": false
+            },
+            {
+              "offset": 3,
+              "unsatisfied": 0,
+              "minimum_belief_margin": 0.4765587164658518,
+              "observable_mismatch": false
+            }
+          ]
+        },
+        "remove_upper": {
+          "valid": true,
+          "first_hit": 3,
+          "steps": [
+            {
+              "offset": 1,
+              "unsatisfied": 6,
+              "minimum_belief_margin": 0.468470655218336,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 2,
+              "unsatisfied": 2,
+              "minimum_belief_margin": 1.3408171623251643,
+              "observable_mismatch": false
+            },
+            {
+              "offset": 3,
+              "unsatisfied": 0,
+              "minimum_belief_margin": 0.8816747141725569,
+              "observable_mismatch": false
+            }
+          ]
+        },
+        "remove_interior": {
+          "valid": true,
+          "first_hit": 3,
+          "steps": [
+            {
+              "offset": 1,
+              "unsatisfied": 9,
+              "minimum_belief_margin": 0.18441899657118643,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 2,
+              "unsatisfied": 2,
+              "minimum_belief_margin": 1.2890554943708818,
+              "observable_mismatch": false
+            },
+            {
+              "offset": 3,
+              "unsatisfied": 0,
+              "minimum_belief_margin": 0.11113982882551365,
+              "observable_mismatch": false
+            }
+          ]
+        },
+        "always_lower": {
+          "valid": true,
+          "first_hit": 3,
+          "steps": [
+            {
+              "offset": 1,
+              "unsatisfied": 9,
+              "minimum_belief_margin": 0.18441899657118643,
+              "observable_mismatch": true
+            },
+            {
+              "offset": 2,
+              "unsatisfied": 2,
+              "minimum_belief_margin": 1.694171492077587,
+              "observable_mismatch": false
+            },
+            {
+              "offset": 3,
+              "unsatisfied": 0,
+              "minimum_belief_margin": 0.16280789074520907,
+              "observable_mismatch": false
+            }
+          ]
+        }
+      },
+      "final_decision_difference": {
+        "tempo": 0,
+        "remove_upper": 0,
+        "remove_interior": 0,
+        "always_lower": 0
+      },
+      "packet": "tmp/tempo_causal_escape_20261112/terminal_shot6_t164.npz",
+      "packet_sha256": "0ef25157a51da371c83eeb7a589b6f720146774a6fd05db7918409880018af63"
+    }
+  ],
+  "provenance": {
+    "research/tempo_mechanism_followup_20261112/evidence/spectra_selected_input.npz": "379e01d242ede13325739c91de3b1ba26ef8a0078438dd97fa005f2c0629d595",
+    "examples/circuits/bb144_memory_x_p0.004.stim": "8b0094bc7be35eb6595ed41efdcecf253a876e013a8a72c5784f8a64b27bb305",
+    "research/tempo_mechanism_followup_20261112/diagnostic_sim.py": "45ea8a0a4b11e4fc3480c899f11ae78dca42971f5618acd657104302472825c0",
+    "research/tempo_causal_escape_20261112/terminal_windows.py": "e987970e975affc5d158fb2fb1db518bb9e5c8c0dcc6330c2b2e741d19b3c758",
+    "python/tempo_bp/profiles/bb144.json": "c804fb5c706d2762589bd6fae6d6454755a0421b4817e763d3d6e1502516e9b4"
+  },
+  "branch_active_shot_iterations": 80,
+  "diagnostic_paths": 32
+}

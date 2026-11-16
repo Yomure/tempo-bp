@@ -1,0 +1,12 @@
+[workspace]
+resolver = "2"
+members = ["crates/tempo_bp", "crates/tempo_bp_py"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "TEMPO-BP: tempered memory belief propagation for quantum LDPC codes"
+
+[profile.release]
+opt-level = 3

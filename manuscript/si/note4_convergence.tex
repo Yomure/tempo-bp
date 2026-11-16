@@ -1,0 +1,272 @@
+\section*{Supplementary Note 4\quad Convergence-time statistics}
+\addcontentsline{toc}{section}{Supplementary Note 4: Convergence-time statistics}
+
+This note separates three things that are often conflated: a reproducible
+syndrome-specific time scale, the shape of the convergence-time distribution of a
+single syndrome, and the population tail obtained by mixing syndromes of
+different difficulty.  Accounting for early-iteration transients, the data support a late-time approximate constant hazard per syndrome and a mixture explanation of the population power law.
+
+\subsection*{4.1 Data and protocol}
+
+The archive contains 40,000 gross-code X-memory shots at $p=0.4\%$, decoded with
+TEMPO-BP.  A first pass identified 3,483 shots requiring more than 100
+iterations; from this stratum 400 hard syndromes were sampled, together with 100
+easy controls.  Each selected syndrome was decoded 128 times with independent
+initial memory fields, at a 10,000-iteration cap.  ``Hard'' is a label from the
+first random run, not a deterministic property of the syndrome.  The archive has
+891 censored returns from 29 hard rows;
+371 hard rows converged in all 128 seeds, and all 100 easy rows converged in all
+seeds.  The analysis conditions on the selected syndromes and on the frozen
+parameters.
+
+Let $\tau_{s,j}$ be the convergence time for syndrome $s$ and initialization $j$.
+A per-syndrome rate was fitted with the censored shifted-exponential estimator
+\begin{equation}\label{eq:si-convergence-rate}
+\hat\lambda_s=\frac{\#\{\text{converged seeds}\}}
+{\sum_{j}\bigl(\min(\tau_{s,j},10{,}000)-\min_k \tau_{s,k}\bigr)},
+\end{equation}
+and the same estimator was applied separately to the first and second 64 seeds.
+The inverse rate $1/\hat\lambda_s$ from equation~\eqref{eq:si-convergence-rate} defines an effective time scale.
+
+\subsection*{4.2 A reproducible syndrome-specific time scale}
+
+The ranking of syndromes by $\hat\lambda_s$ is nearly identical in the two
+disjoint halves of the seeds: Spearman $\rho=0.986$ over the 400 hard syndromes
+(Supplementary Figure~\ref{fig:S3}a).  The fitted rates span more than two decades: the 1st and
+99th percentiles are $8.18\times10^{-5}$ and $5.11\times10^{-2}$ per iteration, a
+factor of 624; the corresponding effective time scales $1/\hat\lambda_s$ differ by a factor
+of 627 (about 20 versus 12,300 iterations).  The lower-tail Hill estimates are
+0.775, 0.775 and 0.795 using the lowest 50\%, 30\% and 20\% of the rates.  All
+400 hard syndromes have at least two successful seeds, so the data show that a
+successful initialization exists for every tested syndrome; they do not show that
+every initialization eventually succeeds, and they do not prove the absence of
+an absorbing state.
+
+\subsection*{4.3 Early transients and departures from full-range exponentials}
+
+Although pooling shifted convergence times yields a visually near-exponential curve ($\mathrm{KS}=0.0265$), a full-pipeline parametric bootstrap rejects the apparent collapse ($P=0.001$) and conditional tests expose systematic departures from a single-exponential law within individual syndromes. A pooled collapse is formed by subtracting each syndrome's
+minimum observed time, fitting one rate per syndrome, retaining only fully
+converged rows, and normalizing.  The pooled shape is close to an exponential
+(Kolmogorov--Smirnov distance 0.0265), but that number is not a test of the
+per-syndrome law: the onset and rate are fitted on the same seeds, the selection
+retains only fully converged rows, and the pooled shape can hide opposite
+deviations.  A parametric bootstrap that repeats the whole fit, censoring,
+selection and zero-removal steps gives a null interval $[0.0077,0.0133]$ for the
+pooled KS statistic, so the observed 0.0265 is far outside it (Monte Carlo
+$P=0.001$, the resolution of 999 replicates).
+
+A conditional test removes the fitted onset and rate.  Let $a$
+be the minimum return and define $z_j=\tau_j-a-1$ for each return $\tau_j>a$.
+Conditional on $a$, its multiplicity and $\sum_j z_j$, a constant-hazard model
+gives a uniform weak integer composition subject to $0\le z_j\le10{,}000-a-1$.
+The onset and rate disappear from the conditional law, while full-convergence
+selection remains as this support constraint.  Applying this test to the 371 fully converged hard rows rejects 184 rows at
+a Benjamini--Hochberg false-discovery rate of 5\%; the Fisher-combined $P$ value is about $5.4\times10^{-247}$, using $\chi^2_{742}$ calibration under independence across syndrome rows.  Three individual rows
+with different shapes give conditional KS statistics 0.485, 0.322 and 0.315
+(all $P=10^{-4}$ at 9,999 draws).  The rejected hypothesis is the full-range
+statement ``after a fixed onset, each syndrome follows a single exponential''.
+No stronger per-syndrome exponential law is used in this note.
+
+While finite iteration limits leave censoring above 10,000 steps unobserved, the empirical truncated mean is shaped jointly by the decoder-dependent tail exponent, prefactor and early transient distribution rather than by the cap alone.
+
+\subsection*{4.4 Late-time approximate constant hazard}
+
+The rejection of the full-range law does not exclude an approximately exponential
+late tail after an early transient.  For a landmark $\ell\in\{100,500,1000,2000\}$,
+only returns with $\tau>\ell$ were kept and $\tau-\ell$ was treated as a wait starting at
+$\ell$, with censoring at 10,000.  A discrete constant-hazard maximum-likelihood fit
+and a cap-matched geometric simulation were used to calibrate the survival KS
+statistic.  No individual row was rejected after Benjamini--Hochberg correction
+at 5\%; the mean-KS bootstrap probabilities were 0.121, 0.348, 0.300 and 0.747
+for the four landmarks.
+
+Out-of-sample tests on held-out seeds remain statistically compatible with an approximately constant late-time hazard after early-iteration transients ($\ell\ge 100$), yielding bootstrap KS probabilities 0.641--0.869 across all four landmarks.  In this held-out validation, the
+first 64 seeds of each row were used to select 28 rows whose training minimum was
+at most 100 and which had at least 10 training successes after iteration 2,000;
+the last 64 seeds were then tested.  The held-out mean KS statistics were 0.088,
+0.093, 0.111 and 0.151 at $\ell=100,500,1000,2000$, with bootstrap upper-tail
+probabilities 0.641, 0.869, 0.749 and 0.691.  Standardizing the held-out
+times by the training rate, rather than by the test data, gives survival
+probabilities close to the geometric prediction: at $\ell=100$ and
+$x=0.5,1,2,3,4$, observed 0.605, 0.387, 0.137, 0.049, 0.013 against predicted
+0.606, 0.368, 0.135, 0.050, 0.018.  At $\ell=2{,}000$ the observed values at
+$x=2,3$ are 0.181 and 0.096 against 0.135 and 0.050; a full 999-replicate
+calibration of the training/selection/rate-estimation pipeline puts these
+deviations within the pointwise 95\% interval.  Held-out survival thus remains compatible with an approximately constant late hazard---a statistical finding distinct from single-syndrome full-range exponentiality or a proof of a quasi-stationary measure or spectral gap; the relevant open-systems framework is the
+conditionally invariant measure of~\cite{demers2006escape}.
+
+\subsection*{4.5 The population tail}
+
+The empirical survival of all 40,000 first-pass shots
+is 1,807/40,000 (4.52\%) at 200 iterations, 468/40,000 (1.17\%) at 1,000
+and 73/40,000 (0.18\%) at the 10,000-iteration limit.  The local log--log
+slopes between successive endpoints 200, 500, 1,000, 2,000, 5,000 and 10,000
+iterations are $-0.91$, $-0.74$, $-0.72$, $-0.76$ and $-0.95$, giving an effective exponent
+of about 0.75--0.9 over the observed window.  The lower-tail
+Hill estimates of the fitted rates over the 400 selected hard syndromes give
+0.775--0.795 at $p=0.4\%$.
+
+A mixture of shifted exponentials fitted to the first 64 initializations of each
+of the 400 selected hard syndromes predicts survival on the last 64
+initializations of those same syndromes.  At 200, 500, 1,000, 2,000, 5,000
+and 10,000 iterations the training model
+gives 39.93\%, 20.61\%, 11.99\%, 6.82\%, 3.11\% and 1.71\%, against held-out
+values 39.59\%, 20.34\%, 11.87\%, 6.75\%, 3.13\% and 1.73\%.  These rates
+condition on the selected hard syndromes; the held-out sample has 25,600
+returns (400 syndromes, 64 initializations each).
+
+Pooling all 128 initializations gives survival of 20,224/51,200 (39.50\%) at
+200 iterations within the hard stratum.  Multiplying by the first-pass hard
+fraction, $3{,}483/40{,}000=0.087075$, gives 3.44\%.  This is the estimated
+contribution of the hard stratum to population survival, not the survival
+within that stratum or a reconstruction of the full population.  Including
+the 100 easy controls with the complementary weight gives 4.45\% at 200
+iterations.  At the 10,000-iteration limit the hard-stratum contribution is
+0.152\%; the easy controls have all converged.  These estimates use repeated
+initializations of the selected syndromes and need not equal the survival
+of the original 40,000 first-pass shots.
+
+Because the multi-seed archive was collected solely at $p=0.4\%$, these exponent estimates characterize that operating point alone.
+
+\subsection*{4.6 Why a mixture gives a power law}
+
+The following proposition relates a distribution of per-syndrome rates to a
+population power law.  It assumes a probability model; it is not derived from
+the TEMPO-BP update.
+
+\setcounter{theorem}{0}
+\begin{proposition}[Bounded random transients and the population tail]\label{prop:mixture}
+Suppose the convergence time of syndrome $s$ has the form
+\begin{equation}\label{eq:si-transient}
+\tau_s=\Delta_s+E_s,\qquad 0\le \Delta_s\le \Delta_0<\infty,\qquad
+E_s\mid s\sim\operatorname{Exp}(\lambda_s),
+\end{equation}
+where $\Delta_s$ may depend on the syndrome and on the initialization and may be
+correlated with $E_s$, but $\Delta_0$ is uniform over syndromes.  If the rate
+distribution has a regular lower tail
+\begin{equation}\label{eq:si-rate-tail}
+\Pr_s(\lambda_s\le x)\sim C_\lambda\,x^\eta\qquad(x\downarrow0),
+\end{equation}
+with $C_\lambda>0$ and $\eta>0$, then
+\begin{equation}\label{eq:si-pop-tail}
+\Pr(\tau>t)\sim C_\lambda\,\Gamma_{\rm E}(1+\eta)\,t^{-\eta},
+\end{equation}
+where $\Gamma_{\rm E}$ is the Euler gamma function.  For fixed $S$ independent
+initializations of the same syndrome, as $I_{\max}\to\infty$,
+\begin{equation}\label{eq:si-width}
+\Pr\!\left(\min_{j\le S}\tau_{s,j}>I_{\max}\right)
+\sim C_\lambda\,\Gamma_{\rm E}(1+\eta)\,(S I_{\max})^{-\eta}
+\sim \Pr(\tau>S I_{\max}).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+The additive transient gives $E_s\le \tau_s\le E_s+\Delta_0$, hence for $t\ge \Delta_0$
+\begin{equation}
+e^{-\lambda_s t}\le \mathcal S_s(t)=\Pr(\tau_s>t)\le e^{-\lambda_s(t-\Delta_0)}.
+\end{equation}
+With $\Phi(t)=\mathbb E_s e^{-t\lambda_s}$, independence across initializations
+gives
+\begin{equation}
+\Phi(S I_{\max})\le \mathbb E_s \mathcal S_s(I_{\max})^S\le \Phi(S I_{\max}-S\Delta_0).
+\end{equation}
+Integration by parts and \eqref{eq:si-rate-tail} give
+$\Phi(t)\sim C_\lambda\Gamma_{\rm E}(1+\eta)t^{-\eta}$ as $t\to\infty$.  Regular variation
+is insensitive to the fixed shift $S\Delta_0$, so the two bounds coincide to leading
+order and give \eqref{eq:si-width}; the one-member case is \eqref{eq:si-pop-tail}.
+The discrete version replaces $\lambda_s$ by $-\log r_s$ for a geometric tail.
+\end{proof}
+
+The proposition explains why rejecting a full-range exponential per syndrome
+does not remove the population power law: a bounded transient can change the
+early shape without changing the tail exponent.  It does not prove the additive
+form \eqref{eq:si-transient}, a uniform $\Delta_0$, or the regular variation
+\eqref{eq:si-rate-tail} for this decoder.  On a fixed finite code there are
+finitely many syndromes and, if all rates are positive, the true $t\to\infty$ tail
+is eventually dominated by the slowest exponential; the power-law regime therefore characterizes intermediate iteration scales (or growing code sizes) prior to that finite-code asymptotic cutoff.
+
+\subsection*{4.7 Depth for width at the tested budgets}
+
+Under the assumptions of Proposition~\ref{prop:mixture},
+for fixed $S$ as $I_{\max}\to\infty$, running $S$ independent members at cap
+$I_{\max}$ and one member at cap $S I_{\max}$ gives the same leading tail
+probability, proportional to $(S I_{\max})^{-\eta}$.  The archive allows a direct finite-budget
+check.  Resampling $S$ of the 128 saved seeds for every hard syndrome, with each
+member capped at $I_{\max}=1{,}205$, gives unconverged fractions 5.79\%, 3.18\% and
+1.68\% for $S=2,4,8$; one run with the same total budget $S I_{\max}$ gives 5.75\%,
+3.19\% and 1.79\%.  Within the 400-syndrome hard stratum, the two budget allocations track closely over $S=2,4,8$ at $I_{\max}=1{,}205$ and $p=0.4\%$. Across general finite budgets, however, a syndrome-dependent transient prefactor $a_s$ can change the ratio at order one, precluding a universal lossless depth--width law for arbitrary widths and iteration limits.  The 20,000-shot
+diversity comparison in Section~3.6 is reported alongside a larger,
+independent comparison using the same protocol in Section~4.8.
+
+\subsection*{4.8 Parameter diversity and seed multiplicity at 100,000 shots}
+
+Across 100,000 common gross-code shots at $p=0.4\%$, parameter diversity across the 15-member ensemble achieves a statistically significant failure reduction over seed multiplicity alone (376 against 419 failures; two-sided exact McNemar $P=0.0087$), while confirming that distinct seeds already capture most of the width benefit. The ensemble can be built from members with different controller parameters or
+from replicas of one member with different seeds.  The two arms are compared on
+100,000 common gross-code shots at $p=0.4\%$, with the same shot prefix, member
+positions, member seeds and a 1,205-iteration cap per member.  The diverse arm
+uses the frozen 15-member roster; the replica arm uses 15 copies of its first
+member.  Both select, among the converged corrections that reproduce the
+syndrome, the correction most probable under the priors, with ties resolved by member
+order.  Supplementary Table~\ref{tab:diversity100k} gives the nested failure counts as members
+are added.
+
+\begin{table}[!htbp]
+\SItablefont
+\setlength{\tabcolsep}{7pt}
+\caption{Nested failures on 100,000 common BB-144 shots at $p=0.4\%$ for the diverse and replica arms. Each row adds one member to the prefix; a failure is a shot that does not converge or converges to the wrong logical class.}
+\label{tab:diversity100k}
+{\centering
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$S$ & Diverse failures & Replica failures & Diverse not converged & Replica not converged \\
+\midrule
+1 & 1,360 & 1,360 & 1,002 & 1,002 \\
+2 & 854 & 927 & 453 & 626 \\
+3 & 679 & 754 & 305 & 476 \\
+4 & 592 & 679 & 247 & 407 \\
+5 & 550 & 611 & 219 & 343 \\
+6 & 522 & 567 & 193 & 300 \\
+7 & 504 & 539 & 156 & 276 \\
+8 & 467 & 522 & 141 & 253 \\
+9 & 449 & 497 & 119 & 237 \\
+10 & 435 & 486 & 105 & 221 \\
+11 & 413 & 468 & 103 & 208 \\
+12 & 397 & 450 & 93 & 195 \\
+13 & 392 & 436 & 90 & 184 \\
+14 & 384 & 419 & 87 & 172 \\
+15 & 376 & 419 & 83 & 166 \\
+\bottomrule
+\end{tabular}\par}
+\par\vspace{2pt}\SItablenotefont
+All counts are out of 100,000 shots. The diverse arm changes both controller parameters and the initialization interval across members.
+\end{table}
+
+At $S=15$ the diverse arm fails on 376 shots and the replica arm on 419.
+The discordant counts are 107 diverse-only and 150 replica-only failures; the
+two-sided exact McNemar probability is $P=0.0087$.  This is the single
+pre-specified primary test.  The oracle failure counts, 193 and 287, and the
+non-convergence columns are descriptive and are not given separate tests.  An
+independent, smaller 20,000-shot sample of the same protocol gave 72 against 88 failures at
+$S=15$ ($P=0.0166$); with Holm adjustment over the four pre-specified sizes
+$S=2,4,8,15$ that sample gives $P=0.0664$ and does not reject.  The 100,000-shot
+sample is independent of that 20,000-shot sample, and the two are not pooled.
+
+\subsection*{4.9 Composition of failures at $p=0.4\%$}
+
+On the gross code at $p=0.4\%$, a single TEMPO-BP run fails on 730 of 100,000
+shots, of which 231 do not converge within 10,000 iterations and 499 converge to
+the wrong logical class.  The 15-member ensemble, limited to 1,205 iterations per
+member, fails on 169 of 48,000 shots, of which 39 do not converge and 130
+converge to the wrong class.  Relay-BP-5, at its 18,080-iteration limit, fails on
+227 of the same 48,000 shots, of which 92 do not converge and 135 converge to
+the wrong class.  On their respective cohorts, the ensemble has lower rates of both
+non-convergence and convergence to the wrong logical class than the single run.
+
+\subsection*{4.10 Ensemble prefixes on the common 48,000-shot cohort}
+
+On 48,000 common shots at $p=0.4\%$, prefixes of the frozen ensemble roster drop below five-solution Relay-BP-5's failure count from $S=8$ on the gross code (222 against 227, down from 229 at $S=7$) and from $S=2$ on BB-72 (2,059 against 2,105, down from 2,310 at $S=1$). Figure~3b of the main text plots these prefix counts across the first $S$ members (1,205 iterations per member) on the 48,000 common gross-code shots at
+$p=0.4\%$ shared by the TEMPO ensemble and Relay-BP-5, while the corresponding 48,000-shot cohort of BB-72 keeps its 1,808-iteration limit.
+These are descriptive crossings of failure counts, not significance thresholds.
+The per-member limits stay fixed as the prefix grows. This benchmark comparison
+is distinct from the 100,000-shot replicas-versus-members comparison in
+Section~4.8.

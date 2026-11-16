@@ -1,0 +1,359 @@
+\section*{Supplementary Note 2: Loop gain of memory min-sum}\label{si:note2}
+\addcontentsline{toc}{section}{Supplementary Note 2: Loop gain of memory min-sum}
+\setcounter{section}{2}
+\setcounter{subsection}{0}
+
+This note supports the predictive controller and the mechanism section of the
+main text. The exact one-step response explains how memory changes a belief;
+two certified families explain how memory combines with reinforcement through
+the detector graph. The theorems apply under their stated hypotheses, the
+certificates concern named detector error models, and the sampled diagnostics
+are reported separately in Supplementary Note~3. None of these results predicts
+logical failure rates or which family a decoding trajectory enters.
+
+Notation. $H$ is the detector--fault incidence matrix after checks of degree one
+have been removed, $L_i$ the prior log-likelihood ratio of fault $i$, $R_i$ its
+belief, and $\mu$ and $m$ the variable-to-check and check-to-variable messages.
+The memory strength is $\gamma$ (or $g$ for one variable), and $T$ counts
+syndrome-extraction rounds. Growth factors are per iteration; their logarithms are growth rates.
+
+\subsection{The exact one-step response}\label{si:response}
+
+A memory update adds a multiple of the belief's displacement from its prior to
+the next check field. Holding the current messages fixed therefore gives an
+exact prediction of how the next belief changes with its own memory strength.
+After degree-one checks are peeled, let $P$ copy variable values to edges,
+$C=P^T$ sum check messages, and $\mathcal M_s$ be the unnormalized min-sum
+check map, with syndrome $s$ and hard decision $\widehat e_i=1\{R_i\le0\}$.
+The updates are
+\begin{equation}
+ m^+=\mathcal M_s(\mu),\qquad
+ R^+=L+Cm^++\gamma(R-L),\qquad \mu^+=PR^+-m^+ .
+ \label{eq:lg-update}
+\end{equation}
+For fixed current messages, $R_i^+(g)=F_i+gD_i$, where $F=L+C\mathcal M_s(\mu)$
+and $D=R-L$. This identity is exact; it is the response used by the controller (equation~(2) of the main text). If $(F_i-U_i)D_i\ne0$, a memory strength strictly reduces the distance of the next belief from $U_i$, relative to no memory, exactly when it has the sign of $-(F_i-U_i)D_i$ and $0<|g|<2|(F_i-U_i)/D_i|$. If $D_i=0$ or $F_i=U_i$, no strict reduction is possible. A statement about this sign alone is not a stability theorem, which is why the channel analysis below is needed.
+
+\subsection{The tied-minimum family}\label{si:c1}
+
+When each check has at least two equally weak inputs, excluding one input does
+not change the minimum magnitude it passes back. On the family below this
+closes the update on two coefficients, so the effect of uniform memory on
+reinforcement can be calculated exactly.
+
+The relevant closed family arises when every check has at least two equally
+weak inputs. For $w\ge0$, $w\ne0$, put $t_a=\min_{i\in \mathcal N(a)}w_i$ and
+$q_i=\delta_iw_i$, $\delta_i\in\{-1,1\}$, and require
+\begin{equation}
+ \begin{gathered}
+ \text{each minimum }t_a\text{ is attained at least twice},\qquad H^Tt=cw,
+ \quad c>0,\\
+ (-1)^{s_a}\prod_{i\in \mathcal N(a)}\delta_i=1\quad\text{whenever }t_a>0.
+ \end{gathered}\label{eq:lg-c1}
+\end{equation}
+We call this condition $\mathrm{C1}(c)$. Because every minimum is attained twice, each check output equals the tied minimum with the sign fixed by the parity condition, and it does not change when the non-minimal inputs grow. Hence, for $u_0=Pq$, $m=\mathcal M_s(u_0)$ and $h=u_0-m$,
+\begin{equation}
+ Cm=cq,\qquad \mathcal M_s(xu_0+yh)=xm\quad(x,y\ge0).
+ \label{eq:lg-flat}
+\end{equation}
+In particular, the additional parameter cannot be an arbitrary fitted real
+number. If $w_i$ is a smallest positive entry, every adjacent active check has
+$t_a=w_i$; hence $cw_i=d_i^+w_i$, with $d_i^+$ the integer active degree.
+Thus $c\in\mathbb N$ and $b=c-1\in\mathbb Z_{\ge0}$. The minimum variables
+need not have the same \emph{full} degree when the support is proper.
+
+\paragraph{Proposition 2.1 (the two-pole law).}
+Suppose $w\ge0$, $w\ne0$, and signs $\delta_i\in\{-1,1\}$ satisfy
+condition~\eqref{eq:lg-c1}: every check minimum is attained at least twice,
+$H^{\mathsf T}t=cw$ with $c>0$, and the sign parity holds on every check with
+$t_a>0$. Suppose also that the priors vanish, $L=0$. On the homogeneous
+family $\mu=xu_0+yh$, $R=czq$, each admissible update is
+\begin{equation}
+ (x^+,y^+,z^+)=(bx+c\gamma z,x,x+\gamma z),\qquad
+ K_{b,\gamma}=\begin{pmatrix}b&(b+1)\gamma\\1&\gamma\end{pmatrix}.
+ \label{eq:lg-core}
+\end{equation}
+Its nonzero characteristic factor is
+\begin{equation}
+ p_{b,\gamma}(\lambda)=\lambda^2-(b+\gamma)\lambda-\gamma.
+ \label{eq:lg-poly}
+\end{equation}
+For $\gamma\ge0$ the nonnegative coefficient cone is invariant. For $\gamma<0$
+the spectral statement concerns the $2\times2$ coefficient block only: the cone
+need not be preserved, and Schur stability of the block is not a contraction
+claim for the nonlinear iteration. On the upper real-root branch
+$\gamma>\gamma_d=-b-2+2\sqrt{b+1}$, the dominant root satisfies
+\begin{equation}
+ \lambda_+=\frac{b+\gamma+\sqrt{(b+\gamma)^2+4\gamma}}2,
+ \qquad \frac{d\lambda_+}{d\gamma}
+ =\frac{\lambda_++1}{\sqrt{(b+\gamma)^2+4\gamma}}>0.
+ \label{eq:lg-monotone}
+\end{equation}
+For $0\le b<3$ the dominant root crosses one at $\gamma_c=(1-b)/2$.
+The full coefficient block is strictly Schur stable precisely when
+\begin{equation}
+ -1<b<3,\qquad -1<\gamma<(1-b)/2.
+ \label{eq:lg-jury}
+\end{equation}
+At BP its roots are $b,0$, so BP is marginal in this block exactly when $b=1$.
+
+\emph{Proof.} Substitution of \eqref{eq:lg-flat} into \eqref{eq:lg-update},
+with $L=0$, gives \eqref{eq:lg-core}; its determinant gives
+\eqref{eq:lg-poly}. Implicit differentiation proves \eqref{eq:lg-monotone}.
+The three strict quadratic Jury inequalities are
+$p(1)=1-b-2\gamma>0$, $p(-1)=1+b>0$ and $|-\gamma|<1$ (giving $1+\gamma>0$, while $\gamma<1$ is subsumed by $p(1)>0$ for $b\ge0$),
+which give \eqref{eq:lg-jury}. At $\gamma_c$ the roots are $1,(b-1)/2$,
+proving the crossing statement. A positive eigenray has
+$y=x/\lambda$, $z=x/(\lambda-\gamma)$, with the indicated denominators
+positive. For $\gamma>0$, a nonzero nonnegative $(x,z)$ excites the Perron root.
+For other states, a mode grows only if its projection is nonzero.\hfill$\square$
+
+There are essential qualifications for negative memory strength. Between
+$-b-2-2\sqrt{b+1}$ and $\gamma_d$ the roots are complex and their modulus is
+$\sqrt{-\gamma}$, which decreases as $\gamma$ increases. In particular,
+$\gamma=-0.2,-0.3$ lie in this region for $b=1$; there is no larger real pole
+there. For $b\ge3$ no memory strength makes the block Schur stable; for $b>3$ the root
+crossing one at $\gamma_c$ is the smaller root. Moreover, negative memory strength need
+not preserve \eqref{eq:lg-flat}'s cone. Negative-side spectral statements
+require continued membership, a valid affine branch, or an independently
+certified eigenray; they are not global decoder contraction claims.
+
+The complete gross-code detector graph realizes the $b=1$ tied-minimum family explicitly. On this graph (936 detectors, 8,784 fault mechanisms,
+30,672 edges; no check of degree one), we constructed a certificate with $c=2$ ($b=1$) and verified all 30,672 min-sum outputs and
+condition~\eqref{eq:lg-c1} in integer arithmetic. Equation~(3) of the main text
+is the general-$b$ polynomial~\eqref{eq:lg-poly}; the gross-code certificate
+has $b=1$. For this block, both roots lie inside the unit circle precisely
+for $-1<\gamma<0$.
+
+The zero-amplitude variables of a tied-minimum certificate form a stopping set,
+because each adjacent check has at least two such neighbors.
+Stopping- and trapping-set analyses and graph-cover pseudocodewords describe
+related supports and local dynamics~\cite{raveendran2021trapping,pacenti2026detectortraps,schlegel2010dynamics,vontobel2005graphcover},
+whereas the result here concerns an exact invariant family and its response to memory.
+
+\subsection{The temporal loop}\label{si:temporal}
+
+A fault linking two successive detection events passes an extrinsic message
+one step along the time direction in each iteration. At a time boundary,
+a fault incident on $m+1$ detectors can return the sum of $m$ check messages,
+reinforcing the signal after its passage through the temporal chain.
+
+Throughout, $T$ counts syndrome rounds and $T+1$ counts detector slices.
+We use unscaled flooding min-sum with zero priors and the unsigned map
+on nonnegative edge messages,
+\begin{equation}
+ F(u)=(PC-I)\mathcal M_0(u),\qquad
+ (\mathcal M_0(u))_{a\to i}=\min_{j\in \mathcal N(a)\setminus i}u_{j\to a},
+ \label{eq:temporal-map}
+\end{equation}
+where $P$ copies variable values to edges and $C$ sums incoming check messages at each variable. The growth factor $\lambda_{\rm temp}$ below concerns strictly positive edge messages. This map is not the absolute-value dynamics of arbitrary signed BP; signed states or states with zero messages can have different growth factors.
+
+\paragraph{Theorem 2.2 (temporal channel).}
+Let $H$ be a finite binary detector--fault incidence matrix, with nonempty checks of degree at least two. Suppose (i) every fault has degree at least two; (ii) the degree-two faults, viewed as edges between detectors, form disjoint paths covering all detectors, each with exactly $T\ge1$ edges; (iii) all other faults have degree at least $m+1$, where $m\ge2$; and (iv) every path endpoint is incident on a degree-$(m+1)$ fault whose entire detector support consists of path endpoints. Then, for $u_{i\to a}=d_i-1>0$,
+\begin{equation}
+ F^{T+1}(u)=mu,\qquad \lambda_{\rm temp}=m^{1/(T+1)}.
+ \label{eq:temporal-law}
+\end{equation}
+These are sufficient conditions, rather than a characterization of all amplifying DEMs. A graph traversal and one pass over fault supports test them in $O(M+N+\mathrm{nnz}(H))$ time, without power iteration or detector coordinates.
+
+\emph{Proof.} Orient each path and label its detectors $r=0,\ldots,T$.
+Write $u^k=F^k(u^0)$, with $u^0_{i\to a}=d_i-1$, and
+$z^k=\mathcal M_0(u^k)$. Call all non-temporal faults ordinary and call
+any degree-$(m+1)$ fault supported entirely on endpoints a witness.
+For $0\le k\le T$ we prove simultaneously:
+(a) the temporal fault joining $r$ to $r+1$ sends $m$ toward $r$ if
+$k\ge T-r$ and one otherwise, and sends $m$ toward $r+1$ if
+$k\ge r+1$ and one otherwise;
+(b) every ordinary input is at least $m$;
+(c) every witness input is exactly $m$; and
+(d) $z^k_{a\to i}$ to an ordinary fault at depth $r$ is $m$ if
+$k\ge\max(r,T-r)$ and one otherwise.
+
+At $k=0$ the temporal inputs are one, the ordinary inputs are $d_i-1\ge m$,
+and witness inputs are $m$. Every detector has a temporal input, so (d)
+follows as well. Suppose (a)--(d) hold at $k<T$. An interior check has
+exactly two temporal inputs. On excluding one of them, the other is at most
+$m$ and all ordinary inputs are at least $m$, so the check selects that
+other temporal value. At an endpoint, exclusion of the sole temporal input
+leaves ordinary inputs with minimum exactly $m$, attained by a witness.
+The degree-two variable update therefore advances each threshold in (a)
+by one step. On excluding an ordinary input, at least one temporal input
+remains; all such check outputs are one or $m$. Summing over the other
+$d_i-1\ge m$ checks proves (b) at $k+1$, including degree-$(m+1)$ faults
+that are not witnesses. At every endpoint, (d) at $k<T$ gives output one
+to every ordinary fault. All checks of a witness are endpoints, so its
+next outgoing sums are exactly $m$. This proves (c) at $k+1$ without
+assuming that every degree-$(m+1)$ fault is a witness. Finally, at an
+interior check the temporal inputs at phase $k+1$ are both $m$ exactly
+when $k+1\ge r$ and $k+1\ge T-r$; at an endpoint its sole temporal
+input becomes $m$ exactly at phase $T$. Together with (b), these facts
+prove (d) at $k+1$ and close the induction.
+
+At phase $T$, every temporal input is $m$. An output to an ordinary
+fault has a temporal competitor equal to $m$; an output to a temporal
+fault has another temporal competitor at an interior check and a witness
+at an endpoint. Thus every entry of $z^T$ is exactly $m$, and
+$F(u^T)_{i\to a}=m(d_i-1)$. This also covers $T=1$, when all checks are
+endpoints and the single induction step precedes the final variable update.
+This proves the exact identity
+\begin{equation}
+ F^{T+1}(u^0)=m\,u^0.
+ \label{eq:temporal-seed}
+\end{equation}
+Now let $x$ be any strictly positive state. Since $u^0>0$, there are constants $0<c\le C$ with $cu^0\le x\le Cu^0$. Monotonicity and positive homogeneity give
+\[
+ c\,m^n u^0\le F^{n(T+1)}(x)\le C\,m^n u^0,
+\]
+and taking $(T+1)n$-th roots yields the common asymptotic growth factor $m^{1/(T+1)}$; the same squeeze applies at intermediate times. This is the cone spectral radius of the map on the strictly positive cone~\cite{lemmens2012nonlinear,gaubert2004perron}. The identity \eqref{eq:temporal-seed} is exact for the stated seed; it does not assert coordinatewise multiplication by $m$ for every positive state, only the stated asymptotic growth factor.\hfill$\square$
+
+\paragraph{Certified growth factors.}
+Across rebuilt round counts $T$, integer iteration independently certifies the exact full-cone growth factor $m^{1/(T+1)}$ for LP20 ($m=2$), Mitten-540 ($m=2$) and Coset-128 ($m=3$) at every populated entry of Supplementary Table~\ref{tab:temporal-rates}. To test scaling with $T$, we rebuilt LP20, Mitten-540 and Coset-128 at fixed per-family noise probabilities and unchanged extraction schedules. At the original round counts, circuit, DEM, matrices and priors reproduce the frozen inputs exactly. One prespecified syndrome per graph yielded seven exact signed-cycle certificates near pre-stop runaway states (LP20 at $T=16,20,24$, Mitten-540 at $T=12,18,20$, and Coset-128 at $T=12$). The other finite probes establish no absence claim. Higher-degree faults remain in all computations. They do not defeat the temporal minima under the theorem's hypotheses.
+
+\begin{table}[ht]
+\centering
+\SItablefont
+\caption{Certified full-positive-cone BP growth factors. No populated entry deviates from $m^{1/(T+1)}$. The separate original instances BB-144 ($T=12$), BB-72 ($T=6$) and Kasai-96 ($T=12$) have growth factors $2^{1/13}$, $2^{1/7}$ and $2^{1/13}$, respectively.}
+\label{tab:temporal-rates}
+\begin{tabular}{rccc}
+\hline
+$T$ & LP20, $m=2$ & Mitten-540, $m=2$ & Coset-128, $m=3$\\
+\hline
+4  & 1.148698355 & 1.148698355 & 1.245730940\\
+8  & 1.080059739 & 1.080059739 & 1.129830964\\
+12 & 1.054766076 & 1.054766076 & 1.088182243\\
+16 & 1.041616011 & 1.041616011 & 1.066758117\\
+18 & ---         & 1.037155044 & ---\\
+20 & 1.033557783 & 1.033557783 & 1.053707472\\
+24 & 1.028113827 & 1.028113827 & 1.044924351\\
+\hline
+\end{tabular}
+\end{table}
+
+All six original circuits use noiseless final data readout. Their initial detectors contain the first ancilla readout; their final detectors compare the last ancilla readout with the parity of the final data readouts. The final record counts are seven for both bivariate bicycle codes, thirteen for Kasai-96, nine for LP20, ten for Mitten-540 and nine for Coset-128. Every endpoint has a pure-boundary degree-three fault except Coset-128, where the degree is four. Explicit fault tracing locates these reflectors in preparation and last-round gate noise. Time-like DEM columns also merge measurement flips and gate faults with the same detector effect; they are not uniquely measurement-error locations.
+
+Signed cycles require separate certificates. On the original LP20, Mitten-540
+and Coset-128 graphs, signed states extracted near saved runaway trajectories
+have return lengths 42, 38 and 26, respectively, with gain four. The corresponding
+growth factors are $2^{1/21}$, $2^{1/19}$ and $2^{1/13}$; the last differs from Coset-128's
+strictly positive growth factor $3^{1/13}$. All seven signed cycles in the round scan
+have $2(T+1)$-step gain four, but exact half-period checks reject componentwise
+doubling of messages and beliefs, including their absolute amplitudes.
+These certificates establish homogeneous cycles near the saved trajectories,
+not attraction from the real priors.
+
+For the certified temporal class, $\lambda_{\rm temp}-1\sim\ln m/(T+1)$ as the window grows,
+provided the boundary conditions are preserved. The asymptotic doubling time
+is $(T+1)\ln2/\ln m$.
+\IfFileExists{figures/figS6.pdf}{Supplementary Figure~\ref{fig:S6} shows this
+relation and the certified growth factors.}{}
+
+\paragraph{Uniform memory and the unit-gain state.}
+For $G_\gamma(u,R)=(F(u)+\gamma PR,C\mathcal M_0(u)+\gamma R)$, set $k=\lambda-\gamma$ and $h=\gamma/\lambda$. Interior temporal check outputs obey the transfer relation
+\begin{equation}
+ \binom{U_{r+1}}{V_{r+1}}=A_{\rm tr}\binom{U_r}{V_r},\quad
+ A_{\rm tr}=\begin{pmatrix}(1-h^2)/k&h\\-h&k\end{pmatrix},\quad
+ B=\frac{m+h}{k},\quad (-B,1)A_{\rm tr}^{T}(B,1)^{\mathsf t}=0.
+ \label{eq:temporal-transfer}
+\end{equation}
+Here $A_{\rm tr}^{T}$ denotes a matrix power; the boundary relation applies while its full-graph minimum conditions hold. At $\lambda=1$, $A_{\rm tr}=I+\gamma N$ with $N^2=0$. The first boundary branch, with the other $m$ inputs on the same slice, has $B_1=(m+h)/k$. Substitution shows that an exact state of unit gain exists at
+\begin{equation}
+ \gamma_0=-\frac{m-1}{(m+1)T+2}.
+ \label{eq:temporal-unit}
+\end{equation}
+A full-graph construction uses $U_r=mT+1-(m-1)r$ and $V_r=T+1+(m-1)r$. Ordinary check outputs are $q_r=\min(U_r,V_r)$, with endpoint value $T+1$. For a non-temporal input at distance $d$ from the nearest endpoint,
+\begin{equation}
+ u_{i\to a}\ge mT+1+\frac{\gamma_0}{1-\gamma_0}(m-1)d
+ \ge mT+1-(m-1)d.
+\end{equation}
+Thus every ordinary input is at least as large as the temporal competitors; endpoint witnesses attain equality. Independent integer checks certify the construction on the named DEMs. Thus $\gamma_0=-1/(3T+2)$ for $m=2$, including $-1/62$ and $-1/56$, whereas Coset-128 has $\gamma_0=-1/(2T+1)$, giving $-1/25$ at $T=12$.
+The second, next-slice boundary branch is excluded at its formal unit root
+on the original and rebuilt graphs by exact rational certificates, because it
+requires a minimum above $m$ while a same-slice witness forces an input below $m$.
+A unit-gain state alone establishes no global stability threshold, since
+negative memory does not preserve monotonicity.
+
+\paragraph{The two positive-memory growth factors quoted in the main text.}
+At $\gamma=0.1$, algebraic arithmetic certifies the Mitten-540 growth factor
+$\lambda=1.224080272500746\ldots$ on the next-slice boundary branch.
+For LP20, exact rational bounds on the full positive augmented map give
+\[
+ 1.2206986810<r_{0.1}<1.2207179050.
+\]
+The bounds follow by verifying $aX\le G_{0.1}(X)\le bX$ for a strictly
+positive rational state $X$: monotonicity and homogeneity iterate the bounds,
+and comparison with $X$ bounds the asymptotic growth factor between $a$ and $b$.
+Both growth factors round to 1.22, compared with 1.18 from the tied-minimum law with
+$b=1$. They are positive-state certificates, not certified continuations of
+the signed BP cycles; a temporal BP growth factor alone does not determine the
+response to memory.
+
+\subsection{A one-step information example}\label{si:barrier}
+
+The present local state need not determine the next incoming check field.
+A two-variable example shows why observing that field can change the memory
+strength needed to cancel the next belief.
+
+\paragraph{Remark 2.3 (two variables).}
+On $H=(1\ 1)$, $s=1$, $L=(1,1)$, two legally controlled, still-active histories
+from standard initialization have the same local tuple
+$(R_1,L_1,g_1,\rho_1)=(-1/400,1,-1/20,1)$ and the same own incoming and outgoing
+messages, but next fields $F_1=\pm19/400$. Thus every shared memory strength obeys
+\[
+ \max\{|R_{1,A}^+(g)|,|R_{1,B}^+(g)|\}
+ =\frac{19}{400}+\frac{401}{400}|g|\ge19|R_1|,
+\]
+whereas observing the next field permits memory strengths $\pm19/401$ that cancel the
+belief separately. The histories and rational verifier are supplied with the
+certificates. This is a one-step example for the stated observation, not a
+long-term impossibility theorem or a claim that TEMPO-BP generates those histories.
+
+\subsection{A certified single action}\label{si:action}
+
+The value of a control action can lie several iterations ahead. The saved example below isolates one hold action while keeping
+the common past and all other actions fixed.
+\IfFileExists{figures/figS7.pdf}{Supplementary Figure~\ref{fig:S7} shows the
+saved two-branch comparison described below.}{}
+
+In one saved trajectory of the gross-code decoder, seven variables receive a hold action at one control step, that is, a raw target above $\gamma_{\max}$. We replaced each of these seven actions independently by the brake action with the same step size, keeping the common past and all other actions fixed, and replayed all $2^7=128$ combinations. The decoder reaches its first syndrome-valid state within four iterations if and only if the action on fault variable 6901 is retained: all 64 such combinations succeed at the fourth iteration with all twelve logical observables correct, and none of the other 64 satisfies the syndrome within four iterations.
+
+Compare the branch in which all seven actions are replaced with the branch in which only that on variable 6901 is kept. The hard decisions on all 8,784 variables coincide for three iterations. At the fourth, the belief of variable 6901 is $-0.5922306265$ in the first branch and $1.2499207754$ in the second, and its exact decomposition has the following rounded values:
+\begin{equation}
+ \Delta R_4\approx2.0289293225-0.0677039423-0.1190739783=1.8421514019 ,
+\end{equation}
+where the first term is the retained difference in memory strength multiplied by the displacement of the belief from its prior, and the other two are the differences already present in the belief and in the check field. The benefit thus comes from the memory strength that is held, not from a more favorable check field.
+
+The statement holds on intervals and not only at the two end points. Let $h\in[0,1]$ interpolate the action on variable 6901 between the brake action ($h=0$) and the hold action ($h=1$), with the other six actions set to brake. Exact rational bounds, which use the global 1-Lipschitz property of min-sum and allow signs, minimal inputs and ties to change, prove that no syndrome-valid state occurs within four iterations for $h\in[0,1/128]$ and that the first valid state occurs at the fourth iteration and is logically correct for $h\in[63/64,1]$. The interval in between is not classified. These rational certificates interpret the saved binary64 states, memory strengths and computed log-priors as exact rational inputs; they do not enclose the original transcendental log-priors or certify each native floating-point rounding operation.
+
+This counterfactual probes one trajectory history, action sequence and four-iteration horizon from a successful run rather than estimating cohort-wide frequency: across six successful end segments examined identically, replacing all hold actions prevented success within the horizon in three, advanced it in two and left it unchanged in one.
+
+\subsection{Certificates and verifiers}
+
+The certificates check the specified states against every relevant check output
+and variable sum on the detector graph. They distinguish an exact mechanism
+from a growth rate observed on a sampled trajectory; they do not establish
+how often decoding reaches that mechanism.
+
+\begin{table}[ht]
+\centering
+\caption{Exact certificates retained in this note. The accompanying data and
+verifiers use the arithmetic indicated.}
+\label{tab:certificates}
+\SItablefont
+\begin{tabular}{p{67mm}p{55mm}p{30mm}}
+\hline
+Statement & Detector graph & Arithmetic\\
+\hline
+Tied-minimum channel, $b=1$ & BB-144 & integer\\
+Temporal channel, $\lambda_{\rm temp}=m^{1/(T+1)}$ & 19 rebuilt graphs of LP20, Mitten-540, Coset-128; six original graphs & integer\\
+Unit states at $\gamma_0$; exclusion of the second unit branch & same & integer, rational\\
+Signed periodic orbits near runaway trajectories & LP20, Mitten-540, Coset-128 & integer\\
+Growth factors at $\gamma=0.1$ & Mitten-540; LP20 & algebraic; rational bounds\\
+One-step information example & two variables & rational\\
+Single action deciding a decode & BB-144 & rational interval\\
+\hline
+\end{tabular}
+\end{table}
+
+The accompanying data and verification programs cover the statements in
+Supplementary Table~\ref{tab:certificates}, using the arithmetic listed there.
+The code and data repository supplies the certificates and their verifiers.

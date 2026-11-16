@@ -1,0 +1,125 @@
+% =============================================================================
+% Filename: stylesetting.sty
+% Version: 2.0
+% Last Updated: 2025/07/02
+% Description: Integrates quantum-specific packages, modern typesetting
+%              tools, and resolves package conflicts.
+% =============================================================================
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{stylesetting}[2025/07/02 Unified and clean style package]
+
+% ---------------------------------------------
+% 1. Basic Math and Font Support
+% ---------------------------------------------
+\RequirePackage{amsmath,amssymb,amsthm,mathrsfs,amsfonts,dsfont}
+\RequirePackage{newtxtext,newtxmath} % Times-style font, replacing the old `times` package
+\RequirePackage{bm}                  % Bold symbols in math mode
+
+% ---------------------------------------------
+% 2. Graphics, Colors, and Plots
+% ---------------------------------------------
+\RequirePackage{graphicx}
+\RequirePackage{color,xcolor}
+\RequirePackage{pgfplots}            % For high-quality plots directly in LaTeX
+\RequirePackage{svg}
+\pgfplotsset{width=7cm,compat=1.9}
+\usepgfplotslibrary{external}
+% \tikzexternalize
+\graphicspath{{./figures/}}          % Set path for figures
+\RequirePackage{ragged2e}
+\RequirePackage{tikz}
+\newcommand*\circled[1]{\tikz[baseline=(char.base)]{
+            \node[shape=circle,draw,inner sep=0.5pt] (char) {#1};}}
+% ---------------------------------------------
+% 3. Quantum Computing and Physics
+% ---------------------------------------------
+\RequirePackage[notrig]{physics}             % Physics notation
+\RequirePackage{qcircuit}            % Drawing quantum circuits
+
+% ---------------------------------------------
+% 4. Tables, Lists, and Symbols
+% ---------------------------------------------
+\RequirePackage{tabularx,array}
+\RequirePackage{diagbox}             % Diagonal boxes in tables
+\RequirePackage{hhline}
+\RequirePackage{enumerate}           % Custom list formats
+\RequirePackage{cancel}              % Cancel lines in math expressions
+\RequirePackage[normalem]{ulem}      % Strikeout text for revision marks
+\RequirePackage{cellspace}
+\setlength{\cellspacetoplimit}{3pt}      % 设置单元格上边距
+\setlength{\cellspacebottomlimit}{3pt}   % 设置单元格下边距
+% ---------------------------------------------
+% 5. Algorithm Environment (provided by the document)
+% ---------------------------------------------
+% Algorithm environments are provided by each document preamble.
+
+% ---------------------------------------------
+% 6. Hyperlinks and Smart References
+% ---------------------------------------------
+\RequirePackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal}
+\RequirePackage[capitalise,nameinlink]{cleveref} % Must be loaded after hyperref
+
+% ---------------------------------------------
+% 7. Colors and Environments
+% ---------------------------------------------
+% Custom Colors
+\definecolor{mygray}{RGB}{150,150,150}
+\definecolor{myLightGray}{gray}{0.85}
+\definecolor{cream}{RGB}{203, 237, 204}
+
+% Theorem environments and shared counters are defined in the document.
+
+
+% ---------------------------------------------
+% 8. Custom Macros
+% ---------------------------------------------
+% Abbreviated Math Macros
+\newcommand{\mc}{\mathcal}
+\newcommand{\mb}{\mathbf}
+\newcommand{\mbb}{\mathbb}
+\newcommand{\mrm}{\mathrm}
+\newcommand{\id}{\mathbb{I}}
+\newcommand{\sw}{\mathbb{S}}
+\newcommand{\sub}[2]{ \mathop{#1}\limits_{#2} }
+\newcommand{\pr}{\mathrm{Pr}}
+\newcommand{\bb}{\mathbf{b}}
+
+% Extended Bra-ket Notation
+\newcommand{\dket}[1]{\mbox{$\left|\left.#1\right\rangle\!\right\rangle$}}
+\newcommand{\dbra}[1]{\mbox{$\left\langle\!\left\langle #1\right.\right|$}}
+\newcommand{\dbradket}[2]{\mbox{$\langle\!\langle #1|#2\rangle\!\rangle$}}
+\newcommand{\dketdbra}[2]{\mbox{$|#1\rangle\!\rangle\!\!\langle\!\langle #2|$}}
+\newcommand{\dbraket}[2]{\mbox{$\langle\!\langle #1|#2\rangle$}}
+\newcommand{\dketbra}[2]{\mbox{$|#1\rangle\!\rangle\!\!\langle #2|$}}
+\newcommand{\bradket}[2]{\mbox{$\langle\ #1|#2\rangle\!\rangle$}}
+\newcommand{\ketdbra}[2]{\mbox{$|#1\rangle\!\!\langle\!\langle #2|$}}
+
+% Highlight Colors
+\newcommand{\red}[1]{{\color{red} #1}}
+\definecolor{revisionorange}{RGB}{200,100,0}
+\newcommand{\orange}[1]{{\color{revisionorange} #1}}
+\newcommand{\blue}[1]{{\color{blue} #1}}
+\newcommand{\gray}[1]{{\color{myLightGray} #1}}
+\newcommand{\magenta}[1]{{\color{magenta} #1}}
+%\definecolor{gold}{RGB}{255, 215, 0}
+
+% Comment
+\newcommand{\comments}[1]{}
+\newcommand{\zyr}[1]{{\color{red}\textbf{[ zy: #1 ]}}}
+\newcommand{\zy}[1]{{\color{blue}[ zy: #1 ]}}
+\newcommand{\zqy}[1]{{\color{purple} [zqy: #1] }}
+
+\newcommand{\yz}[1]{{\color{pink} [$\mathrm{zy}^{\dagger}$: #1] }}
+\newcommand{\je}[1]{{\color{cyan} [je: #1] }}
+
+% Enhanced Table Column Type
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+
+% Other Utilities
+\RequirePackage{comment} % Provides the comment environment for large block comments
+
+\endinput
+% =============================================================================
+% End of stylesetting.sty
+% =============================================================================

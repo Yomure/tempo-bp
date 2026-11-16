@@ -1,0 +1,2015 @@
+{
+  "scope": "Source-to-public mapping for mathematical certificate files. Source hashes describe the research snapshot. Published hashes describe this release after relative input-path changes and removal of local archive-location fields.",
+  "original_causal_log_prior_sha256": "bd26753a4acada6e2d6c0e8c347dda7f65e78a5f1cfd2702dd4582cfee2c86bd",
+  "files": [
+    {
+      "path": "examples/circuits/bb144_memory_x_p0.004.stim",
+      "source_relative_path": "examples/circuits/bb144_memory_x_p0.004.stim",
+      "source_sha256": "8b0094bc7be35eb6595ed41efdcecf253a876e013a8a72c5784f8a64b27bb305",
+      "published_sha256": "8b0094bc7be35eb6595ed41efdcecf253a876e013a8a72c5784f8a64b27bb305",
+      "change": "byte-preserved prerequisite"
+    },
+    {
+      "path": "examples/circuits/bb72_memory_x_p0.004.stim",
+      "source_relative_path": "examples/circuits/bb72_memory_x_p0.004.stim",
+      "source_sha256": "73d77549e2ec17302a2044c5ac2ed76f589cac902b64c8b2586bafb1dba9fd6c",
+      "published_sha256": "73d77549e2ec17302a2044c5ac2ed76f589cac902b64c8b2586bafb1dba9fd6c",
+      "change": "byte-preserved prerequisite"
+    },
+    {
+      "path": "python/tempo_bp/dem.py",
+      "source_relative_path": "python/tempo_bp/dem.py",
+      "source_sha256": "3b2d4a8f3238f010972611c47f88e6291ce8d2544ee579186404654317ea64a3",
+      "published_sha256": "3b2d4a8f3238f010972611c47f88e6291ce8d2544ee579186404654317ea64a3",
+      "change": "byte-preserved prerequisite"
+    },
+    {
+      "path": "python/tempo_bp/profiles/bb144.json",
+      "source_relative_path": "python/tempo_bp/profiles/bb144.json",
+      "source_sha256": "c804fb5c706d2762589bd6fae6d6454755a0421b4817e763d3d6e1502516e9b4",
+      "published_sha256": "c804fb5c706d2762589bd6fae6d6454755a0421b4817e763d3d6e1502516e9b4",
+      "change": "byte-preserved prerequisite"
+    },
+    {
+      "path": "research/inputs/transfer/coset128/H.npz",
+      "source_relative_path": "tmp/mechanism_population/transfer/circuits/coset128/H.npz",
+      "source_sha256": "64a7d6cf31ccfa8f584e8d76ce506c1fc65436b01c25c91ffb76be4ecb058d27",
+      "published_sha256": "64a7d6cf31ccfa8f584e8d76ce506c1fc65436b01c25c91ffb76be4ecb058d27",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/inputs/transfer/coset128/O.npz",
+      "source_relative_path": "tmp/mechanism_population/transfer/circuits/coset128/O.npz",
+      "source_sha256": "79dc53e5402e810fb8dbb15fd5d24d0e70e2650416962a3c63ca05ef9fe1fc3a",
+      "published_sha256": "79dc53e5402e810fb8dbb15fd5d24d0e70e2650416962a3c63ca05ef9fe1fc3a",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/inputs/transfer/coset128/circuit.stim",
+      "source_relative_path": "tmp/mechanism_population/transfer/circuits/coset128/circuit.stim",
+      "source_sha256": "6149d2a58a7ea9ccad3405f6aeccebc9fce4601d6d65754dc7ccd4cbebf6d8a5",
+      "published_sha256": "6149d2a58a7ea9ccad3405f6aeccebc9fce4601d6d65754dc7ccd4cbebf6d8a5",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/inputs/transfer/coset128/model.dem",
+      "source_relative_path": "tmp/mechanism_population/transfer/circuits/coset128/model.dem",
+      "source_sha256": "d4727bb947faadb5775e6cb3361d055a433d7589340559756e1528219e400183",
+      "published_sha256": "d4727bb947faadb5775e6cb3361d055a433d7589340559756e1528219e400183",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/inputs/transfer/coset128/priors.npy",
+      "source_relative_path": "tmp/mechanism_population/transfer/circuits/coset128/priors.npy",
+      "source_sha256": "58939906b3651fcb34d29de6b4efbde76c760b3eed82fe787ad29870787ce0d5",
+      "published_sha256": "58939906b3651fcb34d29de6b4efbde76c760b3eed82fe787ad29870787ce0d5",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/inputs/transfer/kasai/H.npz",
+      "source_relative_path": "tmp/mechanism_population/transfer/circuits/kasai/H.npz",
+      "source_sha256": "eb6ad80746d3781710fa069f137af0b9ccde82d75739e642df8f13ae25dfe49b",
+      "published_sha256": "eb6ad80746d3781710fa069f137af0b9ccde82d75739e642df8f13ae25dfe49b",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/inputs/transfer/kasai/O.npz",
+      "source_relative_path": "tmp/mechanism_population/transfer/circuits/kasai/O.npz",
+      "source_sha256": "5c4027978b3a60a725109a8e614f097907bb8c7c9d76fca80c514c404be69485",
+      "published_sha256": "5c4027978b3a60a725109a8e614f097907bb8c7c9d76fca80c514c404be69485",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/inputs/transfer/kasai/circuit.stim",
+      "source_relative_path": "tmp/mechanism_population/transfer/circuits/kasai/circuit.stim",
+      "source_sha256": "82e676477a8a6cea63219bb92bd21d137bbba07208884899fccac135b8e30cda",
+      "published_sha256": "82e676477a8a6cea63219bb92bd21d137bbba07208884899fccac135b8e30cda",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/inputs/transfer/kasai/model.dem",
+      "source_relative_path": "tmp/mechanism_population/transfer/circuits/kasai/model.dem",
+      "source_sha256": "da6e1675eb7cebea8b82e0cf8e408adbba327da15210ab546a8873cbc98e43dd",
+      "published_sha256": "da6e1675eb7cebea8b82e0cf8e408adbba327da15210ab546a8873cbc98e43dd",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/inputs/transfer/kasai/priors.npy",
+      "source_relative_path": "tmp/mechanism_population/transfer/circuits/kasai/priors.npy",
+      "source_sha256": "be334c2b127765bc24b5b75f759d2b0ce9d61c5d82958b48aa1f0b0b8061abc1",
+      "published_sha256": "be334c2b127765bc24b5b75f759d2b0ce9d61c5d82958b48aa1f0b0b8061abc1",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/inputs/transfer/lp20/H.npz",
+      "source_relative_path": "tmp/mechanism_population/transfer/circuits/lp20/H.npz",
+      "source_sha256": "7d5729b86956a6fa5f535ed1efca8ff97666bd13997e56723bae8e912a041b60",
+      "published_sha256": "7d5729b86956a6fa5f535ed1efca8ff97666bd13997e56723bae8e912a041b60",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/inputs/transfer/lp20/O.npz",
+      "source_relative_path": "tmp/mechanism_population/transfer/circuits/lp20/O.npz",
+      "source_sha256": "f40e873c2c5b8e9676b6d531ba543ab8d5c4475a644ab07be0fec019362f34a7",
+      "published_sha256": "f40e873c2c5b8e9676b6d531ba543ab8d5c4475a644ab07be0fec019362f34a7",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/inputs/transfer/lp20/circuit.stim",
+      "source_relative_path": "tmp/mechanism_population/transfer/circuits/lp20/circuit.stim",
+      "source_sha256": "5ac0cde2b737cd96101310a6b505afdf467bc7bfd59c7cd0302e3ab59e3d472d",
+      "published_sha256": "5ac0cde2b737cd96101310a6b505afdf467bc7bfd59c7cd0302e3ab59e3d472d",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/inputs/transfer/lp20/model.dem",
+      "source_relative_path": "tmp/mechanism_population/transfer/circuits/lp20/model.dem",
+      "source_sha256": "fde4fec187fd55f14cf3da73436da12f1b6f70c205923d6f4a1f4ce53f6285b8",
+      "published_sha256": "fde4fec187fd55f14cf3da73436da12f1b6f70c205923d6f4a1f4ce53f6285b8",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/inputs/transfer/lp20/priors.npy",
+      "source_relative_path": "tmp/mechanism_population/transfer/circuits/lp20/priors.npy",
+      "source_sha256": "27bb8f9eeb3db8b349ade0a8dd8a822e4482833b4fd0cf5758f1754e4a8739a0",
+      "published_sha256": "27bb8f9eeb3db8b349ade0a8dd8a822e4482833b4fd0cf5758f1754e4a8739a0",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/inputs/transfer/mitten540/H.npz",
+      "source_relative_path": "tmp/mechanism_population/transfer/circuits/mitten540/H.npz",
+      "source_sha256": "8df441c0c7811d870abd49571e489ea318a96dfb10f99080de3d891ae2666f28",
+      "published_sha256": "8df441c0c7811d870abd49571e489ea318a96dfb10f99080de3d891ae2666f28",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/inputs/transfer/mitten540/O.npz",
+      "source_relative_path": "tmp/mechanism_population/transfer/circuits/mitten540/O.npz",
+      "source_sha256": "6abab7e29186344ca85d73bebd4822cedbb4faf8f64a6acef537476c32594a90",
+      "published_sha256": "6abab7e29186344ca85d73bebd4822cedbb4faf8f64a6acef537476c32594a90",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/inputs/transfer/mitten540/circuit.stim",
+      "source_relative_path": "tmp/mechanism_population/transfer/circuits/mitten540/circuit.stim",
+      "source_sha256": "3ea657252f9e9145a5cc67528fca76ad95a3851e5736bbcbd743463da27f96d7",
+      "published_sha256": "3ea657252f9e9145a5cc67528fca76ad95a3851e5736bbcbd743463da27f96d7",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/inputs/transfer/mitten540/model.dem",
+      "source_relative_path": "tmp/mechanism_population/transfer/circuits/mitten540/model.dem",
+      "source_sha256": "c1be35b4b846a03002d4255121167b9f52d2a4b8c364bd1933021309e3fe4b8f",
+      "published_sha256": "c1be35b4b846a03002d4255121167b9f52d2a4b8c364bd1933021309e3fe4b8f",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/inputs/transfer/mitten540/priors.npy",
+      "source_relative_path": "tmp/mechanism_population/transfer/circuits/mitten540/priors.npy",
+      "source_sha256": "7403325c1151b7987df6e355cf67cbf427c1c58caafb780f15cf23e7c4add756",
+      "published_sha256": "7403325c1151b7987df6e355cf67cbf427c1c58caafb780f15cf23e7c4add756",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/loop_gain_theory/coset/c1_certificate.npz",
+      "source_relative_path": "research/loop_gain_theory/coset/c1_certificate.npz",
+      "source_sha256": "60f30915986dba23a5b666c68f49f276dfe2482b45f67faeee636762d0300403",
+      "published_sha256": "60f30915986dba23a5b666c68f49f276dfe2482b45f67faeee636762d0300403",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/loop_gain_theory/coset/periodic_certificate.npz",
+      "source_relative_path": "research/loop_gain_theory/coset/periodic_certificate.npz",
+      "source_sha256": "1036e02cacea41e3d78d0622ac147a45be77bedee372570fb5bfeebd3d2f80c7",
+      "published_sha256": "1036e02cacea41e3d78d0622ac147a45be77bedee372570fb5bfeebd3d2f80c7",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/loop_gain_theory/coset/verify_exact.py",
+      "source_relative_path": "research/loop_gain_theory/coset/verify_exact.py",
+      "source_sha256": "057898d14cce36dabfc119e37909cae05beff35126ace5ca73565cff26b9cc9a",
+      "published_sha256": "9da3984d3bec851c310d017a0ae1297e0330dd0efc5cedb33af5a82b1200de2a",
+      "change": "public relative input path"
+    },
+    {
+      "path": "research/loop_gain_theory/law/verify_exact.py",
+      "source_relative_path": "research/loop_gain_theory/law/verify_exact.py",
+      "source_sha256": "a2836f5729d24d18e577046a98361be172c1fb437a77db309a757befd69f0c0e",
+      "published_sha256": "a2836f5729d24d18e577046a98361be172c1fb437a77db309a757befd69f0c0e",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/loop_gain_theory/law/verify_transfer.py",
+      "source_relative_path": "research/loop_gain_theory/law/verify_transfer.py",
+      "source_sha256": "7b5e02b025cb1d63da1e9dc504c96608ad4e1ee1f4fd66400b7d901d6db49d01",
+      "published_sha256": "7b5e02b025cb1d63da1e9dc504c96608ad4e1ee1f4fd66400b7d901d6db49d01",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/loop_gain_theory/lp20/cw_g+0.1000.npz",
+      "source_relative_path": "research/loop_gain_theory/lp20/cw_g+0.1000.npz",
+      "source_sha256": "f2c27790f5283429bfd84ba890317285fe18183f1f68e7f0f50da35c1422b909",
+      "published_sha256": "f2c27790f5283429bfd84ba890317285fe18183f1f68e7f0f50da35c1422b909",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/loop_gain_theory/lp20/cw_g+0.1500.npz",
+      "source_relative_path": "research/loop_gain_theory/lp20/cw_g+0.1500.npz",
+      "source_sha256": "b9c7d1c7aba54f569f2d08e17f84892a117d5c1cd24aa3969a2727dd8f59506b",
+      "published_sha256": "b9c7d1c7aba54f569f2d08e17f84892a117d5c1cd24aa3969a2727dd8f59506b",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/loop_gain_theory/lp20/cw_g+0.6216.npz",
+      "source_relative_path": "research/loop_gain_theory/lp20/cw_g+0.6216.npz",
+      "source_sha256": "668b3ed0e781a6adc50a413e5d2ecdf6dc329b5d9cfed5cb591ce8a8e504140c",
+      "published_sha256": "668b3ed0e781a6adc50a413e5d2ecdf6dc329b5d9cfed5cb591ce8a8e504140c",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/loop_gain_theory/lp20/cw_g+0.8615.npz",
+      "source_relative_path": "research/loop_gain_theory/lp20/cw_g+0.8615.npz",
+      "source_sha256": "60b971b0ee1edda2a2bc01df1af51c9e96ecddd20392b1ad0ba35ca2c9bc742f",
+      "published_sha256": "60b971b0ee1edda2a2bc01df1af51c9e96ecddd20392b1ad0ba35ca2c9bc742f",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/loop_gain_theory/lp20/integer_orbit_certificate.npz",
+      "source_relative_path": "research/loop_gain_theory/lp20/integer_orbit_certificate.npz",
+      "source_sha256": "2703d1c9bbb0b9c1fd2d7f72aef195a85eb231857709647c31ef2dd81cd2a4ac",
+      "published_sha256": "2703d1c9bbb0b9c1fd2d7f72aef195a85eb231857709647c31ef2dd81cd2a4ac",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/loop_gain_theory/lp20/negative_fixed_certificate.npz",
+      "source_relative_path": "research/loop_gain_theory/lp20/negative_fixed_certificate.npz",
+      "source_sha256": "e149ca306c285360ae1911f9c27387d16a16d7220f6d91e39c5564d0b5af477b",
+      "published_sha256": "e149ca306c285360ae1911f9c27387d16a16d7220f6d91e39c5564d0b5af477b",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/loop_gain_theory/lp20/shot3_integer_certificate.npz",
+      "source_relative_path": "research/loop_gain_theory/lp20/shot3_integer_certificate.npz",
+      "source_sha256": "253f50a629e6d9b84c546b59049d653f817a16fd4103665e9ad242215cd44401",
+      "published_sha256": "253f50a629e6d9b84c546b59049d653f817a16fd4103665e9ad242215cd44401",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/loop_gain_theory/lp20/verify_certificates.py",
+      "source_relative_path": "research/loop_gain_theory/lp20/verify_certificates.py",
+      "source_sha256": "b9e8808876c0027c2f157894389cd0af1a9161a2bf7af403dfce10d40a849d9c",
+      "published_sha256": "a7dcd5cf0d737d91e80f1ad395314d743cede23827777214e3914caf94588fce",
+      "change": "public relative input path"
+    },
+    {
+      "path": "research/loop_gain_theory/mitten/actual_integer_cycle.npz",
+      "source_relative_path": "research/loop_gain_theory/mitten/actual_integer_cycle.npz",
+      "source_sha256": "1f4cf6680f902bf024379312e97e008884d99ef8887786c01d42ec5a02c0b81e",
+      "published_sha256": "1f4cf6680f902bf024379312e97e008884d99ef8887786c01d42ec5a02c0b81e",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/loop_gain_theory/mitten/actual_pre_stop_integer_cycle.npz",
+      "source_relative_path": "research/loop_gain_theory/mitten/actual_pre_stop_integer_cycle.npz",
+      "source_sha256": "6232f3d6b70b46763bb218073aa3107f04299d335492dc1187169a9e0fa38c0b",
+      "published_sha256": "6232f3d6b70b46763bb218073aa3107f04299d335492dc1187169a9e0fa38c0b",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/loop_gain_theory/mitten/algebraic_-209_2500.json",
+      "source_relative_path": "research/loop_gain_theory/mitten/algebraic_-209_2500.json",
+      "source_sha256": "2777833cb80bed20080d0c1d5bf0604586780694222643186a255d1b6e0cdfba",
+      "published_sha256": "2777833cb80bed20080d0c1d5bf0604586780694222643186a255d1b6e0cdfba",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/loop_gain_theory/mitten/critical_rational.npz",
+      "source_relative_path": "research/loop_gain_theory/mitten/critical_rational.npz",
+      "source_sha256": "053e0a9926b4fca5aacad26908b670e6a9ca8fc1307864cab7f47df0071db763",
+      "published_sha256": "053e0a9926b4fca5aacad26908b670e6a9ca8fc1307864cab7f47df0071db763",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/loop_gain_theory/mitten/positive_integer_seed.npz",
+      "source_relative_path": "research/loop_gain_theory/mitten/positive_integer_seed.npz",
+      "source_sha256": "591efaa2e840001c26a7da516114ab6489f3b889e213fa38e49c612f92acf522",
+      "published_sha256": "591efaa2e840001c26a7da516114ab6489f3b889e213fa38e49c612f92acf522",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/loop_gain_theory/mitten/verify_algebraic.py",
+      "source_relative_path": "research/loop_gain_theory/mitten/verify_algebraic.py",
+      "source_sha256": "c44f7818e5a3d16bf3fcebf2bc162b5c808c35a4a0541c0d9fe5300cc77e74d8",
+      "published_sha256": "03f57db5dbc7f295ec4ec80afed75d6c22e3b88e92cffd3153ae17d118c20a4e",
+      "change": "public relative input path"
+    },
+    {
+      "path": "research/loop_gain_theory/mitten/verify_integer.py",
+      "source_relative_path": "research/loop_gain_theory/mitten/verify_integer.py",
+      "source_sha256": "93c612a770b89120e215ac8c35f6d348ca2d60b7f997a71b1d08e269dd24dd14",
+      "published_sha256": "34ee0ed42476c0260aefc8627cbbb32b9048ee90bcd54351e502dd2b5aaa6efd",
+      "change": "public relative input path"
+    },
+    {
+      "path": "research/mechanism_population/transfer/build_transfer.py",
+      "source_relative_path": "research/mechanism_population/transfer/build_transfer.py",
+      "source_sha256": "fdd1b52491ac39b91e1141a5a72d57d696a459cea3fcf99b27f5c890f59e68ae",
+      "published_sha256": "fdd1b52491ac39b91e1141a5a72d57d696a459cea3fcf99b27f5c890f59e68ae",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/mechanism_population/transfer/references.json",
+      "source_relative_path": "research/mechanism_population/transfer/references.json",
+      "source_sha256": "5c14459a7430b711332ed3f16c909ca8fa95125f255a0c8fa8ce7bbf88a201d5",
+      "published_sha256": "6a10e58a11fc0602b0ab9fecfa87b54007a1415dba00fa40e05ce3c25476b59f",
+      "change": "local archive locations removed; scientific metadata and hashes retained"
+    },
+    {
+      "path": "research/mechanism_population/transfer/source_manifest.json",
+      "source_relative_path": "research/mechanism_population/transfer/source_manifest.json",
+      "source_sha256": "35a8becbe0ad406aa5c682b6257c2e1509879ac2c1f027368d16c3bc29ade22a",
+      "published_sha256": "35a8becbe0ad406aa5c682b6257c2e1509879ac2c1f027368d16c3bc29ade22a",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/mechanism_population/transfer/vendor/LICENSE-APACHE-2.0.txt",
+      "source_relative_path": "reproduce/frozen_core/LICENSE.txt",
+      "source_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "published_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "change": "byte-preserved license"
+    },
+    {
+      "path": "research/mechanism_population/transfer/vendor/coset128/data/coset128_author_code.json",
+      "source_relative_path": "research/mechanism_population/transfer/vendor/coset128/data/coset128_author_code.json",
+      "source_sha256": "b027f5074b43e0e114eb83afd4fadf03bc96b2efbe5d72465d7e7ff05d58c033",
+      "published_sha256": "b027f5074b43e0e114eb83afd4fadf03bc96b2efbe5d72465d7e7ff05d58c033",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/mechanism_population/transfer/vendor/coset128/sgam_qldpc_circuit_codes.py",
+      "source_relative_path": "research/mechanism_population/transfer/vendor/coset128/sgam_qldpc_circuit_codes.py",
+      "source_sha256": "a76a9ef0ceb084b805a810dffe20849eb8f41460bf5faef950c1b7b9037e00dd",
+      "published_sha256": "a76a9ef0ceb084b805a810dffe20849eb8f41460bf5faef950c1b7b9037e00dd",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/mechanism_population/transfer/vendor/coset128/sgam_qldpc_pilot_codes.py",
+      "source_relative_path": "research/mechanism_population/transfer/vendor/coset128/sgam_qldpc_pilot_codes.py",
+      "source_sha256": "c674aa254d84e2f9d4402edd7204e9ea45240c803b33f91184ce6a5e5c5b2295",
+      "published_sha256": "c674aa254d84e2f9d4402edd7204e9ea45240c803b33f91184ce6a5e5c5b2295",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/mechanism_population/transfer/vendor/dem.py",
+      "source_relative_path": "research/mechanism_population/transfer/vendor/dem.py",
+      "source_sha256": "3b2d4a8f3238f010972611c47f88e6291ce8d2544ee579186404654317ea64a3",
+      "published_sha256": "3b2d4a8f3238f010972611c47f88e6291ce8d2544ee579186404654317ea64a3",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/mechanism_population/transfer/vendor/lp20_kasai/sgam_qldpc_circuit_codes.py",
+      "source_relative_path": "research/mechanism_population/transfer/vendor/lp20_kasai/sgam_qldpc_circuit_codes.py",
+      "source_sha256": "3d1fc5c2c540b37624e44bc2a6c1c4c1e4043daf593b5d1196e2889cd7a9ccde",
+      "published_sha256": "3d1fc5c2c540b37624e44bc2a6c1c4c1e4043daf593b5d1196e2889cd7a9ccde",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/mechanism_population/transfer/vendor/lp20_kasai/sgam_qldpc_pilot_codes.py",
+      "source_relative_path": "research/mechanism_population/transfer/vendor/lp20_kasai/sgam_qldpc_pilot_codes.py",
+      "source_sha256": "be688bd6ab8371fb315a3122b63e6c10e48fe900c1ad847536ced7498189ad42",
+      "published_sha256": "be688bd6ab8371fb315a3122b63e6c10e48fe900c1ad847536ced7498189ad42",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/mechanism_population/transfer/vendor/mitten/LICENSE",
+      "source_relative_path": "data/mitten/provenance/releases/docs/experiments/data/mitten540_design_20261110/upstream/LICENSE",
+      "source_sha256": "fba7935d26a9e60f358a7a7706ccc81f919a51c6139b715dd908e74f4cd7671c",
+      "published_sha256": "fba7935d26a9e60f358a7a7706ccc81f919a51c6139b715dd908e74f4cd7671c",
+      "change": "byte-preserved license"
+    },
+    {
+      "path": "research/mechanism_population/transfer/vendor/mitten/docs/experiments/data/mitten540_design_20261110/upstream/processor_codes/mitten/[[540,108,18]]/Hx.npy",
+      "source_relative_path": "research/mechanism_population/transfer/vendor/mitten/docs/experiments/data/mitten540_design_20261110/upstream/processor_codes/mitten/[[540,108,18]]/Hx.npy",
+      "source_sha256": "93e3852d9e2296f67f98b7946bae4b90209c86f246f5c3475286c74c1bfa8a21",
+      "published_sha256": "93e3852d9e2296f67f98b7946bae4b90209c86f246f5c3475286c74c1bfa8a21",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/mechanism_population/transfer/vendor/mitten/docs/experiments/data/mitten540_design_20261110/upstream/processor_codes/mitten/[[540,108,18]]/Hz.npy",
+      "source_relative_path": "research/mechanism_population/transfer/vendor/mitten/docs/experiments/data/mitten540_design_20261110/upstream/processor_codes/mitten/[[540,108,18]]/Hz.npy",
+      "source_sha256": "a2e1f5dffadb5138c6b01a0874f394b8f6675adee07ccce6e96b5436121de314",
+      "published_sha256": "a2e1f5dffadb5138c6b01a0874f394b8f6675adee07ccce6e96b5436121de314",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/mechanism_population/transfer/vendor/mitten/docs/experiments/data/mitten540_design_20261110/upstream/processor_codes/mitten/[[540,108,18]]/Lx.npy",
+      "source_relative_path": "research/mechanism_population/transfer/vendor/mitten/docs/experiments/data/mitten540_design_20261110/upstream/processor_codes/mitten/[[540,108,18]]/Lx.npy",
+      "source_sha256": "a7e360c664cc2e8b7de7efed7a2efbea3694bc07e6523a519b1499417c2f5947",
+      "published_sha256": "a7e360c664cc2e8b7de7efed7a2efbea3694bc07e6523a519b1499417c2f5947",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/mechanism_population/transfer/vendor/mitten/docs/experiments/data/mitten540_design_20261110/upstream/processor_codes/mitten/[[540,108,18]]/Lz.npy",
+      "source_relative_path": "research/mechanism_population/transfer/vendor/mitten/docs/experiments/data/mitten540_design_20261110/upstream/processor_codes/mitten/[[540,108,18]]/Lz.npy",
+      "source_sha256": "ce65dfdc913ba23efa1c9a78875f4f0f39862346a99aca7b0346872e682a9bbc",
+      "published_sha256": "ce65dfdc913ba23efa1c9a78875f4f0f39862346a99aca7b0346872e682a9bbc",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/mechanism_population/transfer/vendor/mitten/docs/experiments/data/mitten540_design_20261110/upstream/processor_codes/mitten/[[540,108,18]]/hook_free_SE_cycle_schedule.json",
+      "source_relative_path": "research/mechanism_population/transfer/vendor/mitten/docs/experiments/data/mitten540_design_20261110/upstream/processor_codes/mitten/[[540,108,18]]/hook_free_SE_cycle_schedule.json",
+      "source_sha256": "761e8e89b3a61ea11b45eaf7da5023560b2ab7160de0f38abe6ed5f4cad5ec3b",
+      "published_sha256": "761e8e89b3a61ea11b45eaf7da5023560b2ab7160de0f38abe6ed5f4cad5ec3b",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/mechanism_population/transfer/vendor/mitten/scripts/mitten540_circuit_adapter.py",
+      "source_relative_path": "research/mechanism_population/transfer/vendor/mitten/scripts/mitten540_circuit_adapter.py",
+      "source_sha256": "8ac009380ac66b74a645d0c03cfefb3e425cc5933eb06dc80d45f99d411940e8",
+      "published_sha256": "8ac009380ac66b74a645d0c03cfefb3e425cc5933eb06dc80d45f99d411940e8",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/mechanism_population/transfer/vendor/mitten/scripts/sgam_qldpc_pilot_codes.py",
+      "source_relative_path": "research/mechanism_population/transfer/vendor/mitten/scripts/sgam_qldpc_pilot_codes.py",
+      "source_sha256": "c674aa254d84e2f9d4402edd7204e9ea45240c803b33f91184ce6a5e5c5b2295",
+      "published_sha256": "c674aa254d84e2f9d4402edd7204e9ea45240c803b33f91184ce6a5e5c5b2295",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/mechanism_population/transfer/vendor/noise.py",
+      "source_relative_path": "research/mechanism_population/transfer/vendor/noise.py",
+      "source_sha256": "543f3f13e41ad99615f890e1c39da7f7de99580b13e7eeab74b3278af7029f08",
+      "published_sha256": "543f3f13e41ad99615f890e1c39da7f7de99580b13e7eeab74b3278af7029f08",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/memory_dilemma_theory/lookahead/certificate.json",
+      "source_relative_path": "research/memory_dilemma_theory/lookahead/certificate.json",
+      "source_sha256": "fac9ab4d641a0daa95d5ef553b083d267e1e74985fa078055949e51a123e4f47",
+      "published_sha256": "fac9ab4d641a0daa95d5ef553b083d267e1e74985fa078055949e51a123e4f47",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/memory_dilemma_theory/lookahead/verify_exact.py",
+      "source_relative_path": "research/memory_dilemma_theory/lookahead/verify_exact.py",
+      "source_sha256": "30ae2443cdf0232e1383eb1278e4e89c333acd1adfc32225865759e4eda25b3c",
+      "published_sha256": "30ae2443cdf0232e1383eb1278e4e89c333acd1adfc32225865759e4eda25b3c",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/memory_dilemma_theory/reversing/graph_obstruction_certificate.json",
+      "source_relative_path": "research/memory_dilemma_theory/reversing/graph_obstruction_certificate.json",
+      "source_sha256": "ac6eb98b4616379179d2a15f68cec75738c59401769072a224a69b7cf292418b",
+      "published_sha256": "ac6eb98b4616379179d2a15f68cec75738c59401769072a224a69b7cf292418b",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/memory_dilemma_theory/reversing/verify_obstructions.py",
+      "source_relative_path": "research/memory_dilemma_theory/reversing/verify_obstructions.py",
+      "source_sha256": "edcd3d3b28218845342974e6708d5e7d74dd00d39879ada8342d242952c393bd",
+      "published_sha256": "edcd3d3b28218845342974e6708d5e7d74dd00d39879ada8342d242952c393bd",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/memory_dilemma_theory/verify_reinforcing.py",
+      "source_relative_path": "research/memory_dilemma_theory/verify_reinforcing.py",
+      "source_sha256": "846545d2694b5ebc054c156bdeaeb16fa2e142669a02f49fdb09fba6a3f872c4",
+      "published_sha256": "846545d2694b5ebc054c156bdeaeb16fa2e142669a02f49fdb09fba6a3f872c4",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/open_problem/branch/certify.py",
+      "source_relative_path": "research/open_problem/branch/certify.py",
+      "source_sha256": "5abd35c25084da01b75c7c910daf609b9cc8ed18ae3e74988750eb037a93c5e3",
+      "published_sha256": "5abd35c25084da01b75c7c910daf609b9cc8ed18ae3e74988750eb037a93c5e3",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/tempo_causal_escape_20261112/escape_conditions_checks.py",
+      "source_relative_path": "research/tempo_causal_escape_20261112/escape_conditions_checks.py",
+      "source_sha256": "47510bed8afdf2f7d168881caf563f4c656a655dc414c2305798325b745a55d4",
+      "published_sha256": "47510bed8afdf2f7d168881caf563f4c656a655dc414c2305798325b745a55d4",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/tempo_causal_escape_20261112/evidence/terminal_packets_provenance.json",
+      "source_relative_path": "research/tempo_causal_escape_20261112/evidence/terminal_packets_provenance.json",
+      "source_sha256": "0916eb2e6db58f737d2aeffa4c9ccc71648297bb244c2105dc6a94e1b31bdd99",
+      "published_sha256": "0916eb2e6db58f737d2aeffa4c9ccc71648297bb244c2105dc6a94e1b31bdd99",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/tempo_causal_escape_20261112/evidence/terminal_shot0_t12.npz",
+      "source_relative_path": "research/tempo_causal_escape_20261112/evidence/terminal_shot0_t12.npz",
+      "source_sha256": "2ec284cad0f9000b9102b49bf9572d7c5df9406ae71d7159f76646b666acf429",
+      "published_sha256": "2ec284cad0f9000b9102b49bf9572d7c5df9406ae71d7159f76646b666acf429",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/tempo_causal_escape_20261112/evidence/terminal_shot1_t128.npz",
+      "source_relative_path": "research/tempo_causal_escape_20261112/evidence/terminal_shot1_t128.npz",
+      "source_sha256": "ec4052bd5fef790c915f27cc7597359ba251f19dd91f5e03567ea9b4ac4646cf",
+      "published_sha256": "ec4052bd5fef790c915f27cc7597359ba251f19dd91f5e03567ea9b4ac4646cf",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/tempo_causal_escape_20261112/evidence/terminal_shot2_t64.npz",
+      "source_relative_path": "research/tempo_causal_escape_20261112/evidence/terminal_shot2_t64.npz",
+      "source_sha256": "003d151252455e713411e05529d781af1bf4ecdc666444c18cb2155d6a3efab3",
+      "published_sha256": "003d151252455e713411e05529d781af1bf4ecdc666444c18cb2155d6a3efab3",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/tempo_causal_escape_20261112/evidence/terminal_shot4_t276.npz",
+      "source_relative_path": "research/tempo_causal_escape_20261112/evidence/terminal_shot4_t276.npz",
+      "source_sha256": "1d6747dcbe9afd9363186323ad1dc6f989d0d06177fd9703d994538e1c36ab92",
+      "published_sha256": "1d6747dcbe9afd9363186323ad1dc6f989d0d06177fd9703d994538e1c36ab92",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/tempo_causal_escape_20261112/evidence/terminal_shot5_t28.npz",
+      "source_relative_path": "research/tempo_causal_escape_20261112/evidence/terminal_shot5_t28.npz",
+      "source_sha256": "a90732e8f3122e3562127fe058e058bca22190448c3d8e8a8ce7af99e6184dae",
+      "published_sha256": "a90732e8f3122e3562127fe058e058bca22190448c3d8e8a8ce7af99e6184dae",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/tempo_causal_escape_20261112/evidence/terminal_shot6_t164.npz",
+      "source_relative_path": "research/tempo_causal_escape_20261112/evidence/terminal_shot6_t164.npz",
+      "source_sha256": "0ef25157a51da371c83eeb7a589b6f720146774a6fd05db7918409880018af63",
+      "published_sha256": "0ef25157a51da371c83eeb7a589b6f720146774a6fd05db7918409880018af63",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/tempo_causal_escape_20261112/proof_checks.py",
+      "source_relative_path": "research/tempo_causal_escape_20261112/proof_checks.py",
+      "source_sha256": "b3debd9fdb83eebc9bb56543152fed759b7885f602a157db1a5db99b6cb3df81",
+      "published_sha256": "b3debd9fdb83eebc9bb56543152fed759b7885f602a157db1a5db99b6cb3df81",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/tempo_causal_escape_20261112/terminal_windows_results.json",
+      "source_relative_path": "research/tempo_causal_escape_20261112/terminal_windows_results.json",
+      "source_sha256": "b3f6bcc0fcad1c6dce072da177f03ec7d21afcc20ece66e7c2c36a13f1e0a002",
+      "published_sha256": "b3f6bcc0fcad1c6dce072da177f03ec7d21afcc20ece66e7c2c36a13f1e0a002",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/tempo_mechanism_followup_20261112/diagnostic_sim.py",
+      "source_relative_path": "research/tempo_mechanism_followup_20261112/diagnostic_sim.py",
+      "source_sha256": "45ea8a0a4b11e4fc3480c899f11ae78dca42971f5618acd657104302472825c0",
+      "published_sha256": "45ea8a0a4b11e4fc3480c899f11ae78dca42971f5618acd657104302472825c0",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/tempo_mechanism_followup_20261112/evidence/bb144_dem_matrix.npz",
+      "source_relative_path": "research/tempo_mechanism_followup_20261112/evidence/bb144_dem_matrix.npz",
+      "source_sha256": "27001431a574814fb69f7a4ddd1ff63ac7091f030802a1c4efaa406de8ccf1ce",
+      "published_sha256": "27001431a574814fb69f7a4ddd1ff63ac7091f030802a1c4efaa406de8ccf1ce",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/tempo_mechanism_followup_20261112/evidence/spectra_integer_ray.npz",
+      "source_relative_path": "research/tempo_mechanism_followup_20261112/evidence/spectra_integer_ray.npz",
+      "source_sha256": "acf8e512ab2a21c31f0a9496ba29cb87ac00e0caae2c7ad16c1913656ce86ca3",
+      "published_sha256": "acf8e512ab2a21c31f0a9496ba29cb87ac00e0caae2c7ad16c1913656ce86ca3",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/tempo_mechanism_followup_20261112/evidence/spectra_ray_completion.npz",
+      "source_relative_path": "research/tempo_mechanism_followup_20261112/evidence/spectra_ray_completion.npz",
+      "source_sha256": "c751a84c23086920175ab0d19f04282cc07f534571627e00242f8ffaefc96845",
+      "published_sha256": "c751a84c23086920175ab0d19f04282cc07f534571627e00242f8ffaefc96845",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/marginal/analysis.json",
+      "source_relative_path": "research/temporal_channel/marginal/analysis.json",
+      "source_sha256": "a6c844f2d2a954723c243d79b08ea87535e0010421b912d30d57eec06cf07d97",
+      "published_sha256": "207c96e61a75b48f2dd8f0e05e9e261d794d01f1d58a5f102b74f9ce559fb036",
+      "change": "public relative input path"
+    },
+    {
+      "path": "research/temporal_channel/marginal/bb144_H.npz",
+      "source_relative_path": "research/temporal_channel/marginal/bb144_H.npz",
+      "source_sha256": "d7fa29bd854d55c30b7907b5b0c82d09c0db7effe0f9f5a20f3e76b086f2b259",
+      "published_sha256": "d7fa29bd854d55c30b7907b5b0c82d09c0db7effe0f9f5a20f3e76b086f2b259",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/marginal/bb144_positive_cycle.npz",
+      "source_relative_path": "research/temporal_channel/marginal/bb144_positive_cycle.npz",
+      "source_sha256": "fa03308fe5e3f7f63541e1d5929b4fcbc4a92c61418fc509268ee0432b33bd0d",
+      "published_sha256": "fa03308fe5e3f7f63541e1d5929b4fcbc4a92c61418fc509268ee0432b33bd0d",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/marginal/bb72_H.npz",
+      "source_relative_path": "research/temporal_channel/marginal/bb72_H.npz",
+      "source_sha256": "05e8cdacc7718e670cc21c189d47de9d7d2a850b0ebf588536baf348de018db7",
+      "published_sha256": "05e8cdacc7718e670cc21c189d47de9d7d2a850b0ebf588536baf348de018db7",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/marginal/bb72_positive_cycle.npz",
+      "source_relative_path": "research/temporal_channel/marginal/bb72_positive_cycle.npz",
+      "source_sha256": "c648a91bf95272c1c28b4e841bf08e7349f28c0be0cd0c44456bdc7cc173c76e",
+      "published_sha256": "c648a91bf95272c1c28b4e841bf08e7349f28c0be0cd0c44456bdc7cc173c76e",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/marginal/coset128_H.npz",
+      "source_relative_path": "research/temporal_channel/marginal/coset128_H.npz",
+      "source_sha256": "7864b6835b71fe3af9db4e49742431c618b3b1616a9f58c47de6d1d10cef7f1f",
+      "published_sha256": "7864b6835b71fe3af9db4e49742431c618b3b1616a9f58c47de6d1d10cef7f1f",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/marginal/coset128_positive_cycle.npz",
+      "source_relative_path": "research/temporal_channel/marginal/coset128_positive_cycle.npz",
+      "source_sha256": "e687acb31ccb0c01bf478e3250fb873bd525ea91436f004fdf84399d9a402874",
+      "published_sha256": "e687acb31ccb0c01bf478e3250fb873bd525ea91436f004fdf84399d9a402874",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/marginal/kasai_H.npz",
+      "source_relative_path": "research/temporal_channel/marginal/kasai_H.npz",
+      "source_sha256": "1556299728f39794b35ca431fefab4f3e971899b462a0dd6d8aeeeb3f2708058",
+      "published_sha256": "1556299728f39794b35ca431fefab4f3e971899b462a0dd6d8aeeeb3f2708058",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/marginal/kasai_positive_cycle.npz",
+      "source_relative_path": "research/temporal_channel/marginal/kasai_positive_cycle.npz",
+      "source_sha256": "f1caa8a03e0ab85ef45258a9a5e0790efc79f2d3102b7fff676261c99b96352a",
+      "published_sha256": "f1caa8a03e0ab85ef45258a9a5e0790efc79f2d3102b7fff676261c99b96352a",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/marginal/lp20_H.npz",
+      "source_relative_path": "research/temporal_channel/marginal/lp20_H.npz",
+      "source_sha256": "516c921f706ab9c323a9be82e178caeabb367ef56a007983d6d720d1a78afdbc",
+      "published_sha256": "516c921f706ab9c323a9be82e178caeabb367ef56a007983d6d720d1a78afdbc",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/marginal/lp20_positive_cycle.npz",
+      "source_relative_path": "research/temporal_channel/marginal/lp20_positive_cycle.npz",
+      "source_sha256": "e2eb179be04de8ff958e5c994bbb2bdc702e8a0cf1c7353010951f4c683291ec",
+      "published_sha256": "e2eb179be04de8ff958e5c994bbb2bdc702e8a0cf1c7353010951f4c683291ec",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/marginal/mitten540_H.npz",
+      "source_relative_path": "research/temporal_channel/marginal/mitten540_H.npz",
+      "source_sha256": "595eea7198ab668db6ed82314cd25c8d94de069296a965d1204db1a8d869102d",
+      "published_sha256": "595eea7198ab668db6ed82314cd25c8d94de069296a965d1204db1a8d869102d",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/marginal/mitten540_positive_cycle.npz",
+      "source_relative_path": "research/temporal_channel/marginal/mitten540_positive_cycle.npz",
+      "source_sha256": "3f97cd367b5473a64f4bed21825b79949ebdc0b7f19711e16cb7f10e0b050e69",
+      "published_sha256": "3f97cd367b5473a64f4bed21825b79949ebdc0b7f19711e16cb7f10e0b050e69",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/marginal/verify.py",
+      "source_relative_path": "research/temporal_channel/marginal/verify.py",
+      "source_sha256": "836096498b608c14986301c6270c0f0d9b2b877e499dad1c284977c73d7d4246",
+      "published_sha256": "836096498b608c14986301c6270c0f0d9b2b877e499dad1c284977c73d7d4246",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/analytic.py",
+      "source_relative_path": "research/temporal_channel/memory/analytic.py",
+      "source_sha256": "f42c2d8194ef6774bc33516b666767e7b8b8171d17a416c0ce2a817bae7d9463",
+      "published_sha256": "f42c2d8194ef6774bc33516b666767e7b8b8171d17a416c0ce2a817bae7d9463",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/bb144_T12/result.json",
+      "source_relative_path": "research/temporal_channel/memory/certificates/bb144_T12/result.json",
+      "source_sha256": "5afb1c4d5410612fc43fdc65741e2a282d087e6117d33898345e7ed3c5dfa6fa",
+      "published_sha256": "5afb1c4d5410612fc43fdc65741e2a282d087e6117d33898345e7ed3c5dfa6fa",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/bb144_T12/unit_ray.npz",
+      "source_relative_path": "research/temporal_channel/memory/certificates/bb144_T12/unit_ray.npz",
+      "source_sha256": "3e0b35f89200b3ff8e406bf0fbde57c911d6d97c315269b59fc65e29e314c85c",
+      "published_sha256": "3e0b35f89200b3ff8e406bf0fbde57c911d6d97c315269b59fc65e29e314c85c",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/bb72_T6/result.json",
+      "source_relative_path": "research/temporal_channel/memory/certificates/bb72_T6/result.json",
+      "source_sha256": "4572e95f4dcd8edb205eee408ee6e30c03c82094aabdc7512bb4f2cba7aa0153",
+      "published_sha256": "4572e95f4dcd8edb205eee408ee6e30c03c82094aabdc7512bb4f2cba7aa0153",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/bb72_T6/unit_ray.npz",
+      "source_relative_path": "research/temporal_channel/memory/certificates/bb72_T6/unit_ray.npz",
+      "source_sha256": "848932ae876e3ac3a765673cb59c483598922efd0960a3ac7955fe4197c96a34",
+      "published_sha256": "848932ae876e3ac3a765673cb59c483598922efd0960a3ac7955fe4197c96a34",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/coset128_T12/result.json",
+      "source_relative_path": "research/temporal_channel/memory/certificates/coset128_T12/result.json",
+      "source_sha256": "e9b421cbea96e805b9a7e06cb889c2918adadec0c59809bca1c40e2a6fb8e02b",
+      "published_sha256": "e9b421cbea96e805b9a7e06cb889c2918adadec0c59809bca1c40e2a6fb8e02b",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/coset128_T12/unit_ray.npz",
+      "source_relative_path": "research/temporal_channel/memory/certificates/coset128_T12/unit_ray.npz",
+      "source_sha256": "af2b4459e92f984c4a3fb2b010f411e2f73355e8035e18f2e88501b9da568ac7",
+      "published_sha256": "af2b4459e92f984c4a3fb2b010f411e2f73355e8035e18f2e88501b9da568ac7",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/coset128_T16/result.json",
+      "source_relative_path": "research/temporal_channel/memory/certificates/coset128_T16/result.json",
+      "source_sha256": "2bb4d7e8a53bb14a34c1f8ec085813ba5601f3869c28e0ff7caacc593ef24644",
+      "published_sha256": "2bb4d7e8a53bb14a34c1f8ec085813ba5601f3869c28e0ff7caacc593ef24644",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/coset128_T16/unit_ray.npz",
+      "source_relative_path": "research/temporal_channel/memory/certificates/coset128_T16/unit_ray.npz",
+      "source_sha256": "e0f020b8bc9d0380b4d2f5a19ece0ac563185b87bf742e60ab63267f74d10189",
+      "published_sha256": "e0f020b8bc9d0380b4d2f5a19ece0ac563185b87bf742e60ab63267f74d10189",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/coset128_T20/result.json",
+      "source_relative_path": "research/temporal_channel/memory/certificates/coset128_T20/result.json",
+      "source_sha256": "0a26f8be8a1b553832fc2e63ce4f83755426d6374ae784201df09794daf6a1ed",
+      "published_sha256": "0a26f8be8a1b553832fc2e63ce4f83755426d6374ae784201df09794daf6a1ed",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/coset128_T20/unit_ray.npz",
+      "source_relative_path": "research/temporal_channel/memory/certificates/coset128_T20/unit_ray.npz",
+      "source_sha256": "8b1e34a333903c61ccfabba02c2fa46d6f1e0ac10db55e851d3642dc87401185",
+      "published_sha256": "8b1e34a333903c61ccfabba02c2fa46d6f1e0ac10db55e851d3642dc87401185",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/coset128_T24/result.json",
+      "source_relative_path": "research/temporal_channel/memory/certificates/coset128_T24/result.json",
+      "source_sha256": "2795b490d5b9dcdca418b1e09d71e0b93ca9ebf8cb6b21df4fb847ea5a2fb08e",
+      "published_sha256": "2795b490d5b9dcdca418b1e09d71e0b93ca9ebf8cb6b21df4fb847ea5a2fb08e",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/coset128_T24/unit_ray.npz",
+      "source_relative_path": "research/temporal_channel/memory/certificates/coset128_T24/unit_ray.npz",
+      "source_sha256": "8eb0dfc83ed7614d01086ad956a7ec65f1a5a43376adc7e4f7717d3e65fa18be",
+      "published_sha256": "8eb0dfc83ed7614d01086ad956a7ec65f1a5a43376adc7e4f7717d3e65fa18be",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/coset128_T4/result.json",
+      "source_relative_path": "research/temporal_channel/memory/certificates/coset128_T4/result.json",
+      "source_sha256": "77f9fb6df7347ad5eb0c11d88165fe128d0f348a47ee556e3717f6f198d047d7",
+      "published_sha256": "77f9fb6df7347ad5eb0c11d88165fe128d0f348a47ee556e3717f6f198d047d7",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/coset128_T4/unit_ray.npz",
+      "source_relative_path": "research/temporal_channel/memory/certificates/coset128_T4/unit_ray.npz",
+      "source_sha256": "a9e88a1a09f12a4477ad20a5f5a824bbff940bb5ae43497c0b07efd6d8a0fb73",
+      "published_sha256": "a9e88a1a09f12a4477ad20a5f5a824bbff940bb5ae43497c0b07efd6d8a0fb73",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/coset128_T8/result.json",
+      "source_relative_path": "research/temporal_channel/memory/certificates/coset128_T8/result.json",
+      "source_sha256": "792b8ce47794f728762e3de4a64de64d0948fcdb8681fc75e0983151fce7104c",
+      "published_sha256": "792b8ce47794f728762e3de4a64de64d0948fcdb8681fc75e0983151fce7104c",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/coset128_T8/unit_ray.npz",
+      "source_relative_path": "research/temporal_channel/memory/certificates/coset128_T8/unit_ray.npz",
+      "source_sha256": "37ddbab4b195bc3e1a65ce102e6b4caab53b29b9ef25ba92642ceacb52a1bed5",
+      "published_sha256": "37ddbab4b195bc3e1a65ce102e6b4caab53b29b9ef25ba92642ceacb52a1bed5",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/lp20_T12/result.json",
+      "source_relative_path": "research/temporal_channel/memory/certificates/lp20_T12/result.json",
+      "source_sha256": "2717d9623d3629f5fcad9bb6e967d5cb04bcadf2aa1ec0c7266500c131cc86c8",
+      "published_sha256": "2717d9623d3629f5fcad9bb6e967d5cb04bcadf2aa1ec0c7266500c131cc86c8",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/lp20_T12/unit_ray.npz",
+      "source_relative_path": "research/temporal_channel/memory/certificates/lp20_T12/unit_ray.npz",
+      "source_sha256": "f80f6f4dfddfa1e2a3ae2e88d8c75b62a260a00d9a8eaa7b2356545c389f4b9e",
+      "published_sha256": "f80f6f4dfddfa1e2a3ae2e88d8c75b62a260a00d9a8eaa7b2356545c389f4b9e",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/lp20_T16/result.json",
+      "source_relative_path": "research/temporal_channel/memory/certificates/lp20_T16/result.json",
+      "source_sha256": "6f30eeb2ed8aea1ef3a020219cadd9002a9dcd7465b23f0a5f87ecdee1c69922",
+      "published_sha256": "6f30eeb2ed8aea1ef3a020219cadd9002a9dcd7465b23f0a5f87ecdee1c69922",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/lp20_T16/unit_ray.npz",
+      "source_relative_path": "research/temporal_channel/memory/certificates/lp20_T16/unit_ray.npz",
+      "source_sha256": "abad2e5d91dabd40cf90e8b999ad29d16011b7691b26eec5ab49fca8152458f4",
+      "published_sha256": "abad2e5d91dabd40cf90e8b999ad29d16011b7691b26eec5ab49fca8152458f4",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/lp20_T20/result.json",
+      "source_relative_path": "research/temporal_channel/memory/certificates/lp20_T20/result.json",
+      "source_sha256": "22f5773e97eb89947b3e450f4f0d904c78951f874bb48f23cbf9f9f3d3a2651b",
+      "published_sha256": "22f5773e97eb89947b3e450f4f0d904c78951f874bb48f23cbf9f9f3d3a2651b",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/lp20_T20/unit_ray.npz",
+      "source_relative_path": "research/temporal_channel/memory/certificates/lp20_T20/unit_ray.npz",
+      "source_sha256": "9b289e076b71252c6661228371cf423fed3729df19e3c51c8b17c2de31055e09",
+      "published_sha256": "9b289e076b71252c6661228371cf423fed3729df19e3c51c8b17c2de31055e09",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/lp20_T24/result.json",
+      "source_relative_path": "research/temporal_channel/memory/certificates/lp20_T24/result.json",
+      "source_sha256": "9ef7999612e6b08081dde7628f381771150d30bef1bb70afb956cb979a7ab6b3",
+      "published_sha256": "9ef7999612e6b08081dde7628f381771150d30bef1bb70afb956cb979a7ab6b3",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/lp20_T24/unit_ray.npz",
+      "source_relative_path": "research/temporal_channel/memory/certificates/lp20_T24/unit_ray.npz",
+      "source_sha256": "ca75e3a9bc28c20f2aaa323dd1c62421bd7fe5e51772e73e1f6e804337e8b0b4",
+      "published_sha256": "ca75e3a9bc28c20f2aaa323dd1c62421bd7fe5e51772e73e1f6e804337e8b0b4",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/lp20_T4/result.json",
+      "source_relative_path": "research/temporal_channel/memory/certificates/lp20_T4/result.json",
+      "source_sha256": "f58d9dad55f7fb74d0797652c32249ff31dd316af73ed611913c017e14e36191",
+      "published_sha256": "f58d9dad55f7fb74d0797652c32249ff31dd316af73ed611913c017e14e36191",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/lp20_T4/unit_ray.npz",
+      "source_relative_path": "research/temporal_channel/memory/certificates/lp20_T4/unit_ray.npz",
+      "source_sha256": "7579a63fd493b40ee0fd4f2a4d080150bc2da0bb59026359ffac7e1e5ae8d348",
+      "published_sha256": "7579a63fd493b40ee0fd4f2a4d080150bc2da0bb59026359ffac7e1e5ae8d348",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/lp20_T8/result.json",
+      "source_relative_path": "research/temporal_channel/memory/certificates/lp20_T8/result.json",
+      "source_sha256": "4c3d8121ddbb7c437ef391bd50fdb3ef2b50e6aa0b823cde80b0292ce7c673c0",
+      "published_sha256": "4c3d8121ddbb7c437ef391bd50fdb3ef2b50e6aa0b823cde80b0292ce7c673c0",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/lp20_T8/unit_ray.npz",
+      "source_relative_path": "research/temporal_channel/memory/certificates/lp20_T8/unit_ray.npz",
+      "source_sha256": "3a1ab90a76ff2c153337378f6f30c26ea4a9a541ada6697368cea02b44deb672",
+      "published_sha256": "3a1ab90a76ff2c153337378f6f30c26ea4a9a541ada6697368cea02b44deb672",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/mitten540_T12/result.json",
+      "source_relative_path": "research/temporal_channel/memory/certificates/mitten540_T12/result.json",
+      "source_sha256": "75de5e5d75902ebdf6a075ac945621a85f0c8d931848fdf5c5df56c72da8d1e5",
+      "published_sha256": "75de5e5d75902ebdf6a075ac945621a85f0c8d931848fdf5c5df56c72da8d1e5",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/mitten540_T12/unit_ray.npz",
+      "source_relative_path": "research/temporal_channel/memory/certificates/mitten540_T12/unit_ray.npz",
+      "source_sha256": "fb1db8cd375c5cd0fed3e55c41898649d334ec8e5db87bbde892750187c96587",
+      "published_sha256": "fb1db8cd375c5cd0fed3e55c41898649d334ec8e5db87bbde892750187c96587",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/mitten540_T16/result.json",
+      "source_relative_path": "research/temporal_channel/memory/certificates/mitten540_T16/result.json",
+      "source_sha256": "21d94850e31dffa80358a752e750508a5f8bf21975ab48c90ddea59b225c1496",
+      "published_sha256": "21d94850e31dffa80358a752e750508a5f8bf21975ab48c90ddea59b225c1496",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/mitten540_T16/unit_ray.npz",
+      "source_relative_path": "research/temporal_channel/memory/certificates/mitten540_T16/unit_ray.npz",
+      "source_sha256": "233a0b3f0484e8d7a7cd88ffcf3ba36d4c2b36258ba7be93df517593d1151fe5",
+      "published_sha256": "233a0b3f0484e8d7a7cd88ffcf3ba36d4c2b36258ba7be93df517593d1151fe5",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/mitten540_T18/result.json",
+      "source_relative_path": "research/temporal_channel/memory/certificates/mitten540_T18/result.json",
+      "source_sha256": "3d4c489dbc3add0c77f05c06c68aa0a8c5ec2aac3e95db04809a7486ef1a7128",
+      "published_sha256": "3d4c489dbc3add0c77f05c06c68aa0a8c5ec2aac3e95db04809a7486ef1a7128",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/mitten540_T18/unit_ray.npz",
+      "source_relative_path": "research/temporal_channel/memory/certificates/mitten540_T18/unit_ray.npz",
+      "source_sha256": "b54595f7c7a818f6e351babdcebe86d2843a8c3cf7a5bd6eba8ad1911d5c8a35",
+      "published_sha256": "b54595f7c7a818f6e351babdcebe86d2843a8c3cf7a5bd6eba8ad1911d5c8a35",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/mitten540_T20/result.json",
+      "source_relative_path": "research/temporal_channel/memory/certificates/mitten540_T20/result.json",
+      "source_sha256": "bfb3fcdba70ccc71ddf88c1221acd18fbaad0b5ca56dde980f29a071a75ff642",
+      "published_sha256": "bfb3fcdba70ccc71ddf88c1221acd18fbaad0b5ca56dde980f29a071a75ff642",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/mitten540_T20/unit_ray.npz",
+      "source_relative_path": "research/temporal_channel/memory/certificates/mitten540_T20/unit_ray.npz",
+      "source_sha256": "c464c15caabae8f57a2fccf6b19363b38ebb51bf6c7799bac1b7b018b82878e6",
+      "published_sha256": "c464c15caabae8f57a2fccf6b19363b38ebb51bf6c7799bac1b7b018b82878e6",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/mitten540_T24/result.json",
+      "source_relative_path": "research/temporal_channel/memory/certificates/mitten540_T24/result.json",
+      "source_sha256": "97635634dd3363fdcce1b0cd91807410994e653f0ef153a0cf8f9204e770274d",
+      "published_sha256": "97635634dd3363fdcce1b0cd91807410994e653f0ef153a0cf8f9204e770274d",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/mitten540_T24/unit_ray.npz",
+      "source_relative_path": "research/temporal_channel/memory/certificates/mitten540_T24/unit_ray.npz",
+      "source_sha256": "0b0abdeccb1067272a0ee7548186e2d5a47afe5658b138e00117d7a0a9c70b54",
+      "published_sha256": "0b0abdeccb1067272a0ee7548186e2d5a47afe5658b138e00117d7a0a9c70b54",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/mitten540_T4/result.json",
+      "source_relative_path": "research/temporal_channel/memory/certificates/mitten540_T4/result.json",
+      "source_sha256": "ca490671a38deaa92f9b54f0ba640bbd1b0e9a5aaeb07c25411b0f45d9760a90",
+      "published_sha256": "ca490671a38deaa92f9b54f0ba640bbd1b0e9a5aaeb07c25411b0f45d9760a90",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/mitten540_T4/unit_ray.npz",
+      "source_relative_path": "research/temporal_channel/memory/certificates/mitten540_T4/unit_ray.npz",
+      "source_sha256": "6e3561956fcac27a98f03bcf9a72c0481e62fc09b1fbfab39be2d97d8612274a",
+      "published_sha256": "6e3561956fcac27a98f03bcf9a72c0481e62fc09b1fbfab39be2d97d8612274a",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/mitten540_T8/result.json",
+      "source_relative_path": "research/temporal_channel/memory/certificates/mitten540_T8/result.json",
+      "source_sha256": "e9ddd0d87322e9cda428742cb74422ab3dc41d455f1ca869b207e70c2cd39109",
+      "published_sha256": "e9ddd0d87322e9cda428742cb74422ab3dc41d455f1ca869b207e70c2cd39109",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/mitten540_T8/unit_ray.npz",
+      "source_relative_path": "research/temporal_channel/memory/certificates/mitten540_T8/unit_ray.npz",
+      "source_sha256": "5d3c9b659d5581fd29820ec749ee29c7950d2c0a54175d106c2d0a36b06da0d3",
+      "published_sha256": "5d3c9b659d5581fd29820ec749ee29c7950d2c0a54175d106c2d0a36b06da0d3",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/original_coset128_T12/result.json",
+      "source_relative_path": "research/temporal_channel/memory/certificates/original_coset128_T12/result.json",
+      "source_sha256": "95d0dedd3c4912eb8277a845a8ac841199e447a7b9a4e06bd778f14cccd7f4b3",
+      "published_sha256": "383b0db6f50a400df3904e1b28cceeb666d644cbaf153e171a8f36190d2ad3f5",
+      "change": "public relative input path"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/original_coset128_T12/unit_ray.npz",
+      "source_relative_path": "research/temporal_channel/memory/certificates/original_coset128_T12/unit_ray.npz",
+      "source_sha256": "af2b4459e92f984c4a3fb2b010f411e2f73355e8035e18f2e88501b9da568ac7",
+      "published_sha256": "af2b4459e92f984c4a3fb2b010f411e2f73355e8035e18f2e88501b9da568ac7",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/original_kasai_T12/result.json",
+      "source_relative_path": "research/temporal_channel/memory/certificates/original_kasai_T12/result.json",
+      "source_sha256": "950e8891068327741ffe0a9f67309dda82cdfbb8818fe79593ccde9f481fc8e1",
+      "published_sha256": "c392dc9d1ee12e641175af3ff2792edb489213b3a3aece2a48b6b4e9c07572f8",
+      "change": "public relative input path"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/original_kasai_T12/unit_ray.npz",
+      "source_relative_path": "research/temporal_channel/memory/certificates/original_kasai_T12/unit_ray.npz",
+      "source_sha256": "2c15b14c9ae6699a31fef719869e99e637203a7d78f8c7edc782aa42c0c82dd6",
+      "published_sha256": "2c15b14c9ae6699a31fef719869e99e637203a7d78f8c7edc782aa42c0c82dd6",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/original_lp20_T20/result.json",
+      "source_relative_path": "research/temporal_channel/memory/certificates/original_lp20_T20/result.json",
+      "source_sha256": "5bf71be06c9215bb25aca90bcfa9ca7baea6679660e75ef1bc67d0193550e7f5",
+      "published_sha256": "785028ef3b3a16ea9e22736e197a5f3cdd2a37b6d33b65e2529db2493b2c89a8",
+      "change": "public relative input path"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/original_lp20_T20/unit_ray.npz",
+      "source_relative_path": "research/temporal_channel/memory/certificates/original_lp20_T20/unit_ray.npz",
+      "source_sha256": "9b289e076b71252c6661228371cf423fed3729df19e3c51c8b17c2de31055e09",
+      "published_sha256": "9b289e076b71252c6661228371cf423fed3729df19e3c51c8b17c2de31055e09",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/original_mitten540_T18/result.json",
+      "source_relative_path": "research/temporal_channel/memory/certificates/original_mitten540_T18/result.json",
+      "source_sha256": "cfbc5781e126fb68b1a5cb3d76edf2e92f67f423b27401fa0db742eb421806dc",
+      "published_sha256": "0897ff605cee716834c8c07a3c1b42c1f9dbb344250e2b525339da9390a4920f",
+      "change": "public relative input path"
+    },
+    {
+      "path": "research/temporal_channel/memory/certificates/original_mitten540_T18/unit_ray.npz",
+      "source_relative_path": "research/temporal_channel/memory/certificates/original_mitten540_T18/unit_ray.npz",
+      "source_sha256": "b54595f7c7a818f6e351babdcebe86d2843a8c3cf7a5bd6eba8ad1911d5c8a35",
+      "published_sha256": "b54595f7c7a818f6e351babdcebe86d2843a8c3cf7a5bd6eba8ad1911d5c8a35",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/inputs/bb144/H.npz",
+      "source_relative_path": "research/temporal_channel/memory/inputs/bb144/H.npz",
+      "source_sha256": "d7fa29bd854d55c30b7907b5b0c82d09c0db7effe0f9f5a20f3e76b086f2b259",
+      "published_sha256": "d7fa29bd854d55c30b7907b5b0c82d09c0db7effe0f9f5a20f3e76b086f2b259",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/inputs/bb72/H.npz",
+      "source_relative_path": "research/temporal_channel/memory/inputs/bb72/H.npz",
+      "source_sha256": "05e8cdacc7718e670cc21c189d47de9d7d2a850b0ebf588536baf348de018db7",
+      "published_sha256": "05e8cdacc7718e670cc21c189d47de9d7d2a850b0ebf588536baf348de018db7",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/positive_certificates/coset128/result.json",
+      "source_relative_path": "research/temporal_channel/memory/positive_certificates/coset128/result.json",
+      "source_sha256": "5d50b227c95fa0d5b8955722ee11751b965d95f39b626bab26921e0a6fedc9d4",
+      "published_sha256": "5d50b227c95fa0d5b8955722ee11751b965d95f39b626bab26921e0a6fedc9d4",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/positive_certificates/coset128/state.npz",
+      "source_relative_path": "research/temporal_channel/memory/positive_certificates/coset128/state.npz",
+      "source_sha256": "e5c70ff61217514d411fa2938bfcbe69b6692a033b4516957f0c63fec38081e6",
+      "published_sha256": "e5c70ff61217514d411fa2938bfcbe69b6692a033b4516957f0c63fec38081e6",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/positive_certificates/lp20/result.json",
+      "source_relative_path": "research/temporal_channel/memory/positive_certificates/lp20/result.json",
+      "source_sha256": "e59c68bc258b5b24fa17d38cc792d3c0c16f32a9a9be238abbe219a289c625da",
+      "published_sha256": "e59c68bc258b5b24fa17d38cc792d3c0c16f32a9a9be238abbe219a289c625da",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/positive_certificates/lp20/state.npz",
+      "source_relative_path": "research/temporal_channel/memory/positive_certificates/lp20/state.npz",
+      "source_sha256": "ac3892cbad4ddb6f65e19cff3c17bde22e7ec24e2328fbec4cf86ff834dbbeed",
+      "published_sha256": "ac3892cbad4ddb6f65e19cff3c17bde22e7ec24e2328fbec4cf86ff834dbbeed",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/positive_certificates/mitten540/result.json",
+      "source_relative_path": "research/temporal_channel/memory/positive_certificates/mitten540/result.json",
+      "source_sha256": "2e671fd0372971dee31e7316b208d554ff0d6cc26f3ac5fda90daefab6368833",
+      "published_sha256": "2e671fd0372971dee31e7316b208d554ff0d6cc26f3ac5fda90daefab6368833",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/positive_certificates/mitten540/state.npz",
+      "source_relative_path": "research/temporal_channel/memory/positive_certificates/mitten540/state.npz",
+      "source_sha256": "6505321ee933b33df2d7ec4278b7f240d877623f051d4a27136334bd6982d7cb",
+      "published_sha256": "6505321ee933b33df2d7ec4278b7f240d877623f051d4a27136334bd6982d7cb",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/results.json",
+      "source_relative_path": "research/temporal_channel/memory/results.json",
+      "source_sha256": "ee4542a647db8d540713bce6f70cb2f7cd1ba028a6488f58ed07f8520fd01481",
+      "published_sha256": "e74c193372c0256e19012eca348b219a307a824611f8763dccbdcd3be31bbdb8",
+      "change": "public relative input path"
+    },
+    {
+      "path": "research/temporal_channel/memory/verify.py",
+      "source_relative_path": "research/temporal_channel/memory/verify.py",
+      "source_sha256": "8315677f5d811a73267a214852c60eca85d16551759916b2a5a5586341c3acc7",
+      "published_sha256": "8315677f5d811a73267a214852c60eca85d16551759916b2a5a5586341c3acc7",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/memory/verify_positive.py",
+      "source_relative_path": "research/temporal_channel/memory/verify_positive.py",
+      "source_sha256": "4bcb3be02e0d74aae6185f334589cb17f601c1b3de768b0dfb3bb5bdb5278d83",
+      "published_sha256": "4bcb3be02e0d74aae6185f334589cb17f601c1b3de768b0dfb3bb5bdb5278d83",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/build.py",
+      "source_relative_path": "research/temporal_channel/scan/build.py",
+      "source_sha256": "6135ff8958946c93cb70a1e1797fe8a3e5b08258c325360be08018b914c03ee4",
+      "published_sha256": "e5c09571e5c8a9f5c7b5b704b2a6b07165f94e593dcd2b25dacc2061d48ce60a",
+      "change": "public relative input path"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/coset128_T12/positive_cycle.npz",
+      "source_relative_path": "research/temporal_channel/scan/certificates/coset128_T12/positive_cycle.npz",
+      "source_sha256": "e687acb31ccb0c01bf478e3250fb873bd525ea91436f004fdf84399d9a402874",
+      "published_sha256": "e687acb31ccb0c01bf478e3250fb873bd525ea91436f004fdf84399d9a402874",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/coset128_T12/result.json",
+      "source_relative_path": "research/temporal_channel/scan/certificates/coset128_T12/result.json",
+      "source_sha256": "2dae709c912c5daaf098e770d03fdca6fa8ef9ef2bb8a9ff27bee70ba3078628",
+      "published_sha256": "2dae709c912c5daaf098e770d03fdca6fa8ef9ef2bb8a9ff27bee70ba3078628",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/coset128_T16/positive_cycle.npz",
+      "source_relative_path": "research/temporal_channel/scan/certificates/coset128_T16/positive_cycle.npz",
+      "source_sha256": "731bf1836bf5f28edc01f6868472a5abf07900a8a2905b8f1df71606f3eac782",
+      "published_sha256": "731bf1836bf5f28edc01f6868472a5abf07900a8a2905b8f1df71606f3eac782",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/coset128_T16/result.json",
+      "source_relative_path": "research/temporal_channel/scan/certificates/coset128_T16/result.json",
+      "source_sha256": "1aeb6e06b397e920df4e68c0539013b022c216ca3f7a7d0a484af09152419728",
+      "published_sha256": "1aeb6e06b397e920df4e68c0539013b022c216ca3f7a7d0a484af09152419728",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/coset128_T20/positive_cycle.npz",
+      "source_relative_path": "research/temporal_channel/scan/certificates/coset128_T20/positive_cycle.npz",
+      "source_sha256": "051f0d73eccf9f8f89394ec70fde1e3cd7ad7506b2b9808e5149af2459f2f714",
+      "published_sha256": "051f0d73eccf9f8f89394ec70fde1e3cd7ad7506b2b9808e5149af2459f2f714",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/coset128_T20/result.json",
+      "source_relative_path": "research/temporal_channel/scan/certificates/coset128_T20/result.json",
+      "source_sha256": "134b36191b069597d5f78a46bcb1ec77d005e2f4d6215c73e465d95a63432eaf",
+      "published_sha256": "134b36191b069597d5f78a46bcb1ec77d005e2f4d6215c73e465d95a63432eaf",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/coset128_T24/positive_cycle.npz",
+      "source_relative_path": "research/temporal_channel/scan/certificates/coset128_T24/positive_cycle.npz",
+      "source_sha256": "2d002dd1476025f9ae67829731bd29468d362c7f0e4523397604fdfc358a6d89",
+      "published_sha256": "2d002dd1476025f9ae67829731bd29468d362c7f0e4523397604fdfc358a6d89",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/coset128_T24/result.json",
+      "source_relative_path": "research/temporal_channel/scan/certificates/coset128_T24/result.json",
+      "source_sha256": "d1cc198646b16d2b43aab2e1c60d956edf6a7502c12c60c7a50c07f99442f68e",
+      "published_sha256": "d1cc198646b16d2b43aab2e1c60d956edf6a7502c12c60c7a50c07f99442f68e",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/coset128_T4/positive_cycle.npz",
+      "source_relative_path": "research/temporal_channel/scan/certificates/coset128_T4/positive_cycle.npz",
+      "source_sha256": "6ad48361cb4b63ed0453b2c110713500cad5fd6b3baf56fb1444968287394e84",
+      "published_sha256": "6ad48361cb4b63ed0453b2c110713500cad5fd6b3baf56fb1444968287394e84",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/coset128_T4/result.json",
+      "source_relative_path": "research/temporal_channel/scan/certificates/coset128_T4/result.json",
+      "source_sha256": "f71b78844dd017b97adbe5c09a22d3fc0871bd451494f38a92696ad0a0a02123",
+      "published_sha256": "f71b78844dd017b97adbe5c09a22d3fc0871bd451494f38a92696ad0a0a02123",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/coset128_T8/positive_cycle.npz",
+      "source_relative_path": "research/temporal_channel/scan/certificates/coset128_T8/positive_cycle.npz",
+      "source_sha256": "668560cf7904b0202a028e8f6053df37ea82e00384da37c56939b3c5b68e036d",
+      "published_sha256": "668560cf7904b0202a028e8f6053df37ea82e00384da37c56939b3c5b68e036d",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/coset128_T8/result.json",
+      "source_relative_path": "research/temporal_channel/scan/certificates/coset128_T8/result.json",
+      "source_sha256": "c995b1eea1181a547ee87b4c4cd3ec6085d1ca871927f2095be484ea5bdff9b6",
+      "published_sha256": "c995b1eea1181a547ee87b4c4cd3ec6085d1ca871927f2095be484ea5bdff9b6",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/lp20_T12/positive_cycle.npz",
+      "source_relative_path": "research/temporal_channel/scan/certificates/lp20_T12/positive_cycle.npz",
+      "source_sha256": "c57c204f438c7ea42fdaab28e0f0b694bd7ab99aa931140ca914a8d425549fc7",
+      "published_sha256": "c57c204f438c7ea42fdaab28e0f0b694bd7ab99aa931140ca914a8d425549fc7",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/lp20_T12/result.json",
+      "source_relative_path": "research/temporal_channel/scan/certificates/lp20_T12/result.json",
+      "source_sha256": "60d63de151857e51d75b0bf56283c6419029145bf50af333e78fc80092484d25",
+      "published_sha256": "60d63de151857e51d75b0bf56283c6419029145bf50af333e78fc80092484d25",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/lp20_T16/positive_cycle.npz",
+      "source_relative_path": "research/temporal_channel/scan/certificates/lp20_T16/positive_cycle.npz",
+      "source_sha256": "89a70c3a8ef600b93fa221973a98c23201ad0ce17811a846484ef1d15c8621d9",
+      "published_sha256": "89a70c3a8ef600b93fa221973a98c23201ad0ce17811a846484ef1d15c8621d9",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/lp20_T16/result.json",
+      "source_relative_path": "research/temporal_channel/scan/certificates/lp20_T16/result.json",
+      "source_sha256": "727177fbc9df5468652b41711ccc10bb11077094b5ba7c3db83b3dc4698648bd",
+      "published_sha256": "727177fbc9df5468652b41711ccc10bb11077094b5ba7c3db83b3dc4698648bd",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/lp20_T20/positive_cycle.npz",
+      "source_relative_path": "research/temporal_channel/scan/certificates/lp20_T20/positive_cycle.npz",
+      "source_sha256": "e2eb179be04de8ff958e5c994bbb2bdc702e8a0cf1c7353010951f4c683291ec",
+      "published_sha256": "e2eb179be04de8ff958e5c994bbb2bdc702e8a0cf1c7353010951f4c683291ec",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/lp20_T20/result.json",
+      "source_relative_path": "research/temporal_channel/scan/certificates/lp20_T20/result.json",
+      "source_sha256": "e24c1e7d92036399743b5889d6de887b9e86d5341eb14a14d481cb05be7097fa",
+      "published_sha256": "e24c1e7d92036399743b5889d6de887b9e86d5341eb14a14d481cb05be7097fa",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/lp20_T24/positive_cycle.npz",
+      "source_relative_path": "research/temporal_channel/scan/certificates/lp20_T24/positive_cycle.npz",
+      "source_sha256": "2bab6a7b08d2713cf47d654946c8c011582b25d2aa6ce821f0bb6afad111de7d",
+      "published_sha256": "2bab6a7b08d2713cf47d654946c8c011582b25d2aa6ce821f0bb6afad111de7d",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/lp20_T24/result.json",
+      "source_relative_path": "research/temporal_channel/scan/certificates/lp20_T24/result.json",
+      "source_sha256": "bf3a70fa8d1b88a37c3102084c06c5ab8b9c1c4b4bbd8b91eacfcd47e84d8675",
+      "published_sha256": "bf3a70fa8d1b88a37c3102084c06c5ab8b9c1c4b4bbd8b91eacfcd47e84d8675",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/lp20_T4/positive_cycle.npz",
+      "source_relative_path": "research/temporal_channel/scan/certificates/lp20_T4/positive_cycle.npz",
+      "source_sha256": "011f006f632c0da40e74d5122a8591f8e80c27ea28c2e5398bcd4320443db62b",
+      "published_sha256": "011f006f632c0da40e74d5122a8591f8e80c27ea28c2e5398bcd4320443db62b",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/lp20_T4/result.json",
+      "source_relative_path": "research/temporal_channel/scan/certificates/lp20_T4/result.json",
+      "source_sha256": "556387b9b014f54a86c8f59866bef17ccd6578d437a043bf35ecbd2cdff98a2b",
+      "published_sha256": "556387b9b014f54a86c8f59866bef17ccd6578d437a043bf35ecbd2cdff98a2b",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/lp20_T8/positive_cycle.npz",
+      "source_relative_path": "research/temporal_channel/scan/certificates/lp20_T8/positive_cycle.npz",
+      "source_sha256": "5ff7cb3b064092e2ae5904f6d83c43ebcb9e8f85543844fa22c6ef9973e346e4",
+      "published_sha256": "5ff7cb3b064092e2ae5904f6d83c43ebcb9e8f85543844fa22c6ef9973e346e4",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/lp20_T8/result.json",
+      "source_relative_path": "research/temporal_channel/scan/certificates/lp20_T8/result.json",
+      "source_sha256": "c5e7e4b77c0f4cc90a95c6c22d69634577c1a0f69a10dc4d61a752ebc2310506",
+      "published_sha256": "c5e7e4b77c0f4cc90a95c6c22d69634577c1a0f69a10dc4d61a752ebc2310506",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/mitten540_T12/positive_cycle.npz",
+      "source_relative_path": "research/temporal_channel/scan/certificates/mitten540_T12/positive_cycle.npz",
+      "source_sha256": "48c8cdb99a854360874bdea7070f7b37048021b2a84f6a633d91d61ccc2ad593",
+      "published_sha256": "48c8cdb99a854360874bdea7070f7b37048021b2a84f6a633d91d61ccc2ad593",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/mitten540_T12/result.json",
+      "source_relative_path": "research/temporal_channel/scan/certificates/mitten540_T12/result.json",
+      "source_sha256": "c17e59c13efc1b58705c7b0d080bbf7985c8eefe183ee94a36070349f324615e",
+      "published_sha256": "c17e59c13efc1b58705c7b0d080bbf7985c8eefe183ee94a36070349f324615e",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/mitten540_T16/positive_cycle.npz",
+      "source_relative_path": "research/temporal_channel/scan/certificates/mitten540_T16/positive_cycle.npz",
+      "source_sha256": "d94451db784d619d3c46ca7f7fac283a9a194b3f6a87c13a00e821b97637637b",
+      "published_sha256": "d94451db784d619d3c46ca7f7fac283a9a194b3f6a87c13a00e821b97637637b",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/mitten540_T16/result.json",
+      "source_relative_path": "research/temporal_channel/scan/certificates/mitten540_T16/result.json",
+      "source_sha256": "14abd35c5f249a0f6d4f54a316bb4a216b8d6c4f7d8fdff086a693323255e607",
+      "published_sha256": "14abd35c5f249a0f6d4f54a316bb4a216b8d6c4f7d8fdff086a693323255e607",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/mitten540_T18/positive_cycle.npz",
+      "source_relative_path": "research/temporal_channel/scan/certificates/mitten540_T18/positive_cycle.npz",
+      "source_sha256": "3f97cd367b5473a64f4bed21825b79949ebdc0b7f19711e16cb7f10e0b050e69",
+      "published_sha256": "3f97cd367b5473a64f4bed21825b79949ebdc0b7f19711e16cb7f10e0b050e69",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/mitten540_T18/result.json",
+      "source_relative_path": "research/temporal_channel/scan/certificates/mitten540_T18/result.json",
+      "source_sha256": "cb19cae627870894c58c991f87e4a3a87916775d15592b40eb6032326615cc8d",
+      "published_sha256": "cb19cae627870894c58c991f87e4a3a87916775d15592b40eb6032326615cc8d",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/mitten540_T20/positive_cycle.npz",
+      "source_relative_path": "research/temporal_channel/scan/certificates/mitten540_T20/positive_cycle.npz",
+      "source_sha256": "8c30aa16bc9b682b53f41ec150728898f9e2c148488769a229255d0f1ad7af3e",
+      "published_sha256": "8c30aa16bc9b682b53f41ec150728898f9e2c148488769a229255d0f1ad7af3e",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/mitten540_T20/result.json",
+      "source_relative_path": "research/temporal_channel/scan/certificates/mitten540_T20/result.json",
+      "source_sha256": "7e914d78ead821416c2561d9d15486cc20f3c01b48ff7b4e984eb7713cc9d0d7",
+      "published_sha256": "7e914d78ead821416c2561d9d15486cc20f3c01b48ff7b4e984eb7713cc9d0d7",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/mitten540_T24/positive_cycle.npz",
+      "source_relative_path": "research/temporal_channel/scan/certificates/mitten540_T24/positive_cycle.npz",
+      "source_sha256": "d0d9d5f6c2e7a88868501ca34fb1c67a1a7208b88943c3cc213da41d883c1f50",
+      "published_sha256": "d0d9d5f6c2e7a88868501ca34fb1c67a1a7208b88943c3cc213da41d883c1f50",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/mitten540_T24/result.json",
+      "source_relative_path": "research/temporal_channel/scan/certificates/mitten540_T24/result.json",
+      "source_sha256": "57bb8a2b143524284feb806b710ac464da2d885f9b4ffa7fe170699e57b26ffe",
+      "published_sha256": "57bb8a2b143524284feb806b710ac464da2d885f9b4ffa7fe170699e57b26ffe",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/mitten540_T4/positive_cycle.npz",
+      "source_relative_path": "research/temporal_channel/scan/certificates/mitten540_T4/positive_cycle.npz",
+      "source_sha256": "5ef4fc5d0d66a42162a5be1d801f7d725e89f4b691b218b8be5c2b658fd5e740",
+      "published_sha256": "5ef4fc5d0d66a42162a5be1d801f7d725e89f4b691b218b8be5c2b658fd5e740",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/mitten540_T4/result.json",
+      "source_relative_path": "research/temporal_channel/scan/certificates/mitten540_T4/result.json",
+      "source_sha256": "b71cb7ea376a8e7af06731a5ebfc8286c195d75cd6c2c217a9be76004bc6fa87",
+      "published_sha256": "b71cb7ea376a8e7af06731a5ebfc8286c195d75cd6c2c217a9be76004bc6fa87",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/mitten540_T8/positive_cycle.npz",
+      "source_relative_path": "research/temporal_channel/scan/certificates/mitten540_T8/positive_cycle.npz",
+      "source_sha256": "91379f222fdbffbc0e19115e0a54115cf9864bf1f9476e8bad0da57b0c231b59",
+      "published_sha256": "91379f222fdbffbc0e19115e0a54115cf9864bf1f9476e8bad0da57b0c231b59",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/certificates/mitten540_T8/result.json",
+      "source_relative_path": "research/temporal_channel/scan/certificates/mitten540_T8/result.json",
+      "source_sha256": "a7cccb6af77a37888636b464ea1ee0495e3ab8d79b593973918a8bfbdec080bf",
+      "published_sha256": "a7cccb6af77a37888636b464ea1ee0495e3ab8d79b593973918a8bfbdec080bf",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/circuits/coset128_T12/H.npz",
+      "source_relative_path": "research/temporal_channel/scan/circuits/coset128_T12/H.npz",
+      "source_sha256": "64a7d6cf31ccfa8f584e8d76ce506c1fc65436b01c25c91ffb76be4ecb058d27",
+      "published_sha256": "64a7d6cf31ccfa8f584e8d76ce506c1fc65436b01c25c91ffb76be4ecb058d27",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/circuits/coset128_T16/H.npz",
+      "source_relative_path": "research/temporal_channel/scan/circuits/coset128_T16/H.npz",
+      "source_sha256": "1fda82adfc07cea46cfea8c44c6669b28ce8634d7e63caec8ee88b8fb0f7982f",
+      "published_sha256": "1fda82adfc07cea46cfea8c44c6669b28ce8634d7e63caec8ee88b8fb0f7982f",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/circuits/coset128_T20/H.npz",
+      "source_relative_path": "research/temporal_channel/scan/circuits/coset128_T20/H.npz",
+      "source_sha256": "fad8e0dd8180762f3e7f51e3571cb4c2d67494901168e954fef07a10d296039f",
+      "published_sha256": "fad8e0dd8180762f3e7f51e3571cb4c2d67494901168e954fef07a10d296039f",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/circuits/coset128_T24/H.npz",
+      "source_relative_path": "research/temporal_channel/scan/circuits/coset128_T24/H.npz",
+      "source_sha256": "211356e22aa9da0382c149a1283e4281b7c8ce0ea3c0516b5c3e272f6c56fc4a",
+      "published_sha256": "211356e22aa9da0382c149a1283e4281b7c8ce0ea3c0516b5c3e272f6c56fc4a",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/circuits/coset128_T4/H.npz",
+      "source_relative_path": "research/temporal_channel/scan/circuits/coset128_T4/H.npz",
+      "source_sha256": "34f6c5229a1ab50aa908507180c60a8e1209d166c74097e20da4d5e7823bf3ff",
+      "published_sha256": "34f6c5229a1ab50aa908507180c60a8e1209d166c74097e20da4d5e7823bf3ff",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/circuits/coset128_T8/H.npz",
+      "source_relative_path": "research/temporal_channel/scan/circuits/coset128_T8/H.npz",
+      "source_sha256": "33ee4bb0fcd5734b57dce1c3c29ff0d9f6b7fc3e08b772211994d58766074e95",
+      "published_sha256": "33ee4bb0fcd5734b57dce1c3c29ff0d9f6b7fc3e08b772211994d58766074e95",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/circuits/lp20_T12/H.npz",
+      "source_relative_path": "research/temporal_channel/scan/circuits/lp20_T12/H.npz",
+      "source_sha256": "211f72dca330133bb26866fb4acca4090502bd1afd97a1169ce5c9226abb9238",
+      "published_sha256": "211f72dca330133bb26866fb4acca4090502bd1afd97a1169ce5c9226abb9238",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/circuits/lp20_T16/H.npz",
+      "source_relative_path": "research/temporal_channel/scan/circuits/lp20_T16/H.npz",
+      "source_sha256": "ce0a98cf4f56b5d7e8b788589d363d44592ce46cd20d391f30dc548242db2f5a",
+      "published_sha256": "ce0a98cf4f56b5d7e8b788589d363d44592ce46cd20d391f30dc548242db2f5a",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/circuits/lp20_T20/H.npz",
+      "source_relative_path": "research/temporal_channel/scan/circuits/lp20_T20/H.npz",
+      "source_sha256": "7d5729b86956a6fa5f535ed1efca8ff97666bd13997e56723bae8e912a041b60",
+      "published_sha256": "7d5729b86956a6fa5f535ed1efca8ff97666bd13997e56723bae8e912a041b60",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/circuits/lp20_T24/H.npz",
+      "source_relative_path": "research/temporal_channel/scan/circuits/lp20_T24/H.npz",
+      "source_sha256": "0153c69d5c8e383dd8a3f408ef54f6a4b16709a7fa6f311fcf4e90edfa24eaae",
+      "published_sha256": "0153c69d5c8e383dd8a3f408ef54f6a4b16709a7fa6f311fcf4e90edfa24eaae",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/circuits/lp20_T4/H.npz",
+      "source_relative_path": "research/temporal_channel/scan/circuits/lp20_T4/H.npz",
+      "source_sha256": "3691ea5e5e282b35a58dc5abb8b12530427c1686a954fb9d00ae908ca3bdfad9",
+      "published_sha256": "3691ea5e5e282b35a58dc5abb8b12530427c1686a954fb9d00ae908ca3bdfad9",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/circuits/lp20_T8/H.npz",
+      "source_relative_path": "research/temporal_channel/scan/circuits/lp20_T8/H.npz",
+      "source_sha256": "3f08fae9a1c0d78a290b78a2aa15ca323763260718dd45672767652e4e6250ee",
+      "published_sha256": "3f08fae9a1c0d78a290b78a2aa15ca323763260718dd45672767652e4e6250ee",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/circuits/mitten540_T12/H.npz",
+      "source_relative_path": "research/temporal_channel/scan/circuits/mitten540_T12/H.npz",
+      "source_sha256": "9f8c84b03da3203e37ffe771fdf316e059de3aeca35c65135d5bfb7f294d9066",
+      "published_sha256": "9f8c84b03da3203e37ffe771fdf316e059de3aeca35c65135d5bfb7f294d9066",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/circuits/mitten540_T16/H.npz",
+      "source_relative_path": "research/temporal_channel/scan/circuits/mitten540_T16/H.npz",
+      "source_sha256": "cee0b41b8349da431181fdcfd406b9e5e309b0940e62b8f7c0d3827c004689e9",
+      "published_sha256": "cee0b41b8349da431181fdcfd406b9e5e309b0940e62b8f7c0d3827c004689e9",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/circuits/mitten540_T18/H.npz",
+      "source_relative_path": "research/temporal_channel/scan/circuits/mitten540_T18/H.npz",
+      "source_sha256": "8df441c0c7811d870abd49571e489ea318a96dfb10f99080de3d891ae2666f28",
+      "published_sha256": "8df441c0c7811d870abd49571e489ea318a96dfb10f99080de3d891ae2666f28",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/circuits/mitten540_T20/H.npz",
+      "source_relative_path": "research/temporal_channel/scan/circuits/mitten540_T20/H.npz",
+      "source_sha256": "5aebc756a2841b37553bfb074d8234d1374f018e04549039672495651f9ef798",
+      "published_sha256": "5aebc756a2841b37553bfb074d8234d1374f018e04549039672495651f9ef798",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/circuits/mitten540_T24/H.npz",
+      "source_relative_path": "research/temporal_channel/scan/circuits/mitten540_T24/H.npz",
+      "source_sha256": "1e5e592cf79975403964f29675e312e10af5f949d93fa51cd03a961c5dcd347c",
+      "published_sha256": "1e5e592cf79975403964f29675e312e10af5f949d93fa51cd03a961c5dcd347c",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/circuits/mitten540_T4/H.npz",
+      "source_relative_path": "research/temporal_channel/scan/circuits/mitten540_T4/H.npz",
+      "source_sha256": "b92368528a1135964013075aacf24e684c823723afa2a8f87676fc1e05d5ebb4",
+      "published_sha256": "b92368528a1135964013075aacf24e684c823723afa2a8f87676fc1e05d5ebb4",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/circuits/mitten540_T8/H.npz",
+      "source_relative_path": "research/temporal_channel/scan/circuits/mitten540_T8/H.npz",
+      "source_sha256": "5bfa15310523cf2bad9be97fafa4fcfe964aaf0ab2845b246f8831dbcb73f76a",
+      "published_sha256": "5bfa15310523cf2bad9be97fafa4fcfe964aaf0ab2845b246f8831dbcb73f76a",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/coset128_T12/cycle.npz",
+      "source_relative_path": "research/temporal_channel/scan/signed/coset128_T12/cycle.npz",
+      "source_sha256": "252cc78e2937419160d0800a15614dc55379713db4b6c99bdf616fdbae2c8e22",
+      "published_sha256": "252cc78e2937419160d0800a15614dc55379713db4b6c99bdf616fdbae2c8e22",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/coset128_T12/probe.npz",
+      "source_relative_path": "research/temporal_channel/scan/signed/coset128_T12/probe.npz",
+      "source_sha256": "12ed3ede7a95cde2870b2e12199bb50c7f403be068cba6a3fcb55bbd8cdbdf2b",
+      "published_sha256": "12ed3ede7a95cde2870b2e12199bb50c7f403be068cba6a3fcb55bbd8cdbdf2b",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/coset128_T12/result.json",
+      "source_relative_path": "research/temporal_channel/scan/signed/coset128_T12/result.json",
+      "source_sha256": "54179ad40701ae6f9a7b64039123d233a1604243a0500324729dc0bb0b2c772c",
+      "published_sha256": "54179ad40701ae6f9a7b64039123d233a1604243a0500324729dc0bb0b2c772c",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/coset128_T16/probe.npz",
+      "source_relative_path": "research/temporal_channel/scan/signed/coset128_T16/probe.npz",
+      "source_sha256": "4bffa38369fe66132701e1efa43bc47ed7580867dfeeccde928706a1c786bfb7",
+      "published_sha256": "4bffa38369fe66132701e1efa43bc47ed7580867dfeeccde928706a1c786bfb7",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/coset128_T16/result.json",
+      "source_relative_path": "research/temporal_channel/scan/signed/coset128_T16/result.json",
+      "source_sha256": "2192111356433414678d28cb1addb79981fdc0b77e4d5eee35f4431c23c274d1",
+      "published_sha256": "2192111356433414678d28cb1addb79981fdc0b77e4d5eee35f4431c23c274d1",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/coset128_T20/probe.npz",
+      "source_relative_path": "research/temporal_channel/scan/signed/coset128_T20/probe.npz",
+      "source_sha256": "06b1e3aea3dd549b56991cb3a66b3cc09f5bc7985582ae60e46c144128642c57",
+      "published_sha256": "06b1e3aea3dd549b56991cb3a66b3cc09f5bc7985582ae60e46c144128642c57",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/coset128_T20/result.json",
+      "source_relative_path": "research/temporal_channel/scan/signed/coset128_T20/result.json",
+      "source_sha256": "326f1e7aea76935f9e2f1e4a28d96e5d656ebdfc7bf3f6d2ca157ee19167768b",
+      "published_sha256": "326f1e7aea76935f9e2f1e4a28d96e5d656ebdfc7bf3f6d2ca157ee19167768b",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/coset128_T24/probe.npz",
+      "source_relative_path": "research/temporal_channel/scan/signed/coset128_T24/probe.npz",
+      "source_sha256": "b81587cb8c9a128dde0a424650e65a3bf003f08eb11b323e88977ee9c427b10c",
+      "published_sha256": "b81587cb8c9a128dde0a424650e65a3bf003f08eb11b323e88977ee9c427b10c",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/coset128_T24/result.json",
+      "source_relative_path": "research/temporal_channel/scan/signed/coset128_T24/result.json",
+      "source_sha256": "339cd5070415fda042d773e2d5d8ad1c27948cd75dfae762165866f9c14bf22a",
+      "published_sha256": "339cd5070415fda042d773e2d5d8ad1c27948cd75dfae762165866f9c14bf22a",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/coset128_T4/probe.npz",
+      "source_relative_path": "research/temporal_channel/scan/signed/coset128_T4/probe.npz",
+      "source_sha256": "8220e8a50abdb01c179ee812c60dfecc32d9973186bc889f65bee4eb87a6afff",
+      "published_sha256": "8220e8a50abdb01c179ee812c60dfecc32d9973186bc889f65bee4eb87a6afff",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/coset128_T4/result.json",
+      "source_relative_path": "research/temporal_channel/scan/signed/coset128_T4/result.json",
+      "source_sha256": "25f5c2a577052f4e004a5ba815417a830e8d6e1f8b7d17c83a23eca474c54984",
+      "published_sha256": "25f5c2a577052f4e004a5ba815417a830e8d6e1f8b7d17c83a23eca474c54984",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/coset128_T8/probe.npz",
+      "source_relative_path": "research/temporal_channel/scan/signed/coset128_T8/probe.npz",
+      "source_sha256": "5fd4b8f3835e4fd3053d1e3d07b1c6eccfed8bb7b6e94fe5e44ef374284f8097",
+      "published_sha256": "5fd4b8f3835e4fd3053d1e3d07b1c6eccfed8bb7b6e94fe5e44ef374284f8097",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/coset128_T8/result.json",
+      "source_relative_path": "research/temporal_channel/scan/signed/coset128_T8/result.json",
+      "source_sha256": "4ede124a4331c2c42049b7d9aa7bb2d2d28e67ab84255f898604b519324d762b",
+      "published_sha256": "4ede124a4331c2c42049b7d9aa7bb2d2d28e67ab84255f898604b519324d762b",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/lp20_T12/probe.npz",
+      "source_relative_path": "research/temporal_channel/scan/signed/lp20_T12/probe.npz",
+      "source_sha256": "2a9594d6c559b69ecd330180e6fde60dcf80da5893f34044517c162162e94097",
+      "published_sha256": "2a9594d6c559b69ecd330180e6fde60dcf80da5893f34044517c162162e94097",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/lp20_T12/result.json",
+      "source_relative_path": "research/temporal_channel/scan/signed/lp20_T12/result.json",
+      "source_sha256": "d1cf6b36a5d3f22b059749b933ab8fce499032a80d29c9a6859e73976baef07c",
+      "published_sha256": "d1cf6b36a5d3f22b059749b933ab8fce499032a80d29c9a6859e73976baef07c",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/lp20_T16/cycle.npz",
+      "source_relative_path": "research/temporal_channel/scan/signed/lp20_T16/cycle.npz",
+      "source_sha256": "78cd07dee31a94f827be57df88acb4abed384ec813eb0567a48c8bfdbff67741",
+      "published_sha256": "78cd07dee31a94f827be57df88acb4abed384ec813eb0567a48c8bfdbff67741",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/lp20_T16/probe.npz",
+      "source_relative_path": "research/temporal_channel/scan/signed/lp20_T16/probe.npz",
+      "source_sha256": "c251f42d7ab319f68961dea575a3fcfebd0b201676e51956c5362228a54724d2",
+      "published_sha256": "c251f42d7ab319f68961dea575a3fcfebd0b201676e51956c5362228a54724d2",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/lp20_T16/result.json",
+      "source_relative_path": "research/temporal_channel/scan/signed/lp20_T16/result.json",
+      "source_sha256": "aafe8380074484c5c922cd43e8dea48dd1b35ae493ad76a69d59f3d8b235924e",
+      "published_sha256": "aafe8380074484c5c922cd43e8dea48dd1b35ae493ad76a69d59f3d8b235924e",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/lp20_T20/cycle.npz",
+      "source_relative_path": "research/temporal_channel/scan/signed/lp20_T20/cycle.npz",
+      "source_sha256": "9db993c5fcbf4728c45efbf8a11a0c7987d81768ca7484616f79732629c39632",
+      "published_sha256": "9db993c5fcbf4728c45efbf8a11a0c7987d81768ca7484616f79732629c39632",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/lp20_T20/probe.npz",
+      "source_relative_path": "research/temporal_channel/scan/signed/lp20_T20/probe.npz",
+      "source_sha256": "e82901c85f4e3a5cf1c292f6108ee7e4a76407c10bc21b290fe3cb2cef3a7d48",
+      "published_sha256": "e82901c85f4e3a5cf1c292f6108ee7e4a76407c10bc21b290fe3cb2cef3a7d48",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/lp20_T20/result.json",
+      "source_relative_path": "research/temporal_channel/scan/signed/lp20_T20/result.json",
+      "source_sha256": "c5193fd76cf69280dcaba60dc98146aea92c124c13755fada71647383bae99a3",
+      "published_sha256": "c5193fd76cf69280dcaba60dc98146aea92c124c13755fada71647383bae99a3",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/lp20_T24/cycle.npz",
+      "source_relative_path": "research/temporal_channel/scan/signed/lp20_T24/cycle.npz",
+      "source_sha256": "2564b27f3d046c6d090e7fc07a3ba2916d905a71746e1ac8ba5aaa979f6bf01d",
+      "published_sha256": "2564b27f3d046c6d090e7fc07a3ba2916d905a71746e1ac8ba5aaa979f6bf01d",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/lp20_T24/probe.npz",
+      "source_relative_path": "research/temporal_channel/scan/signed/lp20_T24/probe.npz",
+      "source_sha256": "6e3a5d3493cf0fc5f5e39590be3be66226f82915bab5607f8940eb53b4782420",
+      "published_sha256": "6e3a5d3493cf0fc5f5e39590be3be66226f82915bab5607f8940eb53b4782420",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/lp20_T24/result.json",
+      "source_relative_path": "research/temporal_channel/scan/signed/lp20_T24/result.json",
+      "source_sha256": "d23fb46bd013d0b06e888aab7def15418c4b76a6fcf3aae28b4170b69b572cdc",
+      "published_sha256": "d23fb46bd013d0b06e888aab7def15418c4b76a6fcf3aae28b4170b69b572cdc",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/lp20_T4/probe.npz",
+      "source_relative_path": "research/temporal_channel/scan/signed/lp20_T4/probe.npz",
+      "source_sha256": "846ee5914a6419f011d2cba88401c15b9bd02bd20215f50e84365f153c4ae000",
+      "published_sha256": "846ee5914a6419f011d2cba88401c15b9bd02bd20215f50e84365f153c4ae000",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/lp20_T4/result.json",
+      "source_relative_path": "research/temporal_channel/scan/signed/lp20_T4/result.json",
+      "source_sha256": "f6926159fa0d28adcc12e99dbd452dcd183d659c51da2ca1d96fc85253e2a4bf",
+      "published_sha256": "f6926159fa0d28adcc12e99dbd452dcd183d659c51da2ca1d96fc85253e2a4bf",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/lp20_T8/probe.npz",
+      "source_relative_path": "research/temporal_channel/scan/signed/lp20_T8/probe.npz",
+      "source_sha256": "384d5a0734e92bef49dd074ca8df02d85f535d0cf91cd0e009d46ba870718919",
+      "published_sha256": "384d5a0734e92bef49dd074ca8df02d85f535d0cf91cd0e009d46ba870718919",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/lp20_T8/result.json",
+      "source_relative_path": "research/temporal_channel/scan/signed/lp20_T8/result.json",
+      "source_sha256": "e49ea055f77ec2b91054bc84e370068165127acd64c3540ff749dd4be1ad5e84",
+      "published_sha256": "e49ea055f77ec2b91054bc84e370068165127acd64c3540ff749dd4be1ad5e84",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/mitten540_T12/cycle.npz",
+      "source_relative_path": "research/temporal_channel/scan/signed/mitten540_T12/cycle.npz",
+      "source_sha256": "ce0db3fc8985bec93574d9e31274d1f2a493c89f672b55ffc052bb68398d6f34",
+      "published_sha256": "ce0db3fc8985bec93574d9e31274d1f2a493c89f672b55ffc052bb68398d6f34",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/mitten540_T12/probe.npz",
+      "source_relative_path": "research/temporal_channel/scan/signed/mitten540_T12/probe.npz",
+      "source_sha256": "88ae10d3a272b0938f49ba287dd32c2f788058e6bbf3ac6fa6808c2dd53f84a4",
+      "published_sha256": "88ae10d3a272b0938f49ba287dd32c2f788058e6bbf3ac6fa6808c2dd53f84a4",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/mitten540_T12/result.json",
+      "source_relative_path": "research/temporal_channel/scan/signed/mitten540_T12/result.json",
+      "source_sha256": "18d4ff766492ea1d43d514f241cfc5d1c1b82d515e0ab3bfe54f7ae1d8a7a970",
+      "published_sha256": "18d4ff766492ea1d43d514f241cfc5d1c1b82d515e0ab3bfe54f7ae1d8a7a970",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/mitten540_T16/probe.npz",
+      "source_relative_path": "research/temporal_channel/scan/signed/mitten540_T16/probe.npz",
+      "source_sha256": "1f2e44e81b8e196c1882aa421fefb65f502961c6b149dd84b0a5f05f3e66f846",
+      "published_sha256": "1f2e44e81b8e196c1882aa421fefb65f502961c6b149dd84b0a5f05f3e66f846",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/mitten540_T16/result.json",
+      "source_relative_path": "research/temporal_channel/scan/signed/mitten540_T16/result.json",
+      "source_sha256": "84a83eb6559e0e099d3bcb7cf52155ff68a736c92a615ac29fad636c2d703b2b",
+      "published_sha256": "84a83eb6559e0e099d3bcb7cf52155ff68a736c92a615ac29fad636c2d703b2b",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/mitten540_T18/cycle.npz",
+      "source_relative_path": "research/temporal_channel/scan/signed/mitten540_T18/cycle.npz",
+      "source_sha256": "bc8ebef1bf91dc0a9fe448dc1b206adb9b0775cf8dae102dca9e49bbaf905383",
+      "published_sha256": "bc8ebef1bf91dc0a9fe448dc1b206adb9b0775cf8dae102dca9e49bbaf905383",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/mitten540_T18/probe.npz",
+      "source_relative_path": "research/temporal_channel/scan/signed/mitten540_T18/probe.npz",
+      "source_sha256": "2ebb8bb0027e9b743d1a48ef987c7952ef5f53b4bf7454fe5a77001a0f058c30",
+      "published_sha256": "2ebb8bb0027e9b743d1a48ef987c7952ef5f53b4bf7454fe5a77001a0f058c30",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/mitten540_T18/result.json",
+      "source_relative_path": "research/temporal_channel/scan/signed/mitten540_T18/result.json",
+      "source_sha256": "527113f99b3903a6b09aec0043b29cf2bd1986e88d77863d14bc838f7c0281c5",
+      "published_sha256": "527113f99b3903a6b09aec0043b29cf2bd1986e88d77863d14bc838f7c0281c5",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/mitten540_T20/cycle.npz",
+      "source_relative_path": "research/temporal_channel/scan/signed/mitten540_T20/cycle.npz",
+      "source_sha256": "3a782987ce6eddb1652a7e7b7b09394f8f7e599fb3733c3538c3f1cedf545128",
+      "published_sha256": "3a782987ce6eddb1652a7e7b7b09394f8f7e599fb3733c3538c3f1cedf545128",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/mitten540_T20/probe.npz",
+      "source_relative_path": "research/temporal_channel/scan/signed/mitten540_T20/probe.npz",
+      "source_sha256": "327ea5430a5f7c9f97687195ff056de50a67fd0fc48f2d86e9d519226b2ef948",
+      "published_sha256": "327ea5430a5f7c9f97687195ff056de50a67fd0fc48f2d86e9d519226b2ef948",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/mitten540_T20/result.json",
+      "source_relative_path": "research/temporal_channel/scan/signed/mitten540_T20/result.json",
+      "source_sha256": "44a6e156929d685592a69cb768b2997b98bfbd6cb8e5503e9a1ec825053a176b",
+      "published_sha256": "44a6e156929d685592a69cb768b2997b98bfbd6cb8e5503e9a1ec825053a176b",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/mitten540_T24/probe.npz",
+      "source_relative_path": "research/temporal_channel/scan/signed/mitten540_T24/probe.npz",
+      "source_sha256": "c8aa4e592683e2c5a69ff2332761ec6017ebda3438a92fb51494b24b758016f8",
+      "published_sha256": "c8aa4e592683e2c5a69ff2332761ec6017ebda3438a92fb51494b24b758016f8",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/mitten540_T24/result.json",
+      "source_relative_path": "research/temporal_channel/scan/signed/mitten540_T24/result.json",
+      "source_sha256": "c8c3d53f6f135af941cfa7ebb9e4e35c80286759c824fe5e8f30a03dbda57668",
+      "published_sha256": "c8c3d53f6f135af941cfa7ebb9e4e35c80286759c824fe5e8f30a03dbda57668",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/mitten540_T4/probe.npz",
+      "source_relative_path": "research/temporal_channel/scan/signed/mitten540_T4/probe.npz",
+      "source_sha256": "60c1ea5fdce38a3ee21aa7cab2a592b0164d6af8dfaa1fbc7b36f07944054198",
+      "published_sha256": "60c1ea5fdce38a3ee21aa7cab2a592b0164d6af8dfaa1fbc7b36f07944054198",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/mitten540_T4/result.json",
+      "source_relative_path": "research/temporal_channel/scan/signed/mitten540_T4/result.json",
+      "source_sha256": "b4bbba1001c668c1ed60c9fd353be028b4aa788439b58c4fe1682c47619a5e52",
+      "published_sha256": "b4bbba1001c668c1ed60c9fd353be028b4aa788439b58c4fe1682c47619a5e52",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/mitten540_T8/probe.npz",
+      "source_relative_path": "research/temporal_channel/scan/signed/mitten540_T8/probe.npz",
+      "source_sha256": "847e28a6e2e5e19c4bd8765cc4ed437cbed5a00fe9e5dac4a76eed1b6074b64b",
+      "published_sha256": "847e28a6e2e5e19c4bd8765cc4ed437cbed5a00fe9e5dac4a76eed1b6074b64b",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/signed/mitten540_T8/result.json",
+      "source_relative_path": "research/temporal_channel/scan/signed/mitten540_T8/result.json",
+      "source_sha256": "1582880e4d6b72edac7b67d0f41363095519857f248c57e7ed5907b0e639412b",
+      "published_sha256": "1582880e4d6b72edac7b67d0f41363095519857f248c57e7ed5907b0e639412b",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/verify.py",
+      "source_relative_path": "research/temporal_channel/scan/verify.py",
+      "source_sha256": "8dc894e21f77720812d0f70d765434f671cd74f1f9b65b22f0f24308056ae9e8",
+      "published_sha256": "8dc894e21f77720812d0f70d765434f671cd74f1f9b65b22f0f24308056ae9e8",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/scan/verify_signed.py",
+      "source_relative_path": "research/temporal_channel/scan/verify_signed.py",
+      "source_sha256": "d852cab9bd4c9d0f1bf0fab871b011a966dcc229c67feaf66f5d4fcd22c1351b",
+      "published_sha256": "d852cab9bd4c9d0f1bf0fab871b011a966dcc229c67feaf66f5d4fcd22c1351b",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/theory/counterexample/T12/H.npz",
+      "source_relative_path": "research/temporal_channel/theory/counterexample/T12/H.npz",
+      "source_sha256": "911db8f43b1d14159adbb108544127606728798fbd3f247ac7224ee55150d1a8",
+      "published_sha256": "911db8f43b1d14159adbb108544127606728798fbd3f247ac7224ee55150d1a8",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/theory/counterexample/T12/O.npz",
+      "source_relative_path": "research/temporal_channel/theory/counterexample/T12/O.npz",
+      "source_sha256": "f598269aa1943676a7285189cccd4ec3cdda14b3dd02c67cc8ee9a1197e574c5",
+      "published_sha256": "f598269aa1943676a7285189cccd4ec3cdda14b3dd02c67cc8ee9a1197e574c5",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/theory/counterexample/T12/circuit.stim",
+      "source_relative_path": "research/temporal_channel/theory/counterexample/T12/circuit.stim",
+      "source_sha256": "9d52761821751d19c1ef3f856fd20a7fb789b234d96a5e7e3c5eef9ed663c2da",
+      "published_sha256": "9d52761821751d19c1ef3f856fd20a7fb789b234d96a5e7e3c5eef9ed663c2da",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/theory/counterexample/T12/integer_certificate.npz",
+      "source_relative_path": "research/temporal_channel/theory/counterexample/T12/integer_certificate.npz",
+      "source_sha256": "bd3c5ac7ee2f3cfa8f040f32fc2f00ca8e7b26c00bc7819354c938e6a24dbf40",
+      "published_sha256": "bd3c5ac7ee2f3cfa8f040f32fc2f00ca8e7b26c00bc7819354c938e6a24dbf40",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/theory/counterexample/T12/model.dem",
+      "source_relative_path": "research/temporal_channel/theory/counterexample/T12/model.dem",
+      "source_sha256": "a937fb39a0a7f986cbe2746360abbc6ffc53565a8580cb6ca375bab1161f30cd",
+      "published_sha256": "a937fb39a0a7f986cbe2746360abbc6ffc53565a8580cb6ca375bab1161f30cd",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/theory/counterexample/T12/priors.npy",
+      "source_relative_path": "research/temporal_channel/theory/counterexample/T12/priors.npy",
+      "source_sha256": "dc95a2b44317dcc8d1b7373d06912f32c6bd26808b2eae3751b3c3469130db4b",
+      "published_sha256": "dc95a2b44317dcc8d1b7373d06912f32c6bd26808b2eae3751b3c3469130db4b",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/theory/counterexample/T4/H.npz",
+      "source_relative_path": "research/temporal_channel/theory/counterexample/T4/H.npz",
+      "source_sha256": "ac86647b739c294ed7b579aec021aac8570b57c03f35cfa2109f6afe850fb96c",
+      "published_sha256": "ac86647b739c294ed7b579aec021aac8570b57c03f35cfa2109f6afe850fb96c",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/theory/counterexample/T4/O.npz",
+      "source_relative_path": "research/temporal_channel/theory/counterexample/T4/O.npz",
+      "source_sha256": "a348ada388ad56fbeb8c3e6b078d09387468a0ced57a9c47d1c9c3ddc4d1545e",
+      "published_sha256": "a348ada388ad56fbeb8c3e6b078d09387468a0ced57a9c47d1c9c3ddc4d1545e",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/theory/counterexample/T4/circuit.stim",
+      "source_relative_path": "research/temporal_channel/theory/counterexample/T4/circuit.stim",
+      "source_sha256": "f93388116fe450130490411d95116f980affc98158e97065b70f4e01f9d9cfd2",
+      "published_sha256": "f93388116fe450130490411d95116f980affc98158e97065b70f4e01f9d9cfd2",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/theory/counterexample/T4/integer_certificate.npz",
+      "source_relative_path": "research/temporal_channel/theory/counterexample/T4/integer_certificate.npz",
+      "source_sha256": "cf885f70e0b09b964af5eadbf799ddb2cf892d1716accb7f154d7bdf696b85bc",
+      "published_sha256": "cf885f70e0b09b964af5eadbf799ddb2cf892d1716accb7f154d7bdf696b85bc",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/theory/counterexample/T4/model.dem",
+      "source_relative_path": "research/temporal_channel/theory/counterexample/T4/model.dem",
+      "source_sha256": "3f6e08225b9b7105863ce180436507f432f7eb812982aaf97a3e8ff0a4843739",
+      "published_sha256": "3f6e08225b9b7105863ce180436507f432f7eb812982aaf97a3e8ff0a4843739",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/theory/counterexample/T4/priors.npy",
+      "source_relative_path": "research/temporal_channel/theory/counterexample/T4/priors.npy",
+      "source_sha256": "dca11246afb00b9f85af52814be255d5be3305919057f9cd8d02a195d23e00cb",
+      "published_sha256": "dca11246afb00b9f85af52814be255d5be3305919057f9cd8d02a195d23e00cb",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/theory/counterexample/T8/H.npz",
+      "source_relative_path": "research/temporal_channel/theory/counterexample/T8/H.npz",
+      "source_sha256": "2bb25ffd245304a7915ae399481d1471d0b38f36fcb859435d36be26852b78e0",
+      "published_sha256": "2bb25ffd245304a7915ae399481d1471d0b38f36fcb859435d36be26852b78e0",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/theory/counterexample/T8/O.npz",
+      "source_relative_path": "research/temporal_channel/theory/counterexample/T8/O.npz",
+      "source_sha256": "82adfa7233d42e000a5b654d4d432c2ab6b803dd18c8846da738aa42dcc2a1c9",
+      "published_sha256": "82adfa7233d42e000a5b654d4d432c2ab6b803dd18c8846da738aa42dcc2a1c9",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/theory/counterexample/T8/circuit.stim",
+      "source_relative_path": "research/temporal_channel/theory/counterexample/T8/circuit.stim",
+      "source_sha256": "27bca38af23d233a1cb001b1b5396c961c9f5fc89b0eb698a8d30d6d4f67b542",
+      "published_sha256": "27bca38af23d233a1cb001b1b5396c961c9f5fc89b0eb698a8d30d6d4f67b542",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/theory/counterexample/T8/integer_certificate.npz",
+      "source_relative_path": "research/temporal_channel/theory/counterexample/T8/integer_certificate.npz",
+      "source_sha256": "7358b04108e6ffd4d29158c940a68855d310b1bb014192bec9403d55222d0f8d",
+      "published_sha256": "7358b04108e6ffd4d29158c940a68855d310b1bb014192bec9403d55222d0f8d",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/theory/counterexample/T8/model.dem",
+      "source_relative_path": "research/temporal_channel/theory/counterexample/T8/model.dem",
+      "source_sha256": "08190395ff504aabcfe1e96b61335f29ba811945599f793fc3bb362eaae59256",
+      "published_sha256": "08190395ff504aabcfe1e96b61335f29ba811945599f793fc3bb362eaae59256",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/theory/counterexample/T8/priors.npy",
+      "source_relative_path": "research/temporal_channel/theory/counterexample/T8/priors.npy",
+      "source_sha256": "2c81f0f9f5c599df22830272d5a5a02d152c2a7f817801d032e3f4abc00b6b34",
+      "published_sha256": "2c81f0f9f5c599df22830272d5a5a02d152c2a7f817801d032e3f4abc00b6b34",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/theory/counterexample/results.json",
+      "source_relative_path": "research/temporal_channel/theory/counterexample/results.json",
+      "source_sha256": "8a778656b25691e5697e4fb03902524b1b98190f09331a912fcabdafc197778c",
+      "published_sha256": "8a778656b25691e5697e4fb03902524b1b98190f09331a912fcabdafc197778c",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/theory/marginal_structural_certificates.json",
+      "source_relative_path": "research/temporal_channel/theory/marginal_structural_certificates.json",
+      "source_sha256": "9f403c64d5fcb85199b33e55b7bb62799b9e2d2981cacf5a94dd41b945006520",
+      "published_sha256": "9f403c64d5fcb85199b33e55b7bb62799b9e2d2981cacf5a94dd41b945006520",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/theory/original_structural_certificates.json",
+      "source_relative_path": "research/temporal_channel/theory/original_structural_certificates.json",
+      "source_sha256": "9bead5efccab01c22b4a0ae8639854327825faca260e114b737495e3bd28dbfc",
+      "published_sha256": "c87799a3b47f3d303806c8a8eb0212814f954d33de7ff5895afddeddc4f90ff8",
+      "change": "public relative input path"
+    },
+    {
+      "path": "research/temporal_channel/theory/scan_structural_certificates.json",
+      "source_relative_path": "research/temporal_channel/theory/scan_structural_certificates.json",
+      "source_sha256": "dfd72472fee000c58330f2245f93c3387c55090f882b4b8496c16326986dca22",
+      "published_sha256": "dfd72472fee000c58330f2245f93c3387c55090f882b4b8496c16326986dca22",
+      "change": "byte-preserved"
+    },
+    {
+      "path": "research/temporal_channel/theory/verify_theory.py",
+      "source_relative_path": "research/temporal_channel/theory/verify_theory.py",
+      "source_sha256": "88453bb033e690526fa5e73aaccc89313df87aa6a2da47f090361f0c66879547",
+      "published_sha256": "88453bb033e690526fa5e73aaccc89313df87aa6a2da47f090361f0c66879547",
+      "change": "byte-preserved"
+    }
+  ]
+}

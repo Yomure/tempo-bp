@@ -1,0 +1,31 @@
+key,value,source
+fail_ratio_bp_tempo,13.473972602739726,derived: bp_fail / tempo_fail (same shots)
+fail_ratio_osd_tempo,3.4383561643835616,derived: osd_fail / tempo_fail (same shots)
+osd_fail,2510,paperdata.py
+bp_rate,0.09836,data/bb/accuracy.csv:row 11
+bp_fail,9836,data/bb/accuracy.csv:row 11
+bp_shots,100000,data/bb/accuracy.csv:row 11
+tempo_rate,0.0073,data/bb/accuracy.csv:row 15
+tempo_fail,730,data/bb/accuracy.csv:row 15
+tempo_shots,100000,data/bb/accuracy.csv:row 15
+ens_fail,169,data/bb/accuracy.csv:row 19
+ens_shots,48000,data/bb/accuracy.csv:row 19
+relay_fail,227,data/bb/accuracy.csv:row 18
+relay_shots,48000,data/bb/accuracy.csv:row 18
+member_cap,1205,paperdata.CODES['BB144'].member_cap
+members,15,paperdata.CODES['BB144'].members
+relay_cap,18080,data/lp20/provenance/combined-run/design.json scientific_protocol
+cap_ratio,15.004149377593361,derived: relay_cap / member_cap
+ens_no_more_points,10,"paperdata.bb_accuracy(), ensemble <= Relay-BP-5 failures at every BB point"
+ens_points,10,"paperdata.bb_accuracy(), ensemble <= Relay-BP-5 failures at every BB point"
+lp20_p,0.00175,data/lp20/summary.csv:row 11 ; data/lp20/summary.csv:row 12
+lp20_tempo_s,0.3894108558015432,data/lp20/summary.csv:row 11 ; data/lp20/summary.csv:row 12
+lp20_relay_s,46.01250779721071,data/lp20/summary.csv:row 11 ; data/lp20/summary.csv:row 12
+lp20_shots,100,data/lp20/summary.csv:row 11 ; data/lp20/summary.csv:row 12
+lp20_ratio,118.1592837274681,data/lp20/summary.csv:row 11 ; data/lp20/summary.csv:row 12
+transfer_wins,12,"paperdata.transfer_accuracy(code), TEMPO-BP vs Relay-BP-5 failures"
+transfer_points,12,"paperdata.transfer_accuracy(code), TEMPO-BP vs Relay-BP-5 failures"
+transfer_codes,4,"paperdata.transfer_accuracy(code), TEMPO-BP vs Relay-BP-5 failures"
+icon_text,accurate | 3.4× fewer failures | than BP+OSD,rendered from the values above
+icon_text,shallow | 15× lower iteration cap | than Relay-BP-5,rendered from the values above
+icon_text,"transferable | 4 code families | beat Relay-BP-5, no retuning",rendered from the values above

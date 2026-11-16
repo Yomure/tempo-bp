@@ -1,0 +1,76 @@
+{
+  "revision": "S2b-r1",
+  "source_sha256": {
+    "fig2_response_parameters.csv": "b1e94ce57ae06e283a42fd81fe9d6ce700e122e820473e55921119325a8c1539",
+    "fig2_response_lines.csv": "1119c09fe8c4389048b45a24bcf961a574c9dd266cd52be909bdb324eb185245",
+    "fig2_trajectories.csv": "af14d0f7ab6f78e4932a000659670b80036815c5669ed6d4b14cc5021a950249",
+    "fig2_control_shares.csv": "4a5773cf921f01cc486e8ee321009e2af71f33b1fe76d07f01341c9093a518c7",
+    "fig2_ablation.csv": "8d487af4afa9e63b3ee1abfae6289fff0f78ce0b31b5f13fa8a4f91d7c04624c",
+    "fig2_causal_escape.csv": "6d05bfd06968a90ee662bea403ceac7f396e06847b7208e7d44d0ce302424ffb"
+  },
+  "panel_c": [
+    {
+      "metric": "actions",
+      "category": "lower",
+      "display_label": "brake",
+      "share": 0.9896700676988153,
+      "percent": 98.96700676988152,
+      "shots": 10000,
+      "interval_displayed": false
+    },
+    {
+      "metric": "actions",
+      "category": "upper_or_inside",
+      "display_label": "hold or inside",
+      "share": 0.010329932301184782,
+      "percent": 1.032993230118478,
+      "shots": 10000,
+      "interval_displayed": false
+    },
+    {
+      "metric": "absolute_change",
+      "category": "lower",
+      "display_label": "brake",
+      "share": 0.8657658973085373,
+      "percent": 86.57658973085373,
+      "shots": 10000,
+      "interval_displayed": false
+    },
+    {
+      "metric": "absolute_change",
+      "category": "upper_or_inside",
+      "display_label": "hold or inside",
+      "share": 0.13423410269146271,
+      "percent": 13.423410269146272,
+      "shots": 10000,
+      "interval_displayed": false
+    }
+  ],
+  "panel_d_display_labels": {
+    "tempo": "TEMPO-BP",
+    "no_residual_gate": "no residual gate",
+    "nonnegative": "non-negative range",
+    "bp": "BP",
+    "static": "controller off",
+    "blind_decay": "blind decay",
+    "always_upper": "always hold",
+    "always_lower": "always brake"
+  },
+  "panel_b": {
+    "xlim": [
+      0,
+      300
+    ],
+    "ylim": [
+      1,
+      1000000
+    ],
+    "all_source_rows_retained": 1103,
+    "positive_rows_above_display": 211,
+    "positive_first_iteration_above_display": 90,
+    "tempo_convergence_iteration": 199,
+    "clipping": "Only the display window clips amplitudes; all frozen rows remain unchanged. The exit arrow marks the first upper-bound crossing."
+  },
+  "intervals": "Panel c is a descriptive two-category composition without interval bars by revision request; pre-existing shot-bootstrap intervals remain in fig2_control_shares.csv. Panel d retains Wilson 95% intervals.",
+  "rerun_simulation": false
+}

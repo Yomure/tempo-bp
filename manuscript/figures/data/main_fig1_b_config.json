@@ -1,0 +1,16 @@
+{
+  "circuit": "examples/circuits/bb144_memory_x_p0.004.stim",
+  "physical_error_rate": 0.004,
+  "sampler_seed": 777,
+  "sample_batch_size": 128,
+  "sample_index_zero_based": 5,
+  "decoder_seed": 0,
+  "decoder_shot_id": 0,
+  "diagnostic_cap": 300,
+  "surface_grid_size": 180,
+  "surface_smoothing_sigma_pixels": 1.25,
+  "zoom_padding_fraction": 0.1,
+  "contour_bins": 6,
+  "x_tick_bins": 3,
+  "y_tick_bins": 2
+}

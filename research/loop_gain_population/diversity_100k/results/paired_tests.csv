@@ -1,0 +1,2 @@
+m,outcome,shots,role,alpha,diverse_only,replicas_only,both,neither,discordant,exact_mcnemar_p,diverse_minus_replicas_rate
+15,failures,100000,single_prespecified_primary,0.05,107,150,269,99474,257,0.00866704075570744,-0.00043000000000000026

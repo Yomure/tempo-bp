@@ -1,0 +1,48 @@
+{
+  "code": "coset128",
+  "T": 4,
+  "p": 0.004,
+  "H_shape": [
+    320,
+    3712
+  ],
+  "H_nnz": 19456,
+  "H_sha256": "34f6c5229a1ab50aa908507180c60a8e1209d166c74097e20da4d5e7823bf3ff",
+  "certificate_sha256": "6ad48361cb4b63ed0453b2c110713500cad5fd6b3baf56fb1444968287394e84",
+  "period": 5,
+  "multiplier": 3,
+  "exact_period_pass": true,
+  "actual_ratios": [
+    3.0
+  ],
+  "positive_seed_min": 1,
+  "positive_seed_max": 7,
+  "degree2": 256,
+  "per_phase_min_max": [
+    [
+      1,
+      7
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      1,
+      21
+    ],
+    [
+      3,
+      21
+    ],
+    [
+      3,
+      21
+    ]
+  ],
+  "b": 1.2457309396155174,
+  "power_period_rate": 1.2457309396155172,
+  "power_iterations": 21,
+  "seconds": 0.027815818786621094,
+  "status": "exact positive cycle plus monotone homogeneous squeezing"
+}

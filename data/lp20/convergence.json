@@ -1,0 +1,542 @@
+[
+  {
+    "arm": "BP",
+    "cap": 100,
+    "code": "lp20",
+    "p": 0.00175,
+    "seed": 64112011,
+    "shots": 1000,
+    "strict_failures": 688
+  },
+  {
+    "arm": "BP",
+    "cap": 300,
+    "code": "lp20",
+    "p": 0.00175,
+    "seed": 64112011,
+    "shots": 1000,
+    "strict_failures": 334
+  },
+  {
+    "arm": "BP",
+    "cap": 1000,
+    "code": "lp20",
+    "p": 0.00175,
+    "seed": 64112011,
+    "shots": 1000,
+    "strict_failures": 230
+  },
+  {
+    "arm": "BP",
+    "cap": 3000,
+    "code": "lp20",
+    "p": 0.00175,
+    "seed": 64112011,
+    "shots": 1000,
+    "strict_failures": 183
+  },
+  {
+    "arm": "BP",
+    "cap": 10000,
+    "code": "lp20",
+    "p": 0.00175,
+    "seed": 64112011,
+    "shots": 1000,
+    "strict_failures": 139
+  },
+  {
+    "arm": "SGAM",
+    "cap": 100,
+    "code": "lp20",
+    "p": 0.00175,
+    "seed": 64112011,
+    "shots": 1000,
+    "strict_failures": 190
+  },
+  {
+    "arm": "SGAM",
+    "cap": 300,
+    "code": "lp20",
+    "p": 0.00175,
+    "seed": 64112011,
+    "shots": 1000,
+    "strict_failures": 56
+  },
+  {
+    "arm": "SGAM",
+    "cap": 1000,
+    "code": "lp20",
+    "p": 0.00175,
+    "seed": 64112011,
+    "shots": 1000,
+    "strict_failures": 23
+  },
+  {
+    "arm": "SGAM",
+    "cap": 3000,
+    "code": "lp20",
+    "p": 0.00175,
+    "seed": 64112011,
+    "shots": 1000,
+    "strict_failures": 9
+  },
+  {
+    "arm": "SGAM",
+    "cap": 10000,
+    "code": "lp20",
+    "p": 0.00175,
+    "seed": 64112011,
+    "shots": 1000,
+    "strict_failures": 8
+  },
+  {
+    "arm": "BP",
+    "cap": 100,
+    "code": "lp20",
+    "p": 0.00175,
+    "seed": 64112012,
+    "shots": 1000,
+    "strict_failures": 722
+  },
+  {
+    "arm": "BP",
+    "cap": 300,
+    "code": "lp20",
+    "p": 0.00175,
+    "seed": 64112012,
+    "shots": 1000,
+    "strict_failures": 376
+  },
+  {
+    "arm": "BP",
+    "cap": 1000,
+    "code": "lp20",
+    "p": 0.00175,
+    "seed": 64112012,
+    "shots": 1000,
+    "strict_failures": 270
+  },
+  {
+    "arm": "BP",
+    "cap": 3000,
+    "code": "lp20",
+    "p": 0.00175,
+    "seed": 64112012,
+    "shots": 1000,
+    "strict_failures": 212
+  },
+  {
+    "arm": "BP",
+    "cap": 10000,
+    "code": "lp20",
+    "p": 0.00175,
+    "seed": 64112012,
+    "shots": 1000,
+    "strict_failures": 161
+  },
+  {
+    "arm": "SGAM",
+    "cap": 100,
+    "code": "lp20",
+    "p": 0.00175,
+    "seed": 64112012,
+    "shots": 1000,
+    "strict_failures": 209
+  },
+  {
+    "arm": "SGAM",
+    "cap": 300,
+    "code": "lp20",
+    "p": 0.00175,
+    "seed": 64112012,
+    "shots": 1000,
+    "strict_failures": 61
+  },
+  {
+    "arm": "SGAM",
+    "cap": 1000,
+    "code": "lp20",
+    "p": 0.00175,
+    "seed": 64112012,
+    "shots": 1000,
+    "strict_failures": 33
+  },
+  {
+    "arm": "SGAM",
+    "cap": 3000,
+    "code": "lp20",
+    "p": 0.00175,
+    "seed": 64112012,
+    "shots": 1000,
+    "strict_failures": 19
+  },
+  {
+    "arm": "SGAM",
+    "cap": 10000,
+    "code": "lp20",
+    "p": 0.00175,
+    "seed": 64112012,
+    "shots": 1000,
+    "strict_failures": 9
+  },
+  {
+    "arm": "BP",
+    "cap": 100,
+    "code": "lp20",
+    "p": 0.0015,
+    "seed": 64117011,
+    "shots": 1000,
+    "strict_failures": 506
+  },
+  {
+    "arm": "BP",
+    "cap": 300,
+    "code": "lp20",
+    "p": 0.0015,
+    "seed": 64117011,
+    "shots": 1000,
+    "strict_failures": 205
+  },
+  {
+    "arm": "BP",
+    "cap": 1000,
+    "code": "lp20",
+    "p": 0.0015,
+    "seed": 64117011,
+    "shots": 1000,
+    "strict_failures": 134
+  },
+  {
+    "arm": "BP",
+    "cap": 3000,
+    "code": "lp20",
+    "p": 0.0015,
+    "seed": 64117011,
+    "shots": 1000,
+    "strict_failures": 105
+  },
+  {
+    "arm": "BP",
+    "cap": 10000,
+    "code": "lp20",
+    "p": 0.0015,
+    "seed": 64117011,
+    "shots": 1000,
+    "strict_failures": 82
+  },
+  {
+    "arm": "SGAM",
+    "cap": 100,
+    "code": "lp20",
+    "p": 0.0015,
+    "seed": 64117011,
+    "shots": 1000,
+    "strict_failures": 73
+  },
+  {
+    "arm": "SGAM",
+    "cap": 300,
+    "code": "lp20",
+    "p": 0.0015,
+    "seed": 64117011,
+    "shots": 1000,
+    "strict_failures": 19
+  },
+  {
+    "arm": "SGAM",
+    "cap": 1000,
+    "code": "lp20",
+    "p": 0.0015,
+    "seed": 64117011,
+    "shots": 1000,
+    "strict_failures": 6
+  },
+  {
+    "arm": "SGAM",
+    "cap": 3000,
+    "code": "lp20",
+    "p": 0.0015,
+    "seed": 64117011,
+    "shots": 1000,
+    "strict_failures": 4
+  },
+  {
+    "arm": "SGAM",
+    "cap": 10000,
+    "code": "lp20",
+    "p": 0.0015,
+    "seed": 64117011,
+    "shots": 1000,
+    "strict_failures": 1
+  },
+  {
+    "arm": "BP",
+    "cap": 100,
+    "code": "lp20",
+    "p": 0.0015,
+    "seed": 64117012,
+    "shots": 1000,
+    "strict_failures": 480
+  },
+  {
+    "arm": "BP",
+    "cap": 300,
+    "code": "lp20",
+    "p": 0.0015,
+    "seed": 64117012,
+    "shots": 1000,
+    "strict_failures": 200
+  },
+  {
+    "arm": "BP",
+    "cap": 1000,
+    "code": "lp20",
+    "p": 0.0015,
+    "seed": 64117012,
+    "shots": 1000,
+    "strict_failures": 144
+  },
+  {
+    "arm": "BP",
+    "cap": 3000,
+    "code": "lp20",
+    "p": 0.0015,
+    "seed": 64117012,
+    "shots": 1000,
+    "strict_failures": 105
+  },
+  {
+    "arm": "BP",
+    "cap": 10000,
+    "code": "lp20",
+    "p": 0.0015,
+    "seed": 64117012,
+    "shots": 1000,
+    "strict_failures": 78
+  },
+  {
+    "arm": "SGAM",
+    "cap": 100,
+    "code": "lp20",
+    "p": 0.0015,
+    "seed": 64117012,
+    "shots": 1000,
+    "strict_failures": 85
+  },
+  {
+    "arm": "SGAM",
+    "cap": 300,
+    "code": "lp20",
+    "p": 0.0015,
+    "seed": 64117012,
+    "shots": 1000,
+    "strict_failures": 14
+  },
+  {
+    "arm": "SGAM",
+    "cap": 1000,
+    "code": "lp20",
+    "p": 0.0015,
+    "seed": 64117012,
+    "shots": 1000,
+    "strict_failures": 6
+  },
+  {
+    "arm": "SGAM",
+    "cap": 3000,
+    "code": "lp20",
+    "p": 0.0015,
+    "seed": 64117012,
+    "shots": 1000,
+    "strict_failures": 3
+  },
+  {
+    "arm": "SGAM",
+    "cap": 10000,
+    "code": "lp20",
+    "p": 0.0015,
+    "seed": 64117012,
+    "shots": 1000,
+    "strict_failures": 2
+  },
+  {
+    "arm": "BP",
+    "cap": 100,
+    "code": "lp20",
+    "p": 0.002,
+    "seed": 64117031,
+    "shots": 1000,
+    "strict_failures": 894
+  },
+  {
+    "arm": "BP",
+    "cap": 300,
+    "code": "lp20",
+    "p": 0.002,
+    "seed": 64117031,
+    "shots": 1000,
+    "strict_failures": 541
+  },
+  {
+    "arm": "BP",
+    "cap": 1000,
+    "code": "lp20",
+    "p": 0.002,
+    "seed": 64117031,
+    "shots": 1000,
+    "strict_failures": 424
+  },
+  {
+    "arm": "BP",
+    "cap": 3000,
+    "code": "lp20",
+    "p": 0.002,
+    "seed": 64117031,
+    "shots": 1000,
+    "strict_failures": 365
+  },
+  {
+    "arm": "BP",
+    "cap": 10000,
+    "code": "lp20",
+    "p": 0.002,
+    "seed": 64117031,
+    "shots": 1000,
+    "strict_failures": 297
+  },
+  {
+    "arm": "SGAM",
+    "cap": 100,
+    "code": "lp20",
+    "p": 0.002,
+    "seed": 64117031,
+    "shots": 1000,
+    "strict_failures": 436
+  },
+  {
+    "arm": "SGAM",
+    "cap": 300,
+    "code": "lp20",
+    "p": 0.002,
+    "seed": 64117031,
+    "shots": 1000,
+    "strict_failures": 177
+  },
+  {
+    "arm": "SGAM",
+    "cap": 1000,
+    "code": "lp20",
+    "p": 0.002,
+    "seed": 64117031,
+    "shots": 1000,
+    "strict_failures": 87
+  },
+  {
+    "arm": "SGAM",
+    "cap": 3000,
+    "code": "lp20",
+    "p": 0.002,
+    "seed": 64117031,
+    "shots": 1000,
+    "strict_failures": 52
+  },
+  {
+    "arm": "SGAM",
+    "cap": 10000,
+    "code": "lp20",
+    "p": 0.002,
+    "seed": 64117031,
+    "shots": 1000,
+    "strict_failures": 33
+  },
+  {
+    "arm": "BP",
+    "cap": 100,
+    "code": "lp20",
+    "p": 0.002,
+    "seed": 64117032,
+    "shots": 1000,
+    "strict_failures": 905
+  },
+  {
+    "arm": "BP",
+    "cap": 300,
+    "code": "lp20",
+    "p": 0.002,
+    "seed": 64117032,
+    "shots": 1000,
+    "strict_failures": 582
+  },
+  {
+    "arm": "BP",
+    "cap": 1000,
+    "code": "lp20",
+    "p": 0.002,
+    "seed": 64117032,
+    "shots": 1000,
+    "strict_failures": 462
+  },
+  {
+    "arm": "BP",
+    "cap": 3000,
+    "code": "lp20",
+    "p": 0.002,
+    "seed": 64117032,
+    "shots": 1000,
+    "strict_failures": 384
+  },
+  {
+    "arm": "BP",
+    "cap": 10000,
+    "code": "lp20",
+    "p": 0.002,
+    "seed": 64117032,
+    "shots": 1000,
+    "strict_failures": 312
+  },
+  {
+    "arm": "SGAM",
+    "cap": 100,
+    "code": "lp20",
+    "p": 0.002,
+    "seed": 64117032,
+    "shots": 1000,
+    "strict_failures": 419
+  },
+  {
+    "arm": "SGAM",
+    "cap": 300,
+    "code": "lp20",
+    "p": 0.002,
+    "seed": 64117032,
+    "shots": 1000,
+    "strict_failures": 177
+  },
+  {
+    "arm": "SGAM",
+    "cap": 1000,
+    "code": "lp20",
+    "p": 0.002,
+    "seed": 64117032,
+    "shots": 1000,
+    "strict_failures": 86
+  },
+  {
+    "arm": "SGAM",
+    "cap": 3000,
+    "code": "lp20",
+    "p": 0.002,
+    "seed": 64117032,
+    "shots": 1000,
+    "strict_failures": 53
+  },
+  {
+    "arm": "SGAM",
+    "cap": 10000,
+    "code": "lp20",
+    "p": 0.002,
+    "seed": 64117032,
+    "shots": 1000,
+    "strict_failures": 33
+  }
+]

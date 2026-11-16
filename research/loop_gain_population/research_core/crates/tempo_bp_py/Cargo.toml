@@ -1,0 +1,15 @@
+[package]
+name = "tempo_bp_py"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description.workspace = true
+
+[lib]
+name = "_core"
+crate-type = ["cdylib"]
+
+[dependencies]
+tempo_bp = { path = "../tempo_bp" }
+numpy = "0.28"
+pyo3 = { version = "0.28", features = ["extension-module"] }

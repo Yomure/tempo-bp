@@ -1,0 +1,143 @@
+{
+  "schema": 2,
+  "archives": {
+    "sgam-first-paper-v5-20261030-complete.tar.zst": {
+      "size_bytes": 1863395273,
+      "sha256": "7049f19c02799145666a36724a09e8b346dfefb65a012e631337e57699ab198a"
+    },
+    "bb-relay1-complete.tar.gz": {
+      "size_bytes": 172557202,
+      "sha256": "8f7e9b5bc7a8f64c1c2e2154199b7aa3af160a5b93a46fffddc0ea020c61d0a7"
+    }
+  },
+  "records": [
+    {
+      "index": "0",
+      "p": 0.002,
+      "method": "TEMPO-BP",
+      "seed": 0,
+      "source": "data/bb/raw/sgam-first-paper-v5-20261030-complete.tar.zst::results/sgam-first-paper-v5-20261030-recovery1/cells/BB144-p002/arms/SGAM/*.npz"
+    },
+    {
+      "index": "1",
+      "p": 0.002,
+      "method": "DMem-warm",
+      "seed": 0,
+      "source": "data/bb/raw/sgam-first-paper-v5-20261030-complete.tar.zst::results/sgam-first-paper-v5-20261030-recovery1/cells/BB144-p002/arms/DMem-warm/*.npz"
+    },
+    {
+      "index": "2",
+      "p": 0.003,
+      "method": "TEMPO-BP",
+      "seed": 0,
+      "source": "data/bb/raw/sgam-first-paper-v5-20261030-complete.tar.zst::results/sgam-first-paper-v5-20261030-recovery1/cells/BB144-p003/arms/SGAM/*.npz"
+    },
+    {
+      "index": "3",
+      "p": 0.003,
+      "method": "DMem-warm",
+      "seed": 0,
+      "source": "data/bb/raw/sgam-first-paper-v5-20261030-complete.tar.zst::results/sgam-first-paper-v5-20261030-recovery1/cells/BB144-p003/arms/DMem-warm/*.npz"
+    },
+    {
+      "index": "4",
+      "p": 0.004,
+      "method": "TEMPO-BP",
+      "seed": 0,
+      "source": "data/bb/raw/sgam-first-paper-v5-20261030-complete.tar.zst::results/sgam-first-paper-v5-20261030-recovery1/cells/BB144-p004-single/arms/SGAM/*.npz"
+    },
+    {
+      "index": "5",
+      "p": 0.004,
+      "method": "BP",
+      "seed": 0,
+      "source": "data/bb/raw/sgam-first-paper-v5-20261030-complete.tar.zst::results/sgam-first-paper-v5-20261030-recovery1/cells/BB144-p004-single/arms/BP/*.npz"
+    },
+    {
+      "index": "6",
+      "p": 0.004,
+      "method": "DMem-warm",
+      "seed": 0,
+      "source": "data/bb/raw/sgam-first-paper-v5-20261030-complete.tar.zst::results/sgam-first-paper-v5-20261030-recovery1/cells/BB144-p004-single/arms/DMem-warm/*.npz"
+    },
+    {
+      "index": "7",
+      "p": 0.005,
+      "method": "TEMPO-BP",
+      "seed": 0,
+      "source": "data/bb/raw/sgam-first-paper-v5-20261030-complete.tar.zst::results/sgam-first-paper-v5-20261030-recovery1/cells/BB144-p005/arms/SGAM/*.npz"
+    },
+    {
+      "index": "8",
+      "p": 0.005,
+      "method": "DMem-warm",
+      "seed": 0,
+      "source": "data/bb/raw/sgam-first-paper-v5-20261030-complete.tar.zst::results/sgam-first-paper-v5-20261030-recovery1/cells/BB144-p005/arms/DMem-warm/*.npz"
+    },
+    {
+      "index": "9",
+      "p": 0.006,
+      "method": "TEMPO-BP",
+      "seed": 0,
+      "source": "data/bb/raw/sgam-first-paper-v5-20261030-complete.tar.zst::results/sgam-first-paper-v5-20261030-recovery1/cells/BB144-p006/arms/SGAM/*.npz"
+    },
+    {
+      "index": "10",
+      "p": 0.006,
+      "method": "DMem-warm",
+      "seed": 0,
+      "source": "data/bb/raw/sgam-first-paper-v5-20261030-complete.tar.zst::results/sgam-first-paper-v5-20261030-recovery1/cells/BB144-p006/arms/DMem-warm/*.npz"
+    },
+    {
+      "index": "11",
+      "p": 0.002,
+      "method": "Relay-BP-1",
+      "seed": 0,
+      "source": "data/bb/raw/bb-relay1-complete.tar.gz::server/results/sgam-bb-relay1-formal-20261109-v1/cells/BB144-p002/arms/Relay1/*.npz"
+    },
+    {
+      "index": "12",
+      "p": 0.003,
+      "method": "Relay-BP-1",
+      "seed": 0,
+      "source": "data/bb/raw/bb-relay1-complete.tar.gz::server/results/sgam-bb-relay1-formal-20261109-v1/cells/BB144-p003/arms/Relay1/*.npz"
+    },
+    {
+      "index": "13",
+      "p": 0.004,
+      "method": "Relay-BP-1",
+      "seed": 1,
+      "source": "data/bb/raw/bb-relay1-complete.tar.gz::server/results/sgam-bb-relay1-formal-20261109-v1/cells/BB144-p004-ensemble-seed1/arms/Relay1/*.npz"
+    },
+    {
+      "index": "14",
+      "p": 0.004,
+      "method": "Relay-BP-1",
+      "seed": 2,
+      "source": "data/bb/raw/bb-relay1-complete.tar.gz::server/results/sgam-bb-relay1-formal-20261109-v1/cells/BB144-p004-ensemble-seed2/arms/Relay1/*.npz"
+    },
+    {
+      "index": "15",
+      "p": 0.004,
+      "method": "Relay-BP-1",
+      "seed": 3,
+      "source": "data/bb/raw/bb-relay1-complete.tar.gz::server/results/sgam-bb-relay1-formal-20261109-v1/cells/BB144-p004-ensemble-seed3/arms/Relay1/*.npz"
+    },
+    {
+      "index": "16",
+      "p": 0.005,
+      "method": "Relay-BP-1",
+      "seed": 0,
+      "source": "data/bb/raw/bb-relay1-complete.tar.gz::server/results/sgam-bb-relay1-formal-20261109-v1/cells/BB144-p005/arms/Relay1/*.npz"
+    },
+    {
+      "index": "17",
+      "p": 0.006,
+      "method": "Relay-BP-1",
+      "seed": 0,
+      "source": "data/bb/raw/bb-relay1-complete.tar.gz::server/results/sgam-bb-relay1-formal-20261109-v1/cells/BB144-p006/arms/Relay1/*.npz"
+    }
+  ],
+  "sha256": "e5f63ac29ee35b778c71869ff00810956f544603c6a98400b963d8d7e984d859",
+  "public_copy_note": "Saved numeric arrays from the checked archive extraction cache. Archive identities use size and SHA-256. Per-file hashes and aggregate, cohort, mean, P99 and convergence checks are revalidated by the loader."
+}

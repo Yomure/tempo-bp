@@ -1,0 +1,4 @@
+code,p,method,shots,mean_seconds,mean_ms,scope,note,source
+BB144,0.004,TEMPO-BP,5000,0.01918575214911252,19.18575214911252,single decoder API,,data/bb/timing.csv:row 15
+BB144,0.004,Relay-BP-1,5000,0.026412927638366817,26.412927638366817,single decoder API,Relay-BP-1: separate later single-worker session on the same fixed inputs,data/bb/relay1-timing.csv:row 3
+BB144,0.004,BP+OSD+CS-10,5000,0.06210341529606376,62.10341529606376,single decoder API,,data/bb/timing.csv:row 16

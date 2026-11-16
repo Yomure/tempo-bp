@@ -1,0 +1,115 @@
+\section{Methods}\label{sec:methods}
+
+\subsection{Overview}
+
+TEMPO-BP has three layers, which we describe in turn: a memory min-sum BP iteration that it shares with Mem-BP, DMem-BP and Relay-BP; a controller that updates the memory strengths every $K$ iterations; and an optional ensemble that runs several controlled trajectories in parallel and keeps the valid candidate most probable under the priors. Algorithms~\ref{alg:tempo} and~\ref{alg:ensemble} summarize the procedure. Proofs of the properties stated below, implementation details that affect numerical results bit for bit, and the provenance of every experiment are given in the Supplementary Information and the code repository.
+
+\subsection{Decoding problem}
+
+A circuit with circuit-level noise is converted into a detector error model with Stim~\cite{gidney2021stim}. It consists of a binary check matrix $H\in\mathbb F_2^{M\times N}$, whose rows are detectors and whose columns are independent fault mechanisms, an observable matrix $O\in\mathbb F_2^{K_{\rm L}\times N}$ and priors $p_i\in(0,1)$. A shot produces a syndrome $s=He\in\mathbb F_2^M$, and the decoder returns $\hat e\in\mathbb F_2^N$. The shot \emph{converges} if $H\hat e=s$, and is a \emph{logical failure} if it does not converge or if $O\hat e\ne Oe$. We report logical failure rates throughout, so unconverged shots always count as failures, because an output with $H\hat e\ne s$ fails to return a syndrome-consistent Pauli correction online even if its final hard decision happens to satisfy $O\hat e=Oe$. Where failures are split, they are split into non-converged shots and converged shots in the wrong logical class. We write $\mathcal N(a)$ for the variables in check $a$, $\mathcal M(i)$ for the checks containing variable $i$, $d_i=|\mathcal M(i)|$ and $L_i=\ln[(1-p_i)/p_i]$. Prior to iterative decoding, degree-one checks ($|\mathcal N(a)|=1$, incident to a single variable $i$) are peeled by fixing $\hat e_i=s_a$ and updating $s\leftarrow s\oplus s_a H_{\cdot,i}$; message passing and controller updates act on the remaining free variables.
+
+\subsection{Memory min-sum iteration}
+
+Each iteration $t=1,2,\dots$ performs a normalized min-sum check-node update,
+\begin{equation}
+m_{a\to i}^{(t)}=(-1)^{s_a}\,\alpha\!\!\prod_{j\in\mathcal N(a)\setminus i}\!\!\operatorname{sgn}\mu_{j\to a}^{(t-1)}\cdot\!\!\min_{j\in\mathcal N(a)\setminus i}\!\bigl|\mu_{j\to a}^{(t-1)}\bigr|,
+\end{equation}
+forms the memory-weighted prior $\Lambda_i^{(t)}=(1-\gamma_i)L_i+\gamma_i R_i^{(t-1)}$ of equation~\eqref{eq:memory}, and updates the variables,
+\begin{equation}
+R_i^{(t)}=\Lambda_i^{(t)}+Q_i^{(t)},\quad Q_i^{(t)}=\!\!\sum_{a\in\mathcal M(i)}\!\! m_{a\to i}^{(t)},\quad
+\mu_{i\to a}^{(t)}=R_i^{(t)}-m_{a\to i}^{(t)},\quad \hat e_i^{(t)}=\mathbb 1\bigl[R_i^{(t)}\le0\bigr].
+\end{equation}
+Decoding stops as soon as $H\hat e^{(t)}=s$. Messages start from $m^{(0)}=0$ and $\mu^{(0)}_{i\to a}=R_i^{(0)}=L_i$; we use $\alpha=1$ throughout. The decoders differ only in how $\gamma_i$ is chosen: $\gamma_i=0$ gives BP, a constant gives Mem-BP, a per-shot random draw $\gamma_i\sim\mathcal U[\gamma^-,\gamma^+)$ that is then kept fixed gives DMem-BP. By contrast, TEMPO-BP draws its initial strengths in the same way from an interval of its own and then updates them online.
+
+\subsection{The controller}
+
+After every $K$-th iteration that has not converged, and if at least one more iteration is allowed, the controller performs four steps for every free variable $i$, independently and in parallel.
+
+\paragraph{Look-ahead.} From the current variable-to-check messages $\mu^{(t)}$ it computes the next check-to-variable messages $m^{(t+1)}$ and stores them; iteration $t+1$ uses them instead of recomputing them. This yields $Q_i^{(t+1)}$ and, by equation~\eqref{eq:response}, the exact next belief as a function of $\gamma_i$. Because the stored messages replace the check-node update of the next iteration, a run of $\tau$ iterations performs exactly $\tau$ check-node updates for any $K$ (Supplementary Note~1, Proposition~3).
+
+\paragraph{Where to act.} The fraction of unsatisfied checks around $i$, $\rho_i=d_i^{-1}\sum_{a\in\mathcal M(i)}z_a$ with $z=s\oplus H\hat e^{(t)}$, and the variable's confidence $c_i=\tanh(|R_i^{(t)}|/T_{\rm conf})$ set the step size
+\begin{equation}\label{eq:methods-step}
+\kappa_i=\operatorname{clip}_{[0,1]}\!\bigl(\kappa_0\,c_i\,[(1-\beta)+\beta\rho_i]\bigr).
+\end{equation}
+Here $\kappa_0$ is the base step, $T_{\rm conf}$ a confidence scale and $\beta$ the weight given to unsatisfied checks. The step is largest for confident variables next to violated checks. With $\beta=1$ the controller acts only in the first neighborhood of unsatisfied checks (Supplementary Note~1, Proposition~6); the configurations used here have $\beta<1$, so that other variables take small steps.
+
+\paragraph{Where to go.} The target belief has the opposite sign of the current one and a small magnitude when $\zeta>0$ and the current belief is nonzero; otherwise the target is zero,
+\begin{equation}\label{eq:methods-target}
+U_i=-\zeta\tanh\bigl(R_i^{(t)}/T_{\rm tgt}\bigr),\qquad |U_i|\le\zeta,
+\end{equation}
+where $\zeta$ is the target magnitude and $T_{\rm tgt}$ its scale; setting equation~\eqref{eq:response} equal to it gives the unconstrained memory strength
+\begin{equation}\label{eq:methods-ustar}
+\gamma_i^\star=\frac{U_i-L_i-Q_i^{(t+1)}}{D_i^{(t)}}\qquad\text{if } |D_i^{(t)}|\ge\epsilon,
+\end{equation}
+where $D_i^{(t)}=R_i^{(t)}-L_i$ is the displacement of the belief from its prior, and $\gamma_i^\star=\gamma_i$ otherwise. For $|D_i^{(t)}|\ge\epsilon$, its projection $\bar\gamma_i=\Pi_\Gamma(\gamma_i^\star)$ onto the admissible range $\Gamma=[\gamma_{\min},\gamma_{\max}]$ is the unique minimizer of the squared distance between the predicted and the target belief over $\Gamma$ (Supplementary Note~1, Proposition~2).
+
+\paragraph{How far to go.} The memory strength moves part of the way,
+\begin{equation}
+\gamma_i\leftarrow\Pi_\Gamma\bigl((1-\kappa_i)\,\gamma_i+\kappa_i\,\bar\gamma_i\bigr).
+\end{equation}
+Between control steps $\gamma$ is held fixed. With $\kappa_i<1$, as for all configurations used here, the partial update brings the next-belief prediction no farther from the target than keeping the old memory strength, with the current state and next check field held fixed.
+
+The extra work of a control step is $O(|E|)$ to accumulate $\rho_i$ and $Q_i$ along the edges plus $O(1)$ scalar operations per variable, the same order as one BP iteration; it needs no extra syndrome computation because $H\hat e$ is already evaluated for the stopping test (Supplementary Note~1, Proposition~4). If no control step is executed, TEMPO-BP reproduces DMem-BP with the same memory field and main-stage initial state and iteration budget iteration by iteration (Supplementary Note~1, Proposition~5); this is the TEMPO-static ablation.
+
+\subsection{Algorithms}
+
+\begin{algorithm}[t]
+\caption{TEMPO-BP for one shot}\label{alg:tempo}
+\begin{algorithmic}[1]
+\Require $H$, $L$, syndrome $s$; parameters $\theta=(I_{\max},W,K,\Gamma,[\gamma^-,\gamma^+),\kappa_0,T_{\rm conf},\beta,\zeta,T_{\rm tgt},\epsilon)$; shot index $j$
+\State derive the random stream of shot $j$; peel weight-one checks
+\State $m\gets0$, $\mu\gets L$, $R\gets L$
+\If{$W>0$} run up to $W$ iterations of BP ($\gamma\equiv0$); \Return if converged; keep $R$, set $m\gets 0$, $\mu\gets L$ \EndIf
+\State draw $\gamma_i\sim\mathcal U[\gamma^-,\gamma^+)$ for all $i$
+\For{$t=1,\dots,I_{\max}-W$}
+  \State use stored $(m,Q)$ if present (and clear cache), else compute $m$ from $\mu$ and $Q_i\gets\sum_{a\in\mathcal M(i)}m_{a\to i}$ \Comment{check-node update}
+  \State $\Lambda\gets(1-\gamma)\odot L+\gamma\odot R$; \ $R\gets\Lambda+Q$; \ $\mu\gets R-m$; \ $\hat e\gets\mathbb 1[R\le0]$
+  \If{$H\hat e=s$} \Return $\hat e$, converged \EndIf
+  \If{$t \bmod K=0$ \textbf{and} $t<I_{\max}-W$}
+     \State compute and store $m^{(t+1)}$ from $\mu$; form $Q^{(t+1)}$ \Comment{look-ahead}
+     \For{each free variable $i$ \textbf{in parallel}}
+        \State compute $\rho_i,\ c_i,\ \kappa_i,\ U_i,\ \gamma_i^\star,\ \bar\gamma_i$ via equations~\eqref{eq:methods-step}--\eqref{eq:methods-ustar}; \ $\gamma_i\gets\Pi_\Gamma((1-\kappa_i)\gamma_i+\kappa_i\bar\gamma_i)$
+     \EndFor
+  \EndIf
+\EndFor
+\State \Return last $\hat e$, not converged
+\end{algorithmic}
+\end{algorithm}
+
+\begin{algorithm}[t]
+\caption{TEMPO ensemble}\label{alg:ensemble}
+\begin{algorithmic}[1]
+\Require ordered member parameters $\theta^{(1)},\dots,\theta^{(S)}$; total budget $B$
+\For{$k=1,\dots,S$ \textbf{in parallel}}
+   \State $(\hat e^{(k)},\text{conv}_k,\tau_k)\gets$ TEMPO-BP$(\theta^{(k)})$ with $I_{\max}=\lfloor B/S\rfloor$
+\EndFor
+\If{no member converged} \Return $\hat e^{(1)}$, not converged \EndIf
+\State \Return the converged $\hat e^{(k)}$ of minimum weight $\sum_{i:\hat e^{(k)}_i=1}L_i$ (ties: smallest $k$) \Comment{depth $\max_k\tau_k\le\lfloor B/S\rfloor$}
+\end{algorithmic}
+\end{algorithm}
+
+Shots are decoded independently. Every shot uses its own random stream, derived from the global seed and the shot index by a bijective mixing function, so results do not depend on batching, thread count or execution order. Weight-one checks are resolved by peeling before message passing. The optional warm start $W$ is zero for all single-run TEMPO-BP configurations and is used by one member of the BB-72 ensemble.
+
+\subsection{Parameter selection}
+
+For each bivariate bicycle code, one single-run TEMPO-BP configuration and one ensemble were selected on tuning samples at $p=0.4\%$ that are disjoint from all evaluation samples, and then frozen. The gross-code configuration uses $K=4$ and the BB-72 configuration $K=8$; the 15 gross-code members use $K\in\{4,8\}$ and the 10 members of the BB-72 ensemble $K\in\{1,4,8,16,80\}$. The first gross-code member has the same parameters as the single-run TEMPO-BP configuration, apart from its iteration limit. The transfer experiments reuse the gross-code configuration and ensemble unchanged. All parameter values of the single-run TEMPO-BP configurations and of every ensemble member are listed in Supplementary Table~8 and distributed with the code~\cite{tempocode}.
+
+\subsection{Codes, circuits and noise}
+
+All experiments are X-basis memory experiments decoded with all logical X observables. For the bivariate bicycle codes we use the circuits of the public Relay-BP benchmark~\cite{relaybprepo}, with as many rounds of syndrome extraction as the code distance (6 for BB-72 and 12 for the gross code, BB-144). Both use its uniform circuit-level noise model: every two-qubit gate is followed by two-qubit depolarizing noise of strength $p$, every idle qubit by single-qubit depolarizing noise of strength $p$, and preparations and measurements fail with probability $p$; the final data-qubit readout is noiseless. The four transfer codes use exactly this noise model, at different strengths, and a number of rounds equal to the distance or to its best known upper bound. LP20 is the $[[1122,148,\le20]]$ lifted-product code of ref.~\cite{cain2026shor} (20 rounds), Kasai-96 the $[[1152,580,\le12]]$ code with permutation matrices of size 96 of ref.~\cite{zhao2026ultrahigh}, a construction introduced in ref.~\cite{kasai2026orthogonality} (12 rounds), Coset-128 the $[[128,16,12]]$ coset code of ref.~\cite{aydin2026coset} (12 rounds) and Mitten-540 the $[[540,108,18]]$ non-Abelian lifted-product code of ref.~\cite{bhardwaj2026highrate} (18 rounds). For Coset-128 and Mitten-540 we use the check matrices and gate schedules released by the authors, with Mitten-540 represented as a CSS CNOT circuit preserving the published entangling-gate order; for LP20 and Kasai-96, we built deterministic grouped X/Z edge-color schedules following the reported measurement order. The noise model applied to Mitten-540 is the uniform model above and not the hardware-specific model of ref.~\cite{bhardwaj2026highrate}.
+
+Idling errors are included on every code at the same strength as gate errors. Idle errors can be a significant source of error in circuit-level studies of qLDPC memories~\cite{berthusen2025local,sun2026layer}, yet simulations of large high-rate codes often neglect them~\cite{pecorari2025highrate,bhardwaj2026highrate} or report a baseline without them~\cite{xu2024constant}, which makes operating points look more favorable than a schedule with many idle locations warrants. Because benchmarking across heterogeneous noise models confounds decoder comparisons~\cite{tang2026hierarchical}, we keep this single idle-included circuit model fixed across all codes; the resulting transfer operating points therefore differ from the original code studies and should be interpreted under this idle-noise model and each code's schedule, which leaves a large fraction of qubits idle in every layer.
+
+\subsection{Baselines}
+
+All baselines use the same detector error models as TEMPO-BP, the same samples except where stated and, on bivariate bicycle codes, the configurations of the public Relay-BP benchmark~\cite{relaybprepo}. BP is normalized min-sum with $\alpha=1$; Mem-BP uses the constant 0.15; DMem-BP draws memory strengths from the benchmark's interval $[-0.2263,0.6216)$. DMem-warm runs 80 iterations of Mem-BP and, if they do not converge, one DMem-BP run of at most 9,920 iterations, starting from the resulting beliefs; this is the single-path counterpart of Relay-BP without successive legs. Relay-BP-$S_{\rm R}$ runs the same 80-iteration Mem-BP stage followed by up to 300 legs as defined in Results; it stops after collecting $S_{\rm R}$ valid corrections and returns the one of minimum weight $\sum_{i:\hat e_i=1}L_i$, the most probable under the priors~\cite{muller2025relay}. BP+OSD+CS-10 runs 80 iterations of min-sum BP followed by ordered-statistics decoding with combination sweep of order 10, using the \texttt{ldpc} package~\cite{roffe2020decoding}. TEMPO-static is DMem-BP with the initial memory interval of the selected TEMPO-BP configuration, that is, TEMPO-BP with the controller switched off. BP, Mem-BP, DMem-BP, DMem-warm, TEMPO-static and TEMPO-BP are limited to 10,000 iterations; Relay-BP-1 keeps the limit of Relay-BP, 18,080 iterations. Where the public benchmark and the Relay-BP paper differ (for example in the number of BP iterations before OSD), we follow the public benchmark, whose configurations are documented in our repository.
+
+\subsection{Mechanism diagnostics}
+
+The experiments of Fig.~\ref{fig:concept}c and Fig.~\ref{fig:law} are diagnostics on separately drawn samples and do not enter the benchmark results. They use a research copy of the decoder that adds switches for the ablations and records belief amplitudes. With all switches off, it reproduces the released decoder bit for bit in corrections, convergence, iteration counts and solution weights on 3,000 shots of each bivariate bicycle code with the controller on and on 600 with it off. Within an experiment every arm decodes the same syndromes and, where applicable, starts from the same memory field. Uniform-memory arms use a constant $\gamma$ and no controller. Disordered arms draw $\gamma_i$ independently and uniformly from an interval and keep it fixed. The ablations alter the following controller elements: \emph{always brake} and \emph{always hold} keep the timing and step sizes and replace the projected target by $\gamma_{\min}$ or $\gamma_{\max}$; \emph{blind decay} moves $\gamma_i$ toward $\gamma_{\min}$ with a constant step, retaining the denominator and raw-target finiteness guards. Two structural ablations alter the interval or gating: \emph{non-negative range} sets $\gamma_{\min}=0$ and, on BB-72, also raises the initialization lower bound to zero; \emph{no residual gate} sets $\beta=0$ and rescales $\kappa_0$ so that the step far from unsatisfied checks is unchanged. The diagnostic label \emph{runaway} denotes a maximum belief magnitude over free variables above $10^{12}$ at the last executed iteration, with non-finite terminal values represented by infinity; it does not certify asymptotic divergence. The \emph{present field} ablation keeps the controller unchanged except for the field used in the prediction, replacing $Q_i^{(t+1)}$ in equation~\eqref{eq:response} by $Q_i^{(t)}$, the field that produced the present belief. For the growth rates of Fig.~\ref{fig:law}b and Supplementary Note~3, we decoded with a uniform memory strength and a limit of 3,000 iterations, selecting about 200 unconverged trajectories per code and strength where available (the numbers examined are given in Supplementary Note~3). For each selected trajectory, we tracked the largest belief magnitude over all variables (stopping when it exceeds $10^{200}$) and defined the growth rate as the mean slope of the logarithm of this magnitude over the last quarter of the record. A trajectory counts as growing if its rate exceeds $10^{-3}$ per iteration; the fractions quoted change by at most four percentage points when this threshold is halved or doubled. The exact certificates of the reinforcing channels are described in Supplementary Note~2.
+
+\subsection{Evaluation protocol}
+
+Rates are reported per shot with exact (Clopper--Pearson) 95\% intervals; the diagnostic tables of Supplementary Note~3 use Wilson intervals. Rates per round are $1-(1-P_{\rm L})^{1/T}$, computed via this geometric conversion as a comparative reporting convention across circuit depths $T$ rather than as a measured hazard per round (Supplementary Information). Decoders compared at a given operating point decode the same samples, with two exceptions at $p=0.4\%$ on the bivariate bicycle codes: the comparison of the ensemble with Relay-BP-5 used its own samples of 48,000 shots, and TEMPO-BP and Relay-BP-1 were compared on fixed matched subsets of 10,000 (BB-72) and 5,000 (gross code) shots. Paired comparisons use the exact two-sided McNemar test on discordant shots, with Holm correction within families that Supplementary Table~2 lists with their sizes and status. Only the comparisons on LP20, Kasai-96 and Mitten-540 were fixed in a dated plan before the corresponding shots were collected. The other families were defined after data had been seen and are exploratory: the ten comparisons at $p=0.4\%$ on the bivariate bicycle codes, the comparisons of TEMPO-BP with Relay-BP-1 and with BP, those of the ensemble with Relay-BP-5 at the other error rates, and those on Coset-128. A test that does not reject is not taken as evidence of equivalence. Three cohort-construction conventions apply to the transfer tests: the center points of the LP20 and Kasai-96 scans reuse an earlier run and lie outside the Holm families; the center point of Mitten-540 was chosen from a pilot scan with Relay-BP-5 alone; and for Coset-128 the counts quoted are those of 10,000 pooled shots per point, whereas paired tests use the 8,000 that were collected after a first sample of 2,000 had been examined.
+
+Decoding effort is counted in executed BP iterations, including warm-up iterations and every Relay-BP leg. In a fully parallel hardware decoder a message-passing iteration takes a fixed number of clock cycles~\cite{muller2025relay}. The hardware model in Supplementary Note~5 assigns additional controller cycles every $K$ iterations (modeled analytically rather than measured on hardware, and omitted from raw BP iteration counts~\cite{tang2026hierarchical}). For an ensemble we report its depth, the maximum over members of their iteration counts, which measures completion time in units of a common iteration cost under ideal concurrent execution and is bounded by the per-member limit. The total number of iterations summed over members is reported separately (Supplementary Table~7). Wall-clock times were measured separately from the accuracy runs with a single worker process and one thread on an AMD Ryzen Threadripper PRO 9995WX (Ubuntu 24.04, Python 3.13, Rust decoder core in double precision), on 100 to 10,000 inputs per decoder and code as given in Supplementary Table~4. These timings compare our implementation of TEMPO-BP with the public implementations of the baselines.

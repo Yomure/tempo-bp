@@ -1,0 +1,58 @@
+{
+  "vendor/lp20_kasai/sgam_qldpc_circuit_codes.py": {
+    "source": "reproduce/runners/lp20_kasai/scripts/sgam_qldpc_circuit_codes.py",
+    "sha256": "3d1fc5c2c540b37624e44bc2a6c1c4c1e4043daf593b5d1196e2889cd7a9ccde"
+  },
+  "vendor/lp20_kasai/sgam_qldpc_pilot_codes.py": {
+    "source": "reproduce/runners/lp20_kasai/scripts/sgam_qldpc_pilot_codes.py",
+    "sha256": "be688bd6ab8371fb315a3122b63e6c10e48fe900c1ad847536ced7498189ad42"
+  },
+  "vendor/coset128/sgam_qldpc_circuit_codes.py": {
+    "source": "reproduce/runners/coset128_n10000/scripts/sgam_qldpc_circuit_codes.py",
+    "sha256": "a76a9ef0ceb084b805a810dffe20849eb8f41460bf5faef950c1b7b9037e00dd"
+  },
+  "vendor/coset128/sgam_qldpc_pilot_codes.py": {
+    "source": "reproduce/runners/coset128_n10000/scripts/sgam_qldpc_pilot_codes.py",
+    "sha256": "c674aa254d84e2f9d4402edd7204e9ea45240c803b33f91184ce6a5e5c5b2295"
+  },
+  "vendor/coset128/data/coset128_author_code.json": {
+    "source": "reproduce/runners/coset128_n10000/scripts/data/coset128_author_code.json",
+    "sha256": "b027f5074b43e0e114eb83afd4fadf03bc96b2efbe5d72465d7e7ff05d58c033"
+  },
+  "vendor/mitten/scripts/mitten540_circuit_adapter.py": {
+    "source": "data/mitten/provenance/releases/scripts/mitten540_circuit_adapter.py",
+    "sha256": "8ac009380ac66b74a645d0c03cfefb3e425cc5933eb06dc80d45f99d411940e8"
+  },
+  "vendor/mitten/scripts/sgam_qldpc_pilot_codes.py": {
+    "source": "data/mitten/provenance/releases/scripts/sgam_qldpc_pilot_codes.py",
+    "sha256": "c674aa254d84e2f9d4402edd7204e9ea45240c803b33f91184ce6a5e5c5b2295"
+  },
+  "vendor/noise.py": {
+    "source": "reproduce/frozen_core/src/relay_bp/stim/noise.py",
+    "sha256": "543f3f13e41ad99615f890e1c39da7f7de99580b13e7eeab74b3278af7029f08"
+  },
+  "vendor/dem.py": {
+    "source": "python/tempo_bp/dem.py",
+    "sha256": "3b2d4a8f3238f010972611c47f88e6291ce8d2544ee579186404654317ea64a3"
+  },
+  "vendor/mitten/docs/experiments/data/mitten540_design_20261110/upstream/processor_codes/mitten/[[540,108,18]]/Lx.npy": {
+    "source": "data/mitten/provenance/releases/docs/experiments/data/mitten540_design_20261110/upstream/processor_codes/mitten/[[540,108,18]]/Lx.npy",
+    "sha256": "a7e360c664cc2e8b7de7efed7a2efbea3694bc07e6523a519b1499417c2f5947"
+  },
+  "vendor/mitten/docs/experiments/data/mitten540_design_20261110/upstream/processor_codes/mitten/[[540,108,18]]/Lz.npy": {
+    "source": "data/mitten/provenance/releases/docs/experiments/data/mitten540_design_20261110/upstream/processor_codes/mitten/[[540,108,18]]/Lz.npy",
+    "sha256": "ce65dfdc913ba23efa1c9a78875f4f0f39862346a99aca7b0346872e682a9bbc"
+  },
+  "vendor/mitten/docs/experiments/data/mitten540_design_20261110/upstream/processor_codes/mitten/[[540,108,18]]/hook_free_SE_cycle_schedule.json": {
+    "source": "data/mitten/provenance/releases/docs/experiments/data/mitten540_design_20261110/upstream/processor_codes/mitten/[[540,108,18]]/hook_free_SE_cycle_schedule.json",
+    "sha256": "761e8e89b3a61ea11b45eaf7da5023560b2ab7160de0f38abe6ed5f4cad5ec3b"
+  },
+  "vendor/mitten/docs/experiments/data/mitten540_design_20261110/upstream/processor_codes/mitten/[[540,108,18]]/Hz.npy": {
+    "source": "data/mitten/provenance/releases/docs/experiments/data/mitten540_design_20261110/upstream/processor_codes/mitten/[[540,108,18]]/Hz.npy",
+    "sha256": "a2e1f5dffadb5138c6b01a0874f394b8f6675adee07ccce6e96b5436121de314"
+  },
+  "vendor/mitten/docs/experiments/data/mitten540_design_20261110/upstream/processor_codes/mitten/[[540,108,18]]/Hx.npy": {
+    "source": "data/mitten/provenance/releases/docs/experiments/data/mitten540_design_20261110/upstream/processor_codes/mitten/[[540,108,18]]/Hx.npy",
+    "sha256": "93e3852d9e2296f67f98b7946bae4b90209c86f246f5c3475286c74c1bfa8a21"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "code": "lp20",
+  "T": 8,
+  "seed": 20261113,
+  "batch": 32,
+  "index": 3,
+  "cap": 1600,
+  "used": 52,
+  "stopamp": 1e+100,
+  "peak": 3373.7142475154637,
+  "unsatisfied": 0,
+  "runaway_probe": false,
+  "H_sha256": "3f08fae9a1c0d78a290b78a2aa15ca323763260718dd45672767652e4e6250ee",
+  "probe_sha256": "384d5a0734e92bef49dd074ca8df02d85f535d0cf91cd0e009d46ba870718919",
+  "qualified_rate": null,
+  "certificate": false,
+  "limit": "One prespecified finite diagnostic only; no incidence, logical result, attraction or absence inference.",
+  "observed_later_syndrome_stop": null,
+  "seconds": 0.3584322929382324
+}

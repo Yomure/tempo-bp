@@ -1,0 +1,49 @@
+\begingroup\SItablefont
+\begin{longtable}{@{}l r l r r r r r l@{}}
+\caption{Isolated single-worker timing on all codes.}\label{tab:S4}\\
+\toprule
+Code & $p$ (\%) & Decoder & Inputs & Mean (s) & Median (s) & Tail (s) & Mean it. & Latency? \\
+\midrule\endfirsthead
+\toprule
+Code & $p$ (\%) & Decoder & Inputs & Mean (s) & Median (s) & Tail (s) & Mean it. & Latency? \\
+\midrule\endhead
+\bottomrule\endfoot
+BB-144 & 0.4 & BP & 5,000 & 0.1754 & -- & 1.593 (P99) & 1200 & yes \\
+ & 0.4 & Mem-BP & 5,000 & 0.1005 & -- & 1.358 (P99) & 811.6 & yes \\
+ & 0.4 & DMem-BP & 5,000 & 0.2695 & -- & 1.681 (P99) & 1637 & yes \\
+ & 0.4 & DMem-warm & 5,000 & 0.0862 & -- & 1.687 (P99) & 517.4 & yes \\
+ & 0.4 & TEMPO-static & 5,000 & 0.1504 & -- & 1.283 (P99) & 1244 & yes \\
+ & 0.4 & BP+OSD+CS-10 & 5,000 & 0.0621 & -- & 0.2104 (P99) & -- & yes \\
+ & 0.4 & Relay-BP-1 & 5,000 & 0.02641 & -- & 0.3745 (P99) & 159 & yes \\
+ & 0.4 & Relay-BP-5 & 5,000 & 0.08716 & -- & 1.471 (P99) & 517.8 & yes \\
+ & 0.4 & TEMPO-BP & 5,000 & 0.01919 & -- & 0.2561 (P99) & 90.59 & yes \\
+ & 0.4 & TEMPO ensemble & 5,000 & 0.1592 & -- & 2.138 (P99) & 807.9 & no (serial sum) \\
+BB-72 & 0.4 & BP & 10,000 & 0.02225 & -- & 0.4279 (P99) & 546.3 & yes \\
+ & 0.4 & Mem-BP & 10,000 & 0.004051 & -- & 0.106 (P99) & 111.1 & yes \\
+ & 0.4 & DMem-BP & 10,000 & 0.005302 & -- & 0.1246 (P99) & 125.7 & yes \\
+ & 0.4 & DMem-warm & 10,000 & 0.00214 & -- & 0.01308 (P99) & 51.27 & yes \\
+ & 0.4 & TEMPO-static & 10,000 & 0.01061 & -- & 0.3995 (P99) & 266.1 & yes \\
+ & 0.4 & BP+OSD+CS-10 & 10,000 & 0.00209 & -- & 0.01256 (P99) & -- & yes \\
+ & 0.4 & Relay-BP-1 & 10,000 & 0.0009261 & -- & 0.01017 (P99) & 21.47 & yes \\
+ & 0.4 & Relay-BP-5 & 10,000 & 0.004406 & -- & 0.03948 (P99) & 102.4 & yes \\
+ & 0.4 & TEMPO-BP & 10,000 & 0.003528 & -- & 0.03969 (P99) & 69.43 & yes \\
+ & 0.4 & TEMPO ensemble & 10,000 & 0.01427 & -- & 0.1811 (P99) & 269.3 & no (serial sum) \\
+LP20 & 0.175 & BP & 100 & 5.575 & 0.5208 & 29.76 (P95) & -- & yes \\
+ & 0.175 & Relay-BP-5 & 100 & 46.01 & 58.52 & 60.26 (P95) & -- & yes \\
+ & 0.175 & TEMPO-BP & 100 & 0.3894 & 0.1643 & 0.7359 (P95) & -- & yes \\
+ & 0.175 & TEMPO ensemble & 100 & 5.218 & 3.471 & 14.18 (P95) & -- & no (serial sum) \\
+Kasai-96 & 0.06875 & BP & 100 & 2.955 & 0.1604 & 15.64 (P95) & -- & yes \\
+ & 0.06875 & Relay-BP-5 & 100 & 5.144 & 1.102 & 29.07 (P95) & -- & yes \\
+ & 0.06875 & TEMPO-BP & 100 & 0.4382 & 0.1148 & 0.9191 (P95) & -- & yes \\
+ & 0.06875 & TEMPO ensemble & 100 & 5.56 & 2.699 & 21.48 (P95) & -- & no (serial sum) \\
+Coset-128 & 0.4 & BP & 100 & 0.8585 & 0.08177 & 2.559 (P95) & -- & yes \\
+ & 0.4 & Relay-BP-5 & 100 & 0.7071 & 0.1097 & 4.826 (P95) & -- & yes \\
+ & 0.4 & TEMPO-BP & 100 & 0.1617 & 0.01403 & 1.044 (P95) & -- & yes \\
+ & 0.4 & TEMPO ensemble & 100 & 1.047 & 0.4402 & 4.666 (P95) & -- & no (serial sum) \\
+Mitten-540 & 0.1125 & BP & 100 & 2.069 & 0.2167 & 15.44 (P95) & -- & yes \\
+ & 0.1125 & Relay-BP-5 & 100 & 9.98 & 5.795 & 31.21 (P95) & -- & yes \\
+ & 0.1125 & TEMPO-BP & 100 & 0.2901 & 0.1112 & 0.6954 (P95) & -- & yes \\
+ & 0.1125 & TEMPO ensemble & 100 & 4.159 & 2.586 & 13.63 (P95) & -- & no (serial sum) \\
+\end{longtable}
+\par\vspace{2pt}\SItablenotefont All times are over the stated fixed inputs, measured with one worker and one thread. Transfer timings use 100 reused inputs per code and decoder. ``Tail'' is the 99th percentile for the bivariate bicycle codes and the 95th percentile for the transfer codes. Ensemble times sum the serial member calls (10 or 15 members) and are not parallel ensemble latencies. Medians are unavailable for the bivariate bicycle records. On the gross code (BB-144), TEMPO-BP is faster in isolated single-worker runtime than BP+OSD+CS-10; on BB-72 the order reverses. BP+OSD+CS-10 was not run in the transfer timing comparison.\par
+\endgroup

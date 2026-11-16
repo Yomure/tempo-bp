@@ -1,0 +1,2 @@
+syndromes,seeds,spearman,code,code_label,p,circuit_source,producer_source,rate_q01,rate_q99,mean_time_q01,mean_time_q99,mean_time_ratio,hill_50,hill_30,hill_20,population_slopes
+400,128,0.985757593144059,bb144,gross,0.004,examples/circuits/bb144_memory_x_p0.004.stim,research/mechanism/escape.py,8.179723703297916e-05,0.05107811699152037,19.580390625,12271.976863849672,626.7483166643756,0.7749242287002623,0.7748308004980741,0.7948262934244353,-0.9127;-0.7425;-0.7206;-0.7642;-0.9497

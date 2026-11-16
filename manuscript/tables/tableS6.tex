@@ -1,0 +1,20 @@
+\begin{table}[!htbp]\SItablefont
+\caption{Estimated decoding time of one 6-round window on BB-72.}\label{tab:S6}
+{\centering
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}r rrr rrr rrr@{}}
+\toprule
+ & \multicolumn{3}{c}{TEMPO-BP} & \multicolumn{3}{c}{TEMPO ensemble} & \multicolumn{3}{c}{Relay-BP-5} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+$p$ (\%) & mean & P99 & limit & mean & P99 & limit & mean & P99 & limit \\
+\midrule
+0.2 & 0.22 & 1.00 & 270 & 0.57 & 4.27 & 86.78 & 0.76 & 3.17 & 433.92 \\
+0.3 & 0.60 & 5.05 & 270 & 1.34 & 13.25 & 86.78 & 1.29 & 8.45 & 433.92 \\
+0.4 & 1.83 & 23.52 & 270 & 3.03 & 52.66 & 86.78 & 2.40 & 19.87 & 433.92 \\
+0.5 & 4.23 & 93.67 & 270 & 6.65 & 86.78 & 86.78 & 4.91 & 49.13 & 433.92 \\
+0.6 & 9.09 & 270 & 270 & 12.97 & 86.78 & 86.78 & 9.82 & 108.49 & 433.92 \\
+\bottomrule
+\end{tabular}\par}
+\par\vspace{2pt}\SItablenotefont
+Decoding time of one window in $\mu$s, not per syndrome round. The window is 6 rounds. The mean and 99th percentile are over shots; ``limit'' is the iteration cap times the per-iteration time. Per-iteration times are 27~ns for TEMPO-BP ($c_{\rm hw}=2$, $K=8$), 48~ns for the ensemble ($K=1$), and 24~ns for Relay-BP-5. The ensemble uses the ideal parallel depth, the per-shot maximum over members, not a serial sum. Dividing a window time by 6 gives an amortized time per round, not a latency. With $c_{\rm hw}=4$ the TEMPO-BP entries rise by 11\% and the ensemble entries by 50\%. These are estimates, not measurements of a TEMPO-BP implementation; assumptions are in Supplementary Note~5.
+\end{table}

@@ -1,0 +1,91 @@
+{
+  "uniform_gamma": [
+    -0.3,
+    -0.2,
+    -0.1,
+    -0.05,
+    0,
+    0.025,
+    0.05,
+    0.075,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "points": {
+    "bb144": {
+      "p": 0.004,
+      "shots": 10000,
+      "cap": 10000,
+      "profile": "bb144"
+    },
+    "bb72": {
+      "p": 0.004,
+      "shots": 10000,
+      "cap": 10000,
+      "profile": "bb72"
+    },
+    "lp20": {
+      "p": 0.00175,
+      "shots": 2000,
+      "cap": 3000,
+      "profile": "bb144"
+    },
+    "kasai": {
+      "p": 0.0006875,
+      "shots": 2000,
+      "cap": 3000,
+      "profile": "bb144"
+    },
+    "mitten540": {
+      "p": 0.001125,
+      "shots": 2000,
+      "cap": 3000,
+      "profile": "bb144"
+    },
+    "coset128": {
+      "p": 0.004,
+      "shots": 10000,
+      "cap": 3000,
+      "profile": "bb144"
+    }
+  },
+  "map": {
+    "c": [
+      -0.1,
+      0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5
+    ],
+    "w": [
+      0,
+      0.2,
+      0.4,
+      0.6,
+      0.85,
+      1.2
+    ],
+    "shots": 4000,
+    "cap": 3000,
+    "confirmation_shots": 10000,
+    "confirmation_cap": 10000,
+    "selection": "lowest observed strict logical failure count; ties by not-converged count then lexicographic arm name; confirm top3 on independent shared cohort"
+  },
+  "statistics": {
+    "rates": "Wilson95",
+    "ablation_mcnemar_family": "7 non-TEMPO arms within each of3 codes; Holm",
+    "uniform_best": "descriptive selected grid minimum, not an independently optimized gamma",
+    "paired_ratio": "20,000 paired multinomial bootstrap replicates, percentile95; base seed20261118 plus index in sorted completed-arm list; actual seed saved per comparison; omit and count zero-reference-denominator ratio replicates; no fold claims unless both counts>=20"
+  },
+  "sample_seed_uniform_ablation": 20261113,
+  "sample_seed_map_discovery": 20261116,
+  "sample_seed_map_confirmation": 20261117,
+  "decoder_seed": 0
+}

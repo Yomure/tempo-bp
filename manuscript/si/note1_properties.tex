@@ -1,0 +1,244 @@
+\section*{Supplementary Note 1\quad Properties of the TEMPO-BP update}
+\addcontentsline{toc}{section}{Supplementary Note 1: Properties of the TEMPO-BP update}
+
+This note states and proves the properties of the update that Methods uses.  The
+statements concern the decoder map in exact arithmetic rather than establishing logical failure rates, global convergence or general detector-graph stability.
+The loop-gain law and its certificates on named detector graphs are the subject
+of Supplementary Note~2.
+
+\subsection*{1.1 Notation and one iteration}
+
+The iteration is the memory min-sum update shared with Mem-BP and
+Relay-BP~\cite{kuo2022exploiting,muller2025relay}.  Let $H\in\mathbb F_2^{M\times N}$ have rows indexed by checks $a$ and columns by
+variables $i$, let $\mathcal N(a)$ be the variables adjacent to $a$, let
+$\mathcal M(i)$ be the checks adjacent to $i$, and let $d_i=|\mathcal M(i)|$.
+The prior log-likelihood ratio of variable $i$ is
+$L_i=\ln[(1-p_i)/p_i]$.  For a free variable $i$ and iteration $t\ge1$, the
+normalized min-sum check update is
+\begin{equation}\label{eq:si-check}
+m_{a\to i}^{(t)}
+=(-1)^{s_a}\prod_{j\in\mathcal N(a)\setminus i}\operatorname{sgn}\mu_{j\to a}^{(t-1)}
+\cdot\min_{j\in\mathcal N(a)\setminus i}\bigl|\mu_{j\to a}^{(t-1)}\bigr|,
+\end{equation}
+with normalization $\alpha=1$ throughout.  The memory-weighted prior, posterior,
+extrinsic message and hard decision are
+\begin{align}
+\Lambda_i^{(t)}&=(1-\gamma_i^{(t)})L_i+\gamma_i^{(t)}R_i^{(t-1)},\label{eq:si-prior}\\
+R_i^{(t)}&=\Lambda_i^{(t)}+Q_i^{(t)},\qquad
+Q_i^{(t)}=\sum_{a\in\mathcal M(i)}m_{a\to i}^{(t)},\label{eq:si-posterior}\\
+\mu_{i\to a}^{(t)}&=R_i^{(t)}-m_{a\to i}^{(t)},\qquad
+\hat e_i^{(t)}=\mathbb 1\bigl[R_i^{(t)}\le0\bigr].\label{eq:si-message}
+\end{align}
+We write $D_i^{(t)}=R_i^{(t)}-L_i$ for the displacement of the belief from its
+prior.  The initial state is $m^{(0)}=0$, $\mu_{i\to a}^{(0)}=R_i^{(0)}=L_i$ (or, if $W>0$ warm-up iterations of plain BP with $\gamma\equiv0$ are run first without converging, the main stage retains the warm-up beliefs as $R_i^{(0)}$, resets $m^{(0)}=0$ and $\mu_{i\to a}^{(0)}=L_i$, and draws the main-stage memory strengths $\gamma_i^{(1)}\sim\mathcal U[\gamma^-,\gamma^+)\subseteq\Gamma$).
+A weight-one check is peeled before message passing; the propositions below
+concern free variables, and fixed variables are never updated by the controller.
+The decoder stops at the first $t$ with $H\hat e^{(t)}=s$.
+
+The controller runs after main-stage iteration $t$ ($1\le t\le I_{\max}-W$) only if the iteration did not converge,
+at least one further iteration is allowed, and $t$ is a multiple of the update
+interval $K$ (warm-up iterations are not counted); on all other main-stage iterations, $\gamma_i^{(t+1)}=\gamma_i^{(t)}$.  It computes the next check
+field
+\begin{equation}\label{eq:si-field}
+Q_i^{(t+1)}=\sum_{a\in\mathcal M(i)}m_{a\to i}^{(t+1)}
+\end{equation}
+from the current $\mu^{(t)}$, and stores $m^{(t+1)}$ so that iteration $t+1$
+does not recompute it.  With
+\begin{equation}\label{eq:si-kappa}
+\rho_i^{(t)}=\frac1{d_i}\sum_{a\in\mathcal M(i)}z_a^{(t)},\qquad
+c_i^{(t)}=\tanh\!\frac{|R_i^{(t)}|}{T_{\rm conf}},\qquad
+g_i^{(t)}=(1-\beta)+\beta\rho_i^{(t)},
+\end{equation}
+where $z^{(t)}=s\oplus H\hat e^{(t)}$ and $\rho_i=0$ if $d_i=0$, the step size is
+\begin{equation}\label{eq:si-step}
+\kappa_i^{(t)}=\operatorname{clip}_{[0,1]}\!\bigl(\kappa_0\,c_i^{(t)}g_i^{(t)}\bigr).
+\end{equation}
+The target belief and the unconstrained memory strength are
+\begin{equation}\label{eq:si-target}
+U_i^{(t)}=-\zeta\tanh\!\frac{R_i^{(t)}}{T_{\rm tgt}},\qquad
+\gamma_i^\star=
+\begin{cases}
+\gamma_i^{(t)}, & |D_i^{(t)}|<\epsilon,\\[2pt]
+\dfrac{U_i^{(t)}-L_i-Q_i^{(t+1)}}{D_i^{(t)}}, & \text{otherwise},
+\end{cases}
+\end{equation}
+and the update is
+\begin{equation}\label{eq:si-update}
+\bar\gamma_i=\Pi_\Gamma(\gamma_i^\star),\qquad
+\gamma_i^{(t+1)}=\Pi_\Gamma\!\Bigl((1-\kappa_i^{(t)})\gamma_i^{(t)}
++\kappa_i^{(t)}\bar\gamma_i\Bigr),
+\end{equation}
+where $\Gamma=[\gamma_{\min},\gamma_{\max}]$ and
+$\Pi_\Gamma(x)=\min(\max(x,\gamma_{\min}),\gamma_{\max})$.  All variables are
+updated from the state after iteration $t$, independently of one another.
+
+\subsection*{1.2 The propositions}
+
+\begin{proposition}[Exact one-step response]\label{prop:response}
+Suppose the controller has updated the memory strengths after iteration $t$ and
+iteration $t+1$ uses the stored messages $m^{(t+1)}$.  Then, in exact arithmetic,
+\begin{equation}\label{eq:si-response}
+R_i^{(t+1)}=L_i+Q_i^{(t+1)}+\gamma_i^{(t+1)}D_i^{(t)}
+\end{equation}
+for every free variable $i$.
+\end{proposition}
+
+\begin{proof}
+Iteration $t+1$ uses the stored check messages, so its message sum is exactly
+$Q_i^{(t+1)}$ of \eqref{eq:si-field}.  By \eqref{eq:si-prior},
+$\Lambda_i^{(t+1)}=(1-\gamma_i^{(t+1)})L_i+\gamma_i^{(t+1)}R_i^{(t)}
+=L_i+\gamma_i^{(t+1)}(R_i^{(t)}-L_i)$.  Adding $Q_i^{(t+1)}$ gives
+\eqref{eq:si-response}.
+\end{proof}
+
+The response is affine in $\gamma_i^{(t+1)}$ with slope $D_i^{(t)}$ and
+intercept $L_i+Q_i^{(t+1)}$.  This relation is an exact algebraic identity rather than a local linearization: the
+stored check field is the field that the decoder would have computed at
+iteration $t+1$ anyway.  In floating point the implementation accumulates $Q_i$
+and the posterior in the same edge order, but the two sides of
+\eqref{eq:si-response} can still differ by rounding; the identity is exact in the
+arithmetic sense used by the proofs and is the relation the controller solves.
+
+\begin{proposition}[The projected target is the constrained optimum]\label{prop:projection}
+If $|D_i^{(t)}|\ge\epsilon$, then $\bar\gamma_i=\Pi_\Gamma(\gamma_i^\star)$ is
+the unique minimizer over $\gamma\in\Gamma$ of
+\begin{equation}\label{eq:si-objective}
+\bigl(L_i+Q_i^{(t+1)}+\gamma D_i^{(t)}-U_i^{(t)}\bigr)^2 .
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+The objective is a strictly convex quadratic in $\gamma$.  Its unconstrained
+minimizer sets the residual to zero, which is $\gamma_i^\star$ because
+$D_i^{(t)}\ne0$.  The minimizer of a strictly convex one-dimensional function over
+a closed interval is the projection of the unconstrained minimizer onto that
+interval.
+\end{proof}
+
+\paragraph{Corollary (landing).}
+If $|D_i^{(t)}|\ge\epsilon$, $\kappa_i^{(t)}=1$ and $\gamma_i^\star\in\Gamma$, then
+$R_i^{(t+1)}=U_i^{(t)}$: the next belief lands exactly on the target, with magnitude at most $\zeta$ and, when $\zeta>0$ and $R_i^{(t)}\ne0$, the
+opposite sign; it is zero when $\zeta=0$ or $R_i^{(t)}=0$.  With the deployed
+parameters $\kappa_0<1$ and $c_i<1$, so $\kappa_i<1$ and this limiting case does
+not occur; it only fixes the direction of the update.
+
+\begin{proposition}[No additional check-node updates]\label{prop:noextra}
+For any update interval $K\ge1$, if the main stage executes $\tau$ iterations,
+it performs exactly $\tau$ check-node updates.
+\end{proposition}
+
+\begin{proof}
+After an iteration at which the controller runs, the check messages
+$m^{(t+1)}$ are computed once and stored; iteration $t+1$ consumes them and does
+not call the check pass.  After every other iteration, iteration $t+1$ computes
+its own check messages.  No look-ahead is made after a converged iteration or
+after the last allowed iteration.  Hence each executed iteration accounts for
+exactly one check pass, whether or not it follows a control step.
+\end{proof}
+
+The look-ahead moves the check pass of iteration $t+1$ to the end of iteration
+$t$.  It does not add a check pass to the run; it changes when the pass is done,
+so that the controller can use its output.
+
+\begin{proposition}[Cost and parallelism]\label{prop:cost}
+Let $E$ be the edge set of the Tanner graph and $N$ and $M$ the numbers of
+variables and checks.  A check pass and a variable pass cost $O(|E|)$; the hard
+decision and the syndrome test cost $O(N)$ and $O(|E|)$, respectively; one
+controller update costs $O(|E|+N)$.  The look-ahead check pass is $O(|E|)$ but
+replaces the next iteration's pass.  Hence a main stage of $\tau$ iterations costs
+$O\bigl(\tau(|E|+N+M)\bigr)$ time and $O(|E|+N+M)$ memory, and each check, variable or
+controller pass is parallelizable across its respective nodes.
+\end{proposition}
+
+\begin{proof}
+The check pass visits each edge once, and the variable pass visits each edge
+once through the prefix and suffix sums.  The controller accumulates
+$Q_i^{(t+1)}$ and the unsatisfied-check count along the same edges, which is
+$O(|E|)$, and performs a constant number of scalar operations per free variable,
+which is $O(N)$.  The syndrome $H\hat e$ is already computed for the stopping
+test, so the controller reuses it rather than computing a second syndrome.  The
+look-ahead check pass is the pass that iteration $t+1$ would otherwise perform.
+Summing over iterations gives the time bound; the stored messages, beliefs and
+memory field give the memory bound.  Check updates are independent across
+checks, variable updates across variables, and controller updates across
+variables once $Q^{(t+1)}$ and $z^{(t)}$ are available.
+\end{proof}
+
+The controller uses $\tanh$, clipping and one scalar division (guarded by
+$|D_i^{(t)}|\ge\epsilon$), so it introduces no message-passing dependency beyond
+the edge sweep.  The controller's edge sweep and scalar operations are costed explicitly in Supplementary Note~5.
+
+\begin{proposition}[Reduction to disordered memory BP]\label{prop:dmem}
+If no controller update is executed in the main stage (for example when
+$K\ge I_{\max}-W$, or when the controller is switched off), then, for the same initial
+interval, random stream, seed, shot index, peeling plan,
+warm start, main-stage initial state, and iteration limit,
+TEMPO-BP and DMem-BP follow the same trajectory iteration by iteration.
+\end{proposition}
+
+\begin{proof}
+Both decoders draw the initial memory field from the same stream and the same
+interval.  With no update, $\gamma_i$ keeps that value.  The check pass,
+variable pass, hard decision and stopping rule are the same functions of the
+same state, so induction on the iteration gives the claim.
+\end{proof}
+
+The implementation has a unit test comparing the two modes, and the finite-sample
+identity check described in Supplementary Note~3 compares the research copy with
+the production decoder on 3,000 adaptive and 600 static shots of each bivariate
+bicycle code.
+
+\begin{proposition}[Locality for $\beta=1$]\label{prop:locality}
+If $\beta=1$ and every check adjacent to variable $i$ is satisfied after
+iteration $t$, then $\kappa_i^{(t)}=0$ and $\gamma_i$ is unchanged.  The
+controller then acts only on the first neighborhood of the unsatisfied checks.
+\end{proposition}
+
+\begin{proof}
+With $\beta=1$, $g_i^{(t)}=\rho_i^{(t)}$.  If all adjacent checks are satisfied,
+$\rho_i^{(t)}=0$, hence $g_i=0$ and $\kappa_i=0$.  The implementation skips the
+variable when $\kappa_i=0$, so $\gamma_i$ is unchanged.  A variable with
+$\kappa_i>0$ must have at least one unsatisfied adjacent check.
+\end{proof}
+
+Both single-run configurations selected for the paper have $\beta<1$ (0.801 for the gross
+code and 0.941 for BB-72), so in the deployed decoder variables outside
+the first neighborhood take the small step $\kappa_0c_i(1-\beta)$ rather than
+exactly zero.  Proposition~\ref{prop:locality} is the $\beta=1$ limit, not a
+description of the deployed locality.
+
+\subsection*{1.3 Scope and implementation audit}
+
+Propositions~\ref{prop:response}--\ref{prop:locality} are exact statements about
+one update or one run of the implemented map.  Graph-specific dynamics, convergence-time scaling, multi-code empirical performance and hardware costs are treated in Supplementary Notes~2--5.
+
+The implementation has the following qualifications.
+\begin{itemize}
+\item \emph{Target magnitude.}  The code forms
+$U_i=-\zeta\tanh(R_i/T_{\rm tgt})$, so $|U_i|\le\zeta$, with equality possible
+when the floating-point $\tanh$ saturates. For finite inputs and $\zeta>0$, the strict
+inequality holds in exact arithmetic; the non-strict bound also covers
+floating-point saturation.
+\item \emph{Outer projection.}  The code applies
+$\operatorname{clip}_{[\gamma_{\min},\gamma_{\max}]}$ to the blended value in
+\eqref{eq:si-update}.  In exact arithmetic this second projection is inactive,
+because a convex combination of two points of $\Gamma$ lies in $\Gamma$; the
+implementation keeps it as a floating-point guard.  Proposition~\ref{prop:projection}
+concerns $\bar\gamma_i$, not this redundant outer clip.
+\item \emph{Look-ahead accounting.}  Methods describes the look-ahead as one of
+four controller steps.  It is a full check pass, but it is the pass that the next
+iteration would have performed; Proposition~\ref{prop:noextra} counts it as that
+iteration's pass, and Proposition~\ref{prop:cost} counts the controller's own
+edge sweep as the added work.
+\item \emph{Free variables only.}  Peeled variables are fixed before the run, are
+not updated by the controller, and are reported with a $\pm\infty$ posterior
+marker that never enters the arithmetic.  All propositions are restricted to
+free variables.
+\item \emph{Floating point.}  The implementation forms the extrinsic messages
+from prefix and suffix sums rather than by subtracting $m_{a\to i}$ from $R_i$.
+This is equivalent in exact arithmetic and differs by rounding in floating point;
+the affine response is the relation solved by the controller, not a bitwise
+identity for every stored posterior.
+\end{itemize}
+The finite-sample identity and the overflow-continuation caveat for the research
+copy are documented in Supplementary Note~3.

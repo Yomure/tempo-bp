@@ -1,0 +1,4 @@
+-e .[stim]
+ldpc
+stimbposd
+maturin>=1.7,<2.0

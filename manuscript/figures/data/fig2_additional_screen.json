@@ -1,0 +1,267 @@
+{
+  "sampler_seed": 777,
+  "n": 128,
+  "cap": 300,
+  "criterion": "BP unconverged at 300, uniform +0.1 also unconverged at 300 with final median amplitude >1e10; then require TEMPO seed 0 convergence after 50 and no later than 300 and uniform -0.1 nonconvergence. Choose the lowest sample index among eligible cases. Bounded additional illustrative search; no claim of representative selection.",
+  "BP_unconverged": 24,
+  "records": [
+    {
+      "sample_index": 2,
+      "BP_final_median": 41.382831390888654,
+      "BP_final_max": 218.4319423649715,
+      "positive_final_median": 173.76098988143627,
+      "positive_final_max": 1783.550816815502,
+      "positive_converged": false
+    },
+    {
+      "sample_index": 4,
+      "BP_final_median": 868.4281224157378,
+      "BP_final_max": 3090.0435096497076,
+      "positive_final_median": 378.4762211297417,
+      "positive_final_max": 1579.2118200445288,
+      "positive_converged": true
+    },
+    {
+      "sample_index": 5,
+      "BP_final_median": 216.6360449842233,
+      "BP_final_max": 651.0889041601417,
+      "positive_final_median": 2.9667868842574993e+21,
+      "positive_final_max": 1.0382360099592067e+22,
+      "positive_converged": false
+    },
+    {
+      "sample_index": 14,
+      "BP_final_median": 41.78469347004357,
+      "BP_final_max": 200.07529697014402,
+      "positive_final_median": 920638221538.2891,
+      "positive_final_max": 1841276444476.6216,
+      "positive_converged": true
+    },
+    {
+      "sample_index": 15,
+      "BP_final_median": 68.31684614237673,
+      "BP_final_max": 212.4358453404052,
+      "positive_final_median": 532040.4785449917,
+      "positive_final_max": 1415795.1164196527,
+      "positive_converged": true
+    },
+    {
+      "sample_index": 31,
+      "BP_final_median": 59.81193391990153,
+      "BP_final_max": 257.38259613142594,
+      "positive_final_median": 278.807677546871,
+      "positive_final_max": 1049.5132446348377,
+      "positive_converged": true
+    },
+    {
+      "sample_index": 46,
+      "BP_final_median": 62.91849388567576,
+      "BP_final_max": 276.92515145708103,
+      "positive_final_median": 295.408121339197,
+      "positive_final_max": 3489.4204767617243,
+      "positive_converged": false
+    },
+    {
+      "sample_index": 47,
+      "BP_final_median": 67.00207776457583,
+      "BP_final_max": 256.857522992617,
+      "positive_final_median": 264.65233190695096,
+      "positive_final_max": 3128.712572121348,
+      "positive_converged": false
+    },
+    {
+      "sample_index": 49,
+      "BP_final_median": 2222.2121948488075,
+      "BP_final_max": 7338.54955229188,
+      "positive_final_median": 152.64861692866538,
+      "positive_final_max": 573.2262370682471,
+      "positive_converged": true
+    },
+    {
+      "sample_index": 59,
+      "BP_final_median": 86.02492470674936,
+      "BP_final_max": 343.3045703527746,
+      "positive_final_median": 195.87770511400032,
+      "positive_final_max": 1157.6437810059153,
+      "positive_converged": true
+    },
+    {
+      "sample_index": 60,
+      "BP_final_median": 1386.6233892236073,
+      "BP_final_max": 4994.25435305397,
+      "positive_final_median": 1.6994152612825469e+22,
+      "positive_final_max": 5.57447772243993e+22,
+      "positive_converged": false
+    },
+    {
+      "sample_index": 62,
+      "BP_final_median": 59.310250578807796,
+      "BP_final_max": 201.52500949124337,
+      "positive_final_median": 123.2445139936111,
+      "positive_final_max": 937.4672144071108,
+      "positive_converged": false
+    },
+    {
+      "sample_index": 67,
+      "BP_final_median": 64.87996906754778,
+      "BP_final_max": 294.05308965194104,
+      "positive_final_median": 229.62867346269968,
+      "positive_final_max": 2323.8271489006243,
+      "positive_converged": true
+    },
+    {
+      "sample_index": 72,
+      "BP_final_median": 66.21695507324301,
+      "BP_final_max": 292.6451848714528,
+      "positive_final_median": 277.8274795098989,
+      "positive_final_max": 2459.741744018267,
+      "positive_converged": true
+    },
+    {
+      "sample_index": 74,
+      "BP_final_median": 89.08299057047957,
+      "BP_final_max": 305.38099696236475,
+      "positive_final_median": 3028611470980225.0,
+      "positive_final_max": 9085834412945916.0,
+      "positive_converged": false
+    },
+    {
+      "sample_index": 75,
+      "BP_final_median": 62.04518598845056,
+      "BP_final_max": 259.20298105245956,
+      "positive_final_median": 2785.85466140965,
+      "positive_final_max": 8263.589749957577,
+      "positive_converged": true
+    },
+    {
+      "sample_index": 84,
+      "BP_final_median": 53.57035277637579,
+      "BP_final_max": 229.33382661389535,
+      "positive_final_median": 139.36770724418102,
+      "positive_final_max": 1525.9646594998198,
+      "positive_converged": false
+    },
+    {
+      "sample_index": 85,
+      "BP_final_median": 48.69862133389576,
+      "BP_final_max": 204.31322248065615,
+      "positive_final_median": 165.70616236951196,
+      "positive_final_max": 1822.8696118770558,
+      "positive_converged": false
+    },
+    {
+      "sample_index": 90,
+      "BP_final_median": 55.74679663220694,
+      "BP_final_max": 256.06120091908707,
+      "positive_final_median": 265.58391231796463,
+      "positive_final_max": 1553.7359531029088,
+      "positive_converged": true
+    },
+    {
+      "sample_index": 92,
+      "BP_final_median": 674.1089287272339,
+      "BP_final_max": 1777.01722103183,
+      "positive_final_median": 2.0156332969567495e+22,
+      "positive_final_max": 4.955323530788512e+22,
+      "positive_converged": false
+    },
+    {
+      "sample_index": 110,
+      "BP_final_median": 53.08189339356013,
+      "BP_final_max": 263.0403387402863,
+      "positive_final_median": 195.60407255829983,
+      "positive_final_max": 2282.0128385390767,
+      "positive_converged": false
+    },
+    {
+      "sample_index": 111,
+      "BP_final_median": 59.72782246249154,
+      "BP_final_max": 219.20156731231938,
+      "positive_final_median": 195.5637324818371,
+      "positive_final_max": 1698.9341549802743,
+      "positive_converged": true
+    },
+    {
+      "sample_index": 115,
+      "BP_final_median": 41.51158950679288,
+      "BP_final_max": 212.62752458707845,
+      "positive_final_median": 94.78563100619202,
+      "positive_final_max": 929.9163052899135,
+      "positive_converged": false
+    },
+    {
+      "sample_index": 117,
+      "BP_final_median": 19.433190032955874,
+      "BP_final_max": 106.15556148545191,
+      "positive_final_median": 176.3834797118129,
+      "positive_final_max": 1704.619934477501,
+      "positive_converged": false
+    }
+  ],
+  "candidate_followups_seed0": [
+    {
+      "sample_index": 5,
+      "TEMPO": {
+        "iterations": 199,
+        "converged": true,
+        "median_amplitude": 43.39848083906858,
+        "max_amplitude": 125.6556199237502
+      },
+      "negative": {
+        "iterations": 300,
+        "converged": false,
+        "median_amplitude": 27.002012538712542,
+        "max_amplitude": 93.90488745746372
+      }
+    },
+    {
+      "sample_index": 60,
+      "TEMPO": {
+        "iterations": 45,
+        "converged": true,
+        "median_amplitude": 481.30054389419024,
+        "max_amplitude": 2205.5077151399146
+      },
+      "negative": {
+        "iterations": 300,
+        "converged": false,
+        "median_amplitude": 19.68740312033362,
+        "max_amplitude": 61.94736815211846
+      }
+    },
+    {
+      "sample_index": 74,
+      "TEMPO": {
+        "iterations": 76,
+        "converged": true,
+        "median_amplitude": 55.95798824877426,
+        "max_amplitude": 195.78001292605467
+      },
+      "negative": {
+        "iterations": 300,
+        "converged": false,
+        "median_amplitude": 40.00953485374312,
+        "max_amplitude": 112.1859124346127
+      }
+    },
+    {
+      "sample_index": 92,
+      "TEMPO": {
+        "iterations": 178,
+        "converged": true,
+        "median_amplitude": 37.66065116812994,
+        "max_amplitude": 109.54051434638068
+      },
+      "negative": {
+        "iterations": 300,
+        "converged": false,
+        "median_amplitude": 16.789123721487805,
+        "max_amplitude": 66.0211977367708
+      }
+    }
+  ],
+  "elapsed_seconds_initial_BP_and_positive_screen": 60.2,
+  "positive_amplitude_threshold_candidates_count": 5,
+  "positive_unconverged_amplitude_threshold_candidates_count": 4,
+  "selected_sample_index": 5
+}

@@ -1,0 +1,343 @@
+{
+  "schema": "sgam_transfer_formal_design_v2",
+  "status": "authorized_ready_to_launch",
+  "task_id": "sgam-lp20-kasai-transfer-uniform-72h-20261105-v2",
+  "authorization": "Scientific scope: four methods, three noise points per code, 2000 shots per point, completed-centre reuse, 72-hour resource budget.",
+  "parent_design": {
+    "path": "external-archive/source/docs/experiments/plans/sgam_kasai_lp20_circuit_xmemory_no_bposd_20261104_v2.json",
+    "sha256": "a07163e34647a22bc877794177921596ef0fa41739fc698a434dbabb06795717",
+    "selection": "Keep exact BP, SGAM, Relay and M01..M15 settings, native core and minprior selector. Scientific comparisons use these frozen resource budgets."
+  },
+  "methods": [
+    "BP",
+    "SGAM",
+    "Relay",
+    "SGAM-ensemble"
+  ],
+  "direct_arm_ids": [
+    "BP",
+    "SGAM",
+    "Relay",
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07",
+    "M08",
+    "M09",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15"
+  ],
+  "direct_arms_per_physical_shot": 18,
+  "scientific_protocol": {
+    "memory_basis": "X",
+    "observables": "all logical-X components",
+    "endpoint": "strict = H-invalid OR any logical-X mismatch",
+    "noise": "BB uniform_circuit",
+    "idle_noise": true,
+    "final_data_measurement_noisy": false,
+    "schedule": "same deterministic grouped X/Z edge-color schedule as completed circuit pilots",
+    "circuit_distance_certified": false,
+    "precision": "F64",
+    "nonfinite_policy": "preserve actual hard decision; record numeric diagnostics separately",
+    "truth_location": "coordinator only",
+    "sgam_iteration_cap": 10000,
+    "relay_iteration_cap": 18080,
+    "ensemble_member_cap": 1205,
+    "ensemble_total_cap": 18075,
+    "selector": "minprior",
+    "target_code_tuning": false,
+    "bp_iteration_cap": 10000
+  },
+  "codes": [
+    {
+      "id": "lp20",
+      "n": 1122,
+      "k": 148,
+      "distance_upper_bound": 20,
+      "rounds": 20,
+      "cells": [
+        {
+          "point_index": 1,
+          "p": 0.0015,
+          "shots": 2000,
+          "shots_per_seed": 1000,
+          "data_seeds": [
+            64117011,
+            64117012
+          ],
+          "algorithm_seeds": [
+            1,
+            2
+          ],
+          "origin": "new_transfer_extension",
+          "new_native_accuracy_calls": 36000,
+          "reused_native_accuracy_returns": 0,
+          "timing_shots_per_seed": 0,
+          "timing_origin": null
+        },
+        {
+          "point_index": 2,
+          "p": 0.00175,
+          "shots": 2000,
+          "shots_per_seed": 1000,
+          "data_seeds": [
+            64112011,
+            64112012
+          ],
+          "algorithm_seeds": [
+            1,
+            2
+          ],
+          "origin": "completed_pilot_reused",
+          "new_native_accuracy_calls": 0,
+          "reused_native_accuracy_returns": 36000,
+          "timing_shots_per_seed": 50,
+          "timing_origin": "completed_pilot_reused",
+          "source": {
+            "cell": "external-archive/results/sgam-qldpc-circuit-xmemory-pilot-20261104-no-bposd-v2/pilot-lp20-00-p001750000",
+            "identity": "f10d657a740005beffa6ae0a110cf27a61a8d91078106f4fb8d6f95d5da8d824",
+            "completed_sha256": "bcdfebb64caca7907b17d4e874bb576cf0b695ba1ffac9b934abc66bec3ecc48",
+            "inputs_ready_sha256": "a63a4552c225a0a8fe5ea9bca7d1bb776f460ab7d075a90648c80f0bb860b927",
+            "summary_sha256": "854afcf2efda9e97cacc975beca412dcd7e476a3007343cd19821a54bc5daab1"
+          }
+        },
+        {
+          "point_index": 3,
+          "p": 0.002,
+          "shots": 2000,
+          "shots_per_seed": 1000,
+          "data_seeds": [
+            64117031,
+            64117032
+          ],
+          "algorithm_seeds": [
+            1,
+            2
+          ],
+          "origin": "new_transfer_extension",
+          "new_native_accuracy_calls": 36000,
+          "reused_native_accuracy_returns": 0,
+          "timing_shots_per_seed": 0,
+          "timing_origin": null
+        }
+      ],
+      "final_accuracy_physical_shots": 6000,
+      "new_accuracy_physical_shots": 4000,
+      "reused_accuracy_physical_shots": 2000,
+      "reused_timing_shots": 100
+    },
+    {
+      "id": "kasai",
+      "n": 1152,
+      "k": 580,
+      "distance_upper_bound": 12,
+      "rounds": 12,
+      "cells": [
+        {
+          "point_index": 1,
+          "p": 0.000625,
+          "shots": 2000,
+          "shots_per_seed": 1000,
+          "data_seeds": [
+            64118011,
+            64118012
+          ],
+          "algorithm_seeds": [
+            1,
+            2
+          ],
+          "origin": "new_transfer_extension",
+          "new_native_accuracy_calls": 36000,
+          "reused_native_accuracy_returns": 0,
+          "timing_shots_per_seed": 0,
+          "timing_origin": null
+        },
+        {
+          "point_index": 2,
+          "p": 0.0006875,
+          "shots": 2000,
+          "shots_per_seed": 1000,
+          "data_seeds": [
+            64112021,
+            64112022
+          ],
+          "algorithm_seeds": [
+            1,
+            2
+          ],
+          "origin": "completed_pilot_reused",
+          "new_native_accuracy_calls": 0,
+          "reused_native_accuracy_returns": 36000,
+          "timing_shots_per_seed": 50,
+          "timing_origin": "completed_pilot_reused",
+          "source": {
+            "cell": "external-archive/results/kasai-circuit-preformal-pilot-20261105-v1/pilot-kasai-00-p000687500",
+            "identity": "05cb642467f90b4abece9bfb0692d27564f0223adaefac29548c779e32bb4922",
+            "completed_sha256": "762325bb23c10967cadc086915afdda0e5415b9392ffcba0c442a5d5615edf55",
+            "inputs_ready_sha256": "61e4c7fa4609042e1444fec9355df0e1946e958ab3214ca753dfe4769f029934",
+            "summary_sha256": "af325ef1d01cf90ec081b98260a0b5e47bc78a231bb177564547d274821e6f6f"
+          }
+        },
+        {
+          "point_index": 3,
+          "p": 0.00075,
+          "shots": 2000,
+          "shots_per_seed": 1000,
+          "data_seeds": [
+            64118031,
+            64118032
+          ],
+          "algorithm_seeds": [
+            1,
+            2
+          ],
+          "origin": "new_transfer_extension",
+          "new_native_accuracy_calls": 36000,
+          "reused_native_accuracy_returns": 0,
+          "timing_shots_per_seed": 0,
+          "timing_origin": null
+        }
+      ],
+      "final_accuracy_physical_shots": 6000,
+      "new_accuracy_physical_shots": 4000,
+      "reused_accuracy_physical_shots": 2000,
+      "reused_timing_shots": 100
+    }
+  ],
+  "totals": {
+    "final_accuracy_physical_shots": 12000,
+    "new_accuracy_physical_shots": 8000,
+    "reused_accuracy_physical_shots": 4000,
+    "accuracy_native_calls_new": 144000,
+    "accuracy_native_returns_reused": 72000,
+    "accuracy_native_returns_final": 216000,
+    "timing_native_calls_new": 0,
+    "timing_native_returns_reused": 3600,
+    "timing_reused_physical_shots": 200,
+    "all_new_native_calls": 144000,
+    "all_reused_native_returns": 75600
+  },
+  "existing_evidence": {
+    "center_accuracy": "Reuse all 2000 original shots/code for BP, SGAM, Relay and all 15 members. Preserve original seeds, shot IDs, theta, budgets, inputs and per-return origin.",
+    "center_timing": "Reuse all 100 original serial timing inputs/code for the same 18 direct arms. Preserve original hardware/mode/phase/time records.",
+    "full_roster_supplement": "Other methods retain the completed 2000-shot center results and all numerical diagnostics.",
+    "inference": "The reused center is existing evidence. It is not a new independent confirmation. Count each physical shot once, and do not pool duplicate pilot and reused rows.",
+    "unmerged_sources": [
+      "locator",
+      "20-shot cost samples",
+      "paper-protocol 32-round diagnostic",
+      "phenomenological runs"
+    ]
+  },
+  "statistics": {
+    "independent_unit": "physical shot",
+    "fixed_sample_sizes": true,
+    "shots_per_point": 2000,
+    "replicate_count": 2,
+    "shots_per_replicate": 1000,
+    "comparison_targets": [
+      "SGAM vs BP",
+      "SGAM vs Relay",
+      "M15 vs Relay"
+    ],
+    "new_data_test_family": "4 new side cells x 3 paired comparisons = 12 tests, two-sided exact McNemar with one Holm family if inferential p-values are reported",
+    "reused_center_analysis": "Describe previously observed paired effects with provenance. Do not relabel center analyses as prospectively specified independent confirmation.",
+    "rate_interval": "Wilson two-sided 95%; exact one-sided 95% upper limit at zero",
+    "paired_interval": "existing conservative 95% paired risk-difference helper",
+    "effect_outputs": [
+      "paired risk difference",
+      "relative failure reduction",
+      "discordant counts",
+      "per-seed counts"
+    ],
+    "zero_event_upper_95_for_2000": 0.0014967448951882512,
+    "stopping": "Fixed N and resource deadline; no significance-based extension or early success stop",
+    "interpretation": "Transfer performance at three specified noise levels per code with equal N. Three points do not resolve a dense curve or threshold. Low-event points may supply only bounds."
+  },
+  "timing": {
+    "center_only": true,
+    "origin": "existing_verified_pilot_timing",
+    "shots_per_code": 100,
+    "shots_per_seed": 50,
+    "new_timing_native_calls": 0,
+    "workers": 1,
+    "cpus": 1,
+    "scope": "decoder API excluding construction, input generation and persistence",
+    "ensemble_scope": "sum of 15 serial member APIs, selector excluded",
+    "reported": [
+      "mean",
+      "median",
+      "descriptive p95",
+      "sample_count",
+      "per_seed_mean"
+    ],
+    "p99_primary": false,
+    "uncertainty": "Retain actual sample count and original timing phase provenance; finite 100-shot timing precision",
+    "iteration_diagnostics": [
+      "sum actual member iterations",
+      "max member iterations as ideal depth"
+    ]
+  },
+  "execution": {
+    "accuracy_workers_max": 16,
+    "block_shots": 8,
+    "thread_environment_all_six": 1,
+    "memory_reserve_gib": 40,
+    "shared_queue_lock": true,
+    "execution_order": [
+      "verify and import both completed centers and original timing provenance",
+      "lp20 low point",
+      "kasai low point",
+      "lp20 high point",
+      "kasai high point"
+    ],
+    "budget_hours": 72,
+    "stop_new_dispatch_hours": 64,
+    "drain_and_delivery_reserve_hours": 8,
+    "start_clock": "Unique driver launch after resources and shared queue availability are verified",
+    "deadline_state": "budget_exhausted or partial if any fixed-N cell is incomplete",
+    "partial_policy": "Only completed prespecified 2000-shot cells enter ordinary fixed-N inference. Preserve incomplete cells and missing task identities as budget-truncated, without choosing a fast-return subset.",
+    "hang_policy": "Report execution failure and actual outstanding work at the delivery deadline. Natural drain cannot guarantee completion of a hung native call.",
+    "new_controller_requirements": [
+      "Explicitly support this scope, the 18 direct arms and up to 16 accuracy workers.",
+      "Import completed center references in read-only mode with original scientific identity and input/output provenance. The old prior_context stopped-root requirement must not be satisfied by rewriting a completed source root.",
+      "Reuse the existing saved-output verification result where its scope covers the imported returns, and verify bindings when importing. Do not rerun native decoding for completed center outputs.",
+      "Run only four new fixed-N side cells. Each new cell has two seeds x 1000 shots, no timing phase, and a complete 18-arm pairing.",
+      "Use existing input preparation, run_phase, summarize_cell and minprior components where applicable.",
+      "Freeze this revised design and one launch claim before execution."
+    ],
+    "monitor_interval_hours": 2
+  },
+  "bb_plot_compatibility": {
+    "x_axis": "physical per-operation p",
+    "y_axis": "X-memory block strict probability",
+    "timing": "same decoder API boundary",
+    "layout": "code panels or shared method color with code labels",
+    "annotation": [
+      "n/k",
+      "rounds",
+      "p",
+      "N=2000",
+      "two seeds",
+      "frozen parent",
+      "reused center provenance"
+    ],
+    "ensemble_label": "BB144-derived frozen M15 minprior on LP20/Kasai; retain actual BB roster labels",
+    "no_cross_code_rate_pooling": true,
+    "retain_negative_results": true
+  },
+  "budget_analysis_file": "../data/sgam_transfer_uniform_72h_design_20261105/budget-analysis.json",
+  "supersedes": {
+    "path": "external-archive/source/docs/experiments/plans/sgam_lp20_kasai_transfer_72h_20261105.json",
+    "sha256": "52113467d8d3dd19fabc64bc7beb941e460822cf5648c71eae91318b02929b9c"
+  },
+  "design_review_note": "Uniform N and complete-center reuse; three p points and two seeds are design choices to preserve the 72h budget and existing paired data.",
+  "scientific_objective": "Equal N at every p, reuse completed 2000-shot centers, include BP, and provide two-code transfer evidence within a three-day resource budget"
+}

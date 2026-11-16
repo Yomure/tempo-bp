@@ -1,0 +1,19 @@
+{
+  "code": "original_coset128",
+  "T": 12,
+  "m": 3,
+  "gamma0": "-1/25",
+  "gamma0_float": -0.04,
+  "exact_unit_ray": true,
+  "H_path": "research/inputs/transfer/coset128/H.npz",
+  "H_sha256": "64a7d6cf31ccfa8f584e8d76ce506c1fc65436b01c25c91ffb76be4ecb058d27",
+  "certificate_sha256": "af2b4459e92f984c4a3fb2b010f411e2f73355e8035e18f2e88501b9da568ac7",
+  "minimum_u": 338,
+  "minimum_R": 1300,
+  "check_mismatches": 0,
+  "b": 1.0881822434633168,
+  "positive_derivative": 2.113976009150062,
+  "derivative_scope": "proved conditional on the endpoint path structural test; not a fit",
+  "scope": "exact positive fixed ray; not global Schur stability or decoder threshold",
+  "seconds": 0.01849818229675293
+}

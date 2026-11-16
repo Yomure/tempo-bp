@@ -1,0 +1,19 @@
+{
+  "code": "original_mitten540",
+  "T": 18,
+  "m": 2,
+  "gamma0": "-1/56",
+  "gamma0_float": -0.017857142857142856,
+  "exact_unit_ray": true,
+  "H_path": "research/inputs/transfer/mitten540/H.npz",
+  "H_sha256": "8df441c0c7811d870abd49571e489ea318a96dfb10f99080de3d891ae2666f28",
+  "certificate_sha256": "b54595f7c7a818f6e351babdcebe86d2843a8c3cf7a5bd6eba8ad1911d5c8a35",
+  "minimum_u": 1083,
+  "minimum_R": 3192,
+  "check_mismatches": 0,
+  "b": 1.0371550444461919,
+  "positive_derivative": 2.043027572694397,
+  "derivative_scope": "proved conditional on the endpoint path structural test; not a fit",
+  "scope": "exact positive fixed ray; not global Schur stability or decoder threshold",
+  "seconds": 0.19147896766662598
+}

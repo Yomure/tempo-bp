@@ -1,0 +1,24 @@
+\begin{table}[!htbp]
+\centering
+\caption{Codes and center-point decoding results. Each decoder entry is failures / shots over the complete X-memory experiment.}
+\label{tab:transfer}
+\begingroup
+\fontsize{7.5}{9}\selectfont
+\setlength{\tabcolsep}{1.7pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{13.8mm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{22.8mm}>{\raggedright\arraybackslash}p{18.6mm}>{\raggedright\arraybackslash}p{15.0mm}*{4}{>{\Centering\arraybackslash}p{10.6mm}}>{\raggedright\arraybackslash}p{13.8mm}@{}}
+\toprule
+Code & Construction / reference & $[[n,k,d]]$ & Detectors $\times$\newline fault mechanisms & $p$ (\%);\newline center in bold & BP & Relay-\newline BP-5 & TEMPO-\newline BP & TEMPO\newline ensemble & Parameters \\
+\midrule
+{BB-144}\textsuperscript{$\dagger$} & Bivariate bicycle~\cite{bravyi2024high} & $[[144,12,12]]$ & 936 $\times$\newline 8,784 & 0.2, 0.3\newline \textbf{0.4}, 0.5\newline 0.6 & 9,836 /\newline 100,000 & 227 /\newline 48,000 & 730 /\newline 100,000 & 169 /\newline 48,000 & tuned \\
+{BB-72}\textsuperscript{$\dagger$} & Bivariate bicycle~\cite{bravyi2024high} & $[[72,12,6]]$ & 252 $\times$\newline 2,232 & 0.2, 0.3\newline \textbf{0.4}, 0.5\newline 0.6 & 1,343 /\newline 20,000 & 2,105 /\newline 48,000 & 929 /\newline 20,000 & 1,786 /\newline 48,000 & tuned \\
+{LP20} & Lifted product~\cite{cain2026shor} & $[[1122,148,\leq 20]]$ & 10,395 $\times$\newline 139,722 & 0.15\newline \textbf{0.175}\newline 0.2 & 300 /\newline 2,000 & 145 /\newline 2,000 & 17 /\newline 2,000 & 2 /\newline 2,000 & from BB-144 \\
+{Kasai-96} & Affine permutations~\cite{kasai2026orthogonality,zhao2026ultrahigh} & $[[1152,580,\leq 12]]$ & 3,744 $\times$\newline 77,184 & 0.0625\newline \textbf{0.0688}\newline 0.075 & 301 /\newline 2,000 & 123 /\newline 2,000 & 36 /\newline 2,000 & 27 /\newline 2,000 & from BB-144 \\
+{Coset-128} & Coset based~\cite{aydin2026coset} & $[[128,16,12]]$ & 832 $\times$\newline 10,880 & 0.35\newline \textbf{0.4}\newline 0.45 & 2,631 /\newline 10,000 & 485 /\newline 10,000 & 330 /\newline 10,000 & 261 /\newline 10,000 & from BB-144 \\
+{Mitten-540} & Non-Abelian\newline lifted product~\cite{bhardwaj2026highrate} & $[[540,108,18]]$ & 4,104 $\times$\newline 62,748 & 0.0984\newline \textbf{0.1125}\newline 0.1266 & 170 /\newline 2,000 & 63 /\newline 2,000 & 8 /\newline 2,000 & 2 /\newline 2,000 & from BB-144 \\
+\bottomrule
+\end{tabularx}
+\par\vspace{3pt}
+\fontsize{7.5}{9}\selectfont Failures refer to the complete X-memory experiment (any logical observable), not a per-round rate (syndrome rounds $T=12$ for BB-144, Kasai-96 and Coset-128; $T=6$ for BB-72; $T=20$ for LP20; $T=18$ for Mitten-540). The four transfer codes reuse the BB-144 single-run TEMPO-BP and ensemble parameters. BB-72 uses its own size-specific profiles; BB-144 is the tuning reference. Distance bounds and reported static distances are reproduced from the data metadata, not certified circuit distances. The detector matrix dimensions are rebuilt from the archived center-point circuits using the experiment's undecomposed DEM settings and verified elementwise against its saved decoder input matrices.\par\smallskip \textsuperscript{$\dagger$} Different center-point cohorts: BB-144: BP and TEMPO-BP, 100,000 shots (9.84\% and 0.73\%); Relay-BP-5 and TEMPO ensemble, 48,000 shots (0.47\% and 0.35\%). BB-72: BP and TEMPO-BP, 20,000 shots (6.72\% and 4.65\%); Relay-BP-5 and TEMPO ensemble, 48,000 shots (4.39\% and 3.72\%).
+\endgroup
+\end{table}

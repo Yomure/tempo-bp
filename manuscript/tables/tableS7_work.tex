@@ -1,0 +1,20 @@
+\begingroup\SItablefont\setlength{\tabcolsep}{4pt}
+{\centering
+\begin{tabular}{@{}lrrrrrrrrrr@{}}
+\toprule
+Code & $p$ (\%) & $S$ & $I_{\max}$ & Ens. mean & Ens. P99 & Ens. total & Relay mean & Relay P99 & Depth ratio & Work ratio \\
+\midrule
+BB-72 & 0.2 & 10 & 1,808 & 11.856 & 89 & 64.551 & 31.674 & 132 & 2.67 & 2.04 \\
+BB-72 & 0.3 & 10 & 1,808 & 27.82 & 276 & 127.34 & 53.858 & 352 & 1.94 & 2.36 \\
+BB-72 & 0.4 & 10 & 1,808 & 63.222 & 1097 & 257.53 & 99.835 & 828.01 & 1.58 & 2.58 \\
+BB-72 & 0.5 & 10 & 1,808 & 138.61 & 1808 & 548.74 & 204.4 & 2047.1 & 1.47 & 2.68 \\
+BB-72 & 0.6 & 10 & 1,808 & 270.24 & 1808 & 1080.2 & 409.29 & 4520.3 & 1.51 & 2.64 \\
+BB-144 & 0.2 & 15 & 1,205 & 18.201 & 92 & 155.67 & 63.568 & 238 & 3.49 & 2.45 \\
+BB-144 & 0.3 & 15 & 1,205 & 44.165 & 511 & 305.85 & 142.32 & 1077 & 3.22 & 2.15 \\
+BB-144 & 0.4 & 15 & 1,205 & 131.42 & 1205 & 823.18 & 534.43 & 10612 & 4.07 & 1.54 \\
+BB-144 & 0.5 & 15 & 1,205 & 355.65 & 1205 & 2483.8 & 2390.4 & 18080 & 6.72 & 1.04 \\
+BB-144 & 0.6 & 15 & 1,205 & 710.54 & 1205 & 6308.6 & 7290.8 & 18080 & 10.26 & 0.87 \\
+\bottomrule
+\end{tabular}\par}
+\par\vspace{2pt}\SItablenotefont Ensemble depth is the per-shot ideal-parallel depth: the maximum number of iterations over members on each shot; the mean and 99th percentile are over shots. ``Ens. total'' is the recorded mean total iterations summed over all members per shot and $I_{\max}$ is the per-member iteration limit. ``Relay'' is Relay-BP-5. Depth ratio $=$ Relay mean / ensemble mean depth ($>1$ means the ensemble is shallower). Work ratio $=$ ensemble mean total work / Relay mean iterations ($>1$ means more total work). All rows use the same common cohort for the two decoders.\par
+\endgroup

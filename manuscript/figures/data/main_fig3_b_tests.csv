@@ -1,0 +1,2 @@
+members,shots,diverse_only,replicas_only,both,neither,exact_mcnemar_p,holm_p,source
+15,100000,107,150,269,99474,0.00866704075570744,0.00866704075570744,research/loop_gain_population/diversity_100k/results/paired_tests.csv

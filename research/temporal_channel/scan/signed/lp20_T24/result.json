@@ -1,0 +1,52 @@
+{
+  "code": "lp20",
+  "T": 24,
+  "seed": 20261113,
+  "batch": 32,
+  "index": 3,
+  "cap": 1600,
+  "used": 1600,
+  "stopamp": 1e+100,
+  "peak": 2.0189164183410925e+21,
+  "unsatisfied": 6,
+  "runaway_probe": true,
+  "H_sha256": "0153c69d5c8e383dd8a3f408ef54f6a4b16709a7fa6f311fcf4e90edfa24eaae",
+  "probe_sha256": "6e3a5d3493cf0fc5f5e39590be3be66226f82915bab5607f8940eb53b4782420",
+  "qualified_rate": 1.0281138266560665,
+  "certificate": true,
+  "limit": "One prespecified finite diagnostic only; no incidence, logical result, attraction or absence inference.",
+  "observed_later_syndrome_stop": null,
+  "initial_integer_extraction_pass": false,
+  "homogeneous_relaxation_iterations": 4000,
+  "period": 50,
+  "multiplier": 4,
+  "nonzero_edges": 799281,
+  "zero_edges": 40887,
+  "normalized_distance": 4.246438833455102e-06,
+  "integer_extraction_failed_max_residual_vs_4": 18,
+  "seconds": 153.7237410545349,
+  "cycle_sha256": "2564b27f3d046c6d090e7fc07a3ba2916d905a71746e1ac8ba5aaa979f6bf01d",
+  "refinement": {
+    "case": "lp20_T24",
+    "attempts": [
+      {
+        "scale": 1000000,
+        "method": "integer warmup",
+        "passed": false,
+        "max_residual": 18,
+        "normalized_distance": 4.246438833455102e-06
+      },
+      {
+        "scale": 1000000,
+        "method": "phase difference",
+        "passed": true,
+        "max_residual": 0,
+        "normalized_distance": 4.246438833455102e-06
+      }
+    ],
+    "passed": true,
+    "seconds": 6.176687717437744,
+    "no_new_syndrome_or_affine_iteration": true
+  },
+  "initial_failed_result_sha256": "1541df381959d450cbab1649b774177fc915be12901a73c14d6c204c59c0b490"
+}

@@ -1,0 +1,647 @@
+panel,decoder,iteration,pc1,pc2,display_x,display_y,unsatisfied_checks,role,source
+b,Mem-BP,10,0.7874476633555059,0.014386610079255725,0.2510040975074923,-0.06198556559610278,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,11,0.7330649366727979,0.028208345113770537,0.1324103266990853,0.030115081218997246,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,12,0.759139743845573,0.07086455071932321,0.18960352687348947,0.30952808130752524,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,13,0.8035147425037047,0.11569618269732242,0.2854599788207247,0.5802573228531417,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,14,0.7450982316123579,0.0015366741841044691,0.15886909825918102,-0.14715978195442114,16,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,15,0.7361784681281806,0.01789528344281113,0.1392659248860094,-0.03862450666789588,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,16,0.791481384929864,0.14891338983266936,0.2596834070260909,0.7596277561456946,16,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,17,0.7836669478761412,0.04716189579422116,0.24285231759243608,0.15584501933951553,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,18,0.8131187256369378,0.04134830836366021,0.30590168271846746,0.11744918037745022,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,19,0.8773348869780182,0.1814583036590536,0.4391459223423536,0.917521923218828,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,20,0.8663577748966282,0.11509222709580356,0.41682823585717105,0.5768220727012441,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,21,0.8356449771448142,0.06288371443856997,0.3533539454512436,0.25840344561735606,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,22,0.8321846762288311,0.07806328317955863,0.34611183969405873,0.35498334230867035,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,23,0.7836249429539272,0.09642024480903379,0.24276165887886944,0.4676344298298933,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,24,0.80146841778369,0.1386365027657051,0.28108913792466506,0.7061420351108201,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,25,0.8084641108856864,0.047382604396635,0.29600951603156433,0.15729855692867645,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,26,0.825616344889783,0.0442842041781791,0.33231696642658254,0.136864339810804,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,27,0.8589835836619951,0.11669772019823656,0.40172408276267685,0.5859404076017773,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,28,0.8312223403869504,0.08295510718715016,0.3440946336968097,0.3854801335069809,4,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,29,0.8202337562428607,0.09265864131085706,0.32096663642748713,0.4449594010261458,5,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,30,0.8382104236836347,0.07755218160748541,0.35871175253348736,0.351778216077256,5,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,31,0.8833775450834157,0.12730711960084645,0.4513446968398172,0.645095351687197,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,32,0.8723723452746945,0.06200680045105704,0.42908143557056866,0.2527432249465104,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,33,0.886873446365457,0.11210621443144937,0.4583735981168903,0.559747640182573,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,34,0.8391517305130383,0.09693379302324005,0.36067515775992487,0.4707129896245183,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,35,0.819599009310865,0.06315046744119897,0.3196254726479394,0.26012365985018293,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,36,0.8336808882580973,0.09553012513181822,0.3492454427439006,0.4622886422980557,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,37,0.8730361142426475,0.11392952899889779,0.4304300145652621,0.5701914268377758,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,38,0.889385824883448,0.0867126513257505,0.4634119831027245,0.40867697240785816,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,39,0.8680345599969638,0.09164820117517922,0.4202502925068331,0.43883126866421945,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,40,0.8410525638433303,0.08001148545641065,0.364635905103208,0.36716829826240577,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,41,0.838304506611093,0.07924023012503473,0.35890805322869523,0.36235066224326173,4,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,42,0.8395843918001078,0.08061711185141898,0.361577168696751,0.370945630068571,5,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,43,0.873400342791557,0.09759758819563102,0.4311697042286274,0.4746860777372497,5,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,44,0.9124099669463936,0.09254190789446881,0.5090679197489885,0.44425223184184226,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,45,0.8866752814031607,0.0748928603390739,0.4579757284275294,0.3350459807997701,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,46,0.8473201096817332,0.08078573519171461,0.3776565507050283,0.3719964465927693,4,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,47,0.859046989089043,0.14122717598009185,0.4018543284399651,0.7197938063527125,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,48,0.8122472580183892,0.05449887068423574,0.304051787303025,0.20397248714408847,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,49,0.8409474836372305,0.07332781135172392,0.3644170930561591,0.32515610754331425,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,50,0.858330969443695,0.06658090881346632,0.4003831248248286,0.2821771133573926,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,51,0.8581790760388343,0.062033938627483506,0.4000709239163297,0.25291851368407686,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,52,0.8315375695980274,0.050296193028674406,0.3447555520432451,0.17645483419682853,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,53,0.8353637638332714,0.0715224623577273,0.3527660501617057,0.31370948714055225,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,54,0.8658712612219517,0.09402515882218339,0.41583447114735406,0.45322216575742963,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,55,0.9166162163024195,0.1324262026024288,0.5173062660969491,0.6729504572057199,5,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,56,0.9035158983484376,0.10500404359755457,0.4915430009011305,0.5185388632899945,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,57,0.8422752977076775,0.06743110590152805,0.36718081382122847,0.2876225890725445,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,58,0.8378166997175955,0.0749276002747474,0.3578901176293907,0.3352651548782007,4,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,59,0.8450775445768185,0.08327477881395959,0.3730046085389666,0.3874614612383865,4,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,60,0.8835275488422545,0.09911210314269923,0.451646727758638,0.48372496125233755,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,61,0.893435384632382,0.0883021690900002,0.47150996581900284,0.4184279316984028,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,62,0.9012644590094008,0.12082076938659718,0.4870843092586038,0.6091570539548199,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,63,0.8385755067017578,0.07610919754059844,0.35947341116945913,0.3427105538688008,4,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,64,0.8476548825248005,0.10146167992406153,0.3783503313509834,0.4976751932024706,5,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,65,0.8753616881378805,0.10666013514390912,0.4351490559026769,0.5282225614988831,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,66,0.8580922018543782,0.06059474785983035,0.39989234651942984,0.2436122192615273,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,67,0.8687195233755475,0.0676748703905151,0.42164686091954107,0.28918236661093555,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,68,0.8319174498497575,0.05182448186959672,0.34555182706581244,0.18647790045465487,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,69,0.80814457901161,0.09801834827106196,0.2953293908356977,0.4772008956460132,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,70,0.8121450765929752,0.06667550001143051,0.3038348168908174,0.28278337183964375,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,71,0.8807639993443999,0.09982769137198587,0.446076168616806,0.48798301602966837,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,72,0.8942152005985703,0.09888533698307844,0.4730660887034172,0.4823739018133326,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,73,0.8738554094583812,0.07042886957405953,0.4320935592059956,0.3067561838690233,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,74,0.8670837909300365,0.07559235293133529,0.4183104900160531,0.33945607652604254,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,75,0.841643566859321,0.10445514544063264,0.3658662588560205,0.5153193591760304,5,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,76,0.8410261591094836,0.09999517139042552,0.3645809232107194,0.4889784117674118,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,77,0.8202588404817507,0.06906228635013975,0.32101962574070964,0.29804691851595944,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,78,0.8515539746852895,0.06548978704303068,0.3864179231943033,0.2751765803140903,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,79,0.8819976555502897,0.10144918038411106,0.44856449568639184,0.49760121381186995,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,80,0.8803103073633256,0.14188693508315697,0.4451604032159834,0.7232522379314918,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,81,0.8611687390182032,0.08722143067797689,0.4062090289041621,0.41180214650897484,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,82,0.8213976576740505,0.03961601011819768,0.32342440553653107,0.1059722750887202,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,83,0.8392824062046399,0.09957568103768762,0.36094761973167283,0.4864843799864779,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,84,0.8528640702454046,0.09190748063991194,0.38912328687775694,0.4404052369874923,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,85,0.850460835626637,0.08549813128858813,0.3841585120733967,0.401201509422782,15,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,86,0.8699008432072856,0.08591137868417384,0.4240536229384919,0.40374748672217703,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,87,0.8562542814316814,0.07179583530797325,0.39611150806103274,0.3154453719260074,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,88,0.8729620967012164,0.07767178789558978,0.4302796696792194,0.3525285813388746,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,89,0.8482384769973889,0.07584512271292981,0.3795593522040695,0.3410481569047509,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,90,0.8387681687055661,0.08984251158679747,0.3598752739047898,0.42784148009057743,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,91,0.8479725977899037,0.09757171638098328,0.37900860122019714,0.47453135451277106,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,92,0.85309894376331,0.05971468436018644,0.3896080175134863,0.23791117095448838,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,93,0.8832498997767864,0.0692810673641755,0.4510876540254449,0.2994427078402494,5,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,94,0.8810715868309485,0.07224361547596271,0.4466968263048415,0.3182867324371231,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,95,0.8827268616752973,0.10584357271569751,0.45003410633063384,0.5234534882115861,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,96,0.8650494140503907,0.10367786434073858,0.41415486347539876,0.510751882713642,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,97,0.8346974225225992,0.06641310067317904,0.3513725516141041,0.2811013407380332,4,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,98,0.8527434322597124,0.06846974689522857,0.3888742810265876,0.29426377974494206,5,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,99,0.8950338983018414,0.124504477428082,0.4746986526265327,0.6296551490676401,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,100,0.863120163798734,0.061641320141024,0.4102077147934481,0.2503818046935946,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,101,0.8248387684335012,0.05626859787473108,0.3306798007661767,0.21551576139111345,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,102,0.8558807762499756,0.12517012704418126,0.39534249975948965,0.6333344732227619,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,103,0.8186427568195911,0.06531252202540737,0.31760394639508116,0.27403801324155125,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,104,0.8391356987889775,0.06852114078184125,0.3606417294598838,0.29459207305007507,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,105,0.8908307229607633,0.1381796325514096,0.4663046543207987,0.7037226705501366,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,106,0.8516175642492114,0.09619190481191099,0.3865492988328854,0.46626427294792383,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,107,0.8347387770721973,0.07317950091732849,0.35145905418540524,0.324217293203825,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,108,0.8434838464349815,0.08720881272495146,0.3696939634803907,0.4117246867454811,5,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,109,0.8494230929710466,0.08998589784839589,0.38201186808033205,0.42871595575986093,4,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,110,0.8497283162977624,0.09114585493605265,0.38264341883352687,0.4357788425061859,4,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,111,0.879782475711714,0.09503400659842089,0.44409454762473505,0.45930373151669396,15,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,112,0.8711634259434742,0.0719830580124809,0.42662338449055087,0.3166336827883887,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,113,0.8523011911556111,0.07079683162563785,0.3879612658620177,0.30909738860327407,5,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,114,0.8539725812026352,0.08801737889656298,0.3914102599202328,0.41668361609315774,4,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,115,0.849744413043461,0.12538486895057627,0.38267672126545277,0.6345198268190555,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,116,0.8266424308874197,0.04578848917230859,0.3344760470874031,0.14679284012256114,15,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,117,0.8682033661320997,0.11272161366550382,0.4205945425123914,0.563278831051007,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,118,0.8393807710160179,0.04598044486248364,0.3611526957938674,0.1480587626907607,16,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,119,0.8394561301063984,0.09127409143004281,0.36130979848534706,0.43655841520199395,5,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,120,0.8363512519222889,0.07982857763906195,0.35482994286693575,0.36602650116128704,4,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,121,0.8279188827970988,0.07535724055269676,0.3371598474579457,0.3379744675410927,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,122,0.9026930774543169,0.14134652674467169,0.4899145538259776,0.7204199859759424,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,123,0.8759718022492884,0.06555104339953406,0.43638559055375437,0.2755699469531181,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,124,0.8381081338928883,0.06711321598548231,0.3584983134639033,0.2855874814129277,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,125,0.8211935805732149,0.11832832873680967,0.32299359932423727,0.5951567516230218,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,126,0.8045721997777294,0.04949048488237689,0.28771657695491887,0.17116357770562024,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,127,0.8228382163297199,0.06164386795498354,0.32646376778401603,0.2503982712312849,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,128,0.8542109857985294,0.10702732631986756,0.39190185916295156,0.5303635367676344,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,129,0.8966939486100027,0.08520026093144649,0.4780053413180497,0.39936482536151424,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,130,0.8824263985553953,0.08316692045459874,0.44942867611821846,0.38679311576828596,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,131,0.8558842504428789,0.10218481115986976,0.3953496537862473,0.5019508022597368,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,132,0.8218968554695204,0.09262705954171467,0.32447796613160806,0.44476809977096493,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,133,0.8254216389531155,0.08030671022943373,0.33190709896307297,0.36901026413098936,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,134,0.8350317477879812,0.08337545689998552,0.35207179758008755,0.3880851653071874,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,135,0.8632434630585955,0.06417456731924943,0.4104601606206019,0.26672076269627953,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,136,0.9126054106361254,0.0882131166976443,0.509451424809497,0.4178826225271002,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,137,0.885674236233728,0.0920720646201262,0.4559648236165026,0.4414038202026999,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,138,0.8377154422431645,0.0726303235021318,0.3576787730180407,0.32073856519878396,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,139,0.8573644975310313,0.10937609019778594,0.3983960119311652,0.5440057079042256,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,140,0.8406343171084585,0.09403178025405325,0.36376487674489,0.4532621327031663,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,141,0.8456931494300071,0.09700825481430599,0.3742823820522471,0.4711590201727883,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,142,0.8746933771511606,0.09283481515208737,0.4337938529811034,0.4460262638651129,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,143,0.8750156137330781,0.0752017262887355,0.4344473790256327,0.33699406929166503,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,144,0.8529097125708983,0.11683239959349419,0.3892174900705568,0.5867033333574821,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,145,0.8029527130179082,0.03406055718503023,0.2842600392676793,0.06907942664946323,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,146,0.8324404146657242,0.06925668196584252,0.34664767987737855,0.29928716074389167,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,147,0.8726335391428015,0.15452898454956565,0.42961219090116776,0.78810317708433,15,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,148,0.8474436322085065,0.07216437546814687,0.377912558058348,0.31778410044731187,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,149,0.8752796755905902,0.08182376871873379,0.4349827910729854,0.3784565241227781,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,150,0.8722571919452303,0.08662054765570197,0.42884740365565377,0.4081108207743586,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,151,0.8592636149012272,0.07895406283052016,0.40229926636521,0.36056106467201865,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,152,0.8688044098180218,0.08204488953062139,0.4218198814179657,0.3798307047474473,4,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,153,0.8529217442182199,0.08031230653269295,0.3892423221661145,0.3690451690251342,4,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,154,0.8674511310347746,0.0964705712975676,0.4190601308475798,0.4679363044765095,3,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,155,0.9069310802955808,0.10665729997990252,0.49828907870060835,0.5282060219127579,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,156,0.8666412791859289,0.07328054531415865,0.4174071491942664,0.3248569405890501,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,157,0.8465879341781144,0.06104173308436307,0.3761385909558602,0.24650482827234435,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,158,0.82758227367879,0.06379702628731604,0.33645233738441327,0.26429000347064197,4,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,159,0.8674484201382808,0.13685508804182156,0.419054599463041,0.6966884134005992,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,160,0.8625884069591812,0.05828913450203233,0.40911869957055863,0.22866040655719516,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,161,0.8619227665038425,0.05894356900118959,0.4077548481937008,0.23290963613156374,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,162,0.8530789115276514,0.11690191849981629,0.3895666784980148,0.5870970208205092,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,163,0.8073402242883557,0.08024695747995159,0.2936167304033679,0.36863755140146154,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,164,0.8069539716806361,0.04206527809759144,0.29279400977591846,0.12219486568414331,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,165,0.8415007905708622,0.07067774950996603,0.36556907481390366,0.30833989285756985,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,166,0.8416685500723844,0.0437812184041536,0.3659182573934355,0.1335415194510833,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,167,0.8926608204381095,0.07529726835032442,0.46996326878768396,0.33759642580156873,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,168,0.8830974620343209,0.09346499767926547,0.4507806494078679,0.44983858208190014,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,169,0.861715561222593,0.09712754688014084,0.40733015197015354,0.47187340465524114,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,170,0.8257452191445195,0.10510650780972068,0.3325882247076296,0.5191393103267202,5,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,171,0.8077767694401459,0.05828952830646975,0.29454634192271406,0.2286629647491731,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,172,0.8630399108453802,0.09317558472587348,0.41004338968569964,0.44808852345018496,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,173,0.879498956996891,0.09111339762437276,0.44352183981543825,0.4355814891249483,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,174,0.8587595874445664,0.06463366920403446,0.40126390411829477,0.26967456888312763,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,175,0.8239411353195127,0.0387344961380047,0.32878879511410414,0.10012658927566295,5,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,176,0.8631850438856681,0.11396091540508138,0.41034055490964544,0.5703707164663198,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,177,0.8344510911482189,0.09853916288665517,0.3508572404492372,0.48030983874122907,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,178,0.8590311909216599,0.10794292573469637,0.40182187688613874,0.5356924142630722,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,179,0.8522622691260159,0.07213307155603543,0.3878808958293966,0.3175855133314459,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,180,0.8310004071630964,0.036812456330049495,0.34362923552261976,0.08736917882677561,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,181,0.8537056761179426,0.05388404225966195,0.3908597847518362,0.19995583130181874,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,182,0.8614663670547671,0.07808765688111144,0.4068193013733404,0.3551361029950176,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,183,0.8476092850093875,0.07189136656106924,0.37825584563573433,0.3160517670296444,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,184,0.8202206571823262,0.044584650051171223,0.32093896491177487,0.13884842889801344,5,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,185,0.8437851738074879,0.049689027848978475,0.3703202196557614,0.1724678977941545,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,186,0.8857214533308089,0.08364821073224546,0.4560597124140316,0.38977416146491695,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,187,0.9102918875339789,0.0944660609487818,0.5049073420030613,0.45588196757320854,4,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,188,0.8687534561186481,0.07873397796405444,0.4217160260466343,0.35918397134851315,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,189,0.8451130381616966,0.08457923233383989,0.3730782962491402,0.39553141616820814,5,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,190,0.8570186444853817,0.09530058057953851,0.3976845576923813,0.4609080582532199,5,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,191,0.868817933921194,0.11070355377353562,0.4218474459324448,0.5516754157072461,4,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,192,0.8795044675591791,0.08067551593931152,0.4435329724539432,0.37130963346205503,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,193,0.8804358369881544,0.09885212698301309,0.4454138165804744,0.48217596984934435,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,194,0.8426926217420732,0.07355551398385579,0.3680488813712311,0.3265969405220783,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,195,0.8189104704957042,0.09603790605711217,0.318170022405603,0.4653397399427111,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,196,0.8244593139959898,0.09734000001541585,0.32988055906369723,0.47314513165180383,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,197,0.8313518025907436,0.09130790141699505,0.344366085278348,0.4367639106250422,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,198,0.8786200853820407,0.08924613111132362,0.4417456511167404,0.42420100199256894,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,199,0.8522887757322013,0.058963414562839156,0.38793562953465016,0.23303842880446787,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,200,0.86037269578893,0.10781500820294007,0.40457607433184406,0.5349487543762331,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,201,0.8151813778269427,0.06066845203446248,0.3102760962791524,0.2440893248774896,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,202,0.848470963977007,0.0791974469498361,0.3800408433790034,0.36208318070124923,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,203,0.8766399280465644,0.11853357971323578,0.4377389791062242,0.5963136548403598,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,204,0.8509950585598042,0.10807388479560595,0.3852629326836895,0.5364534758839258,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,205,0.8001432776776038,0.03837122602823906,0.27825591011783396,0.09771659024832312,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,206,0.8422915203056311,0.07647021772193664,0.36721456308199446,0.3449817637334961,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,207,0.8343185976212839,0.06219614159264035,0.3505800345206292,0.2539660432887066,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,208,0.8415572744306067,0.07504088292446727,0.3656866477660899,0.33597974663926977,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,209,0.8998529881075433,0.11496914059112996,0.4842844762841241,0.5761212118585471,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,210,0.8877409698853403,0.07971198971699685,0.4601145867247118,0.36529846558974766,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,211,0.859770619526036,0.060803133724047234,0.403340331371016,0.24496101245490723,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,212,0.8629424257011459,0.13038454895022517,0.4098437660119,0.661894689501537,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,213,0.8271352887723328,0.05715801630337133,0.3355125803427898,0.22130653936935116,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,214,0.8530197397117535,0.09574250245761645,0.3894445663776041,0.46356524215408423,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,215,0.8724570380704252,0.0986887776330905,0.4292535468681816,0.4812021505024481,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,216,0.8590305217082127,0.10183827812948965,0.4018205022231282,0.4999029337421021,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,217,0.8106410332336984,0.07100864212930438,0.30063955342635573,0.3104443158865451,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,218,0.830549204881862,0.06997107673794108,0.3426828349788103,0.30384114270829904,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,219,0.855689974274376,0.10230562564613589,0.39494957250801666,0.5026643099398285,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,220,0.8828187885457797,0.10512036690058392,0.4502193071805649,0.5192205123132783,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,221,0.8809671578913661,0.08432603078031949,0.44648612508511537,0.39396689441842325,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,222,0.8206848790690358,0.04045973286162159,0.3219194796639805,0.11156397709821822,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,223,0.8494227791483752,0.07747648824658142,0.38201121866145377,0.35130324579207384,4,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,224,0.870084086566653,0.1044694222907196,0.42442674643334816,0.5154031609166404,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,225,0.8908170726502962,0.11523915902459539,0.4662773435397125,0.5776583760510802,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,226,0.8663172369493976,0.07210346989635265,0.41674544691293186,0.31739771388846943,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,227,0.8425667169550433,0.043847143374469266,0.36778701722543927,0.13397711668039836,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,228,0.8566894929038121,0.07108218733752374,0.39700728230250404,0.31091187078596083,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,229,0.8764980753899099,0.12225720015605397,0.43745169836223374,0.6171776321299709,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,230,0.8543196028283315,0.08103523444490046,0.39212580168301836,0.3735505401049547,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,231,0.8538727412917473,0.06923231165303116,0.39120435951099625,0.2991317028472371,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,232,0.8502654605469223,0.04213591802521057,0.383754493622268,0.12266229109005014,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,233,0.9094567367139915,0.12112613599022096,0.50326461877312,0.610865066373448,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,234,0.9053720027296002,0.12240491868865781,0.49521198786925563,0.6180004523734139,5,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,235,0.8256159502433364,0.04629151984064103,0.332316135727019,0.1501097604096273,5,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,236,0.8269902414976484,0.04089028312824247,0.3352075663325247,0.11441608578325765,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,237,0.8717190222441702,0.0858984804758068,0.42775336071195713,0.4036680595702056,5,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,238,0.92647268379079,0.13120588053172463,0.5364848593440618,0.6663508573466984,3,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,239,0.8780897230534802,0.08151792278902625,0.44067316117710054,0.3765546846317852,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,240,0.8483179874314215,0.05393364883228457,0.3797240314083342,0.20028002849871177,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,241,0.8534147207692754,0.09263912910475341,0.39025957893085833,0.44484121092372636,4,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,242,0.8410545472486979,0.08656557021875153,0.36464003505413145,0.40777282109639673,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,243,0.8539800817355927,0.09986438760001326,0.39142572767371997,0.4882011536907765,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,244,0.8748047918159109,0.08032630499968679,0.43401983212735207,0.3691324774573634,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,245,0.8765305809795251,0.09291293959630104,0.4375175318532045,0.44649921273058774,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,246,0.8298422312246273,0.08729616856677123,0.3411993577217114,0.4122609034644677,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,247,0.8151624363225942,0.07621377183506331,0.3102359517289433,0.34336861554935844,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,248,0.8311482448125239,0.07839497772466605,0.34393926184449225,0.3570615343317563,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,249,0.8687886140447795,0.09369892071905556,0.4217876864547508,0.4512521541571234,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,250,0.9109262027871102,0.12486775730900562,0.5061541866182306,0.6316640872338901,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,251,0.854174665807372,0.08877826683185062,0.3918269717928228,0.42134130202778813,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,252,0.8370362285232773,0.08450146511986598,0.35626072209310333,0.3950509936213497,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,253,0.8464942994144272,0.11020732179133587,0.3759444058439376,0.5488117635182475,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,254,0.8318430530393337,0.06469223304716802,0.3453958989218095,0.2700511969184812,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,255,0.8264273037018468,0.06493979536468755,0.3340235027063516,0.2716428732376891,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,256,0.8492563878813818,0.09063995204926026,0.38166686998478794,0.4327009380813993,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,257,0.838399179562142,0.06401246723045546,0.3591055715976818,0.2656772857163979,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,258,0.8634389301241966,0.09636942115407615,0.4108603137410822,0.46732953266300675,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,259,0.8707261453256306,0.09859553247070149,0.42573367803898265,0.4806460722578679,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,260,0.8722815852352973,0.09022990185415908,0.4288969812176477,0.43020336242702495,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,261,0.8219657907280401,0.058661045061762083,0.32462342717702397,0.2310757165348895,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,262,0.8381916243297027,0.06347755281556967,0.35867252675787453,0.2622319129150078,5,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,263,0.8882960523534553,0.10389412278867227,0.46122786996421283,0.5120236545112841,5,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,264,0.8999362600044244,0.11776488408593248,0.48444975479107916,0.5919772063326918,15,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,265,0.8426432216659154,0.09511752057371034,0.3679461390800517,0.4598064641865153,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,266,0.8159544646323905,0.050995313661863086,0.3119141593977633,0.1810421542101688,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,267,0.8454874699864513,0.08087411000074535,0.3738555306326619,0.3725470184943021,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,268,0.8779418274907528,0.11991866932033314,0.44037400419786493,0.604102054183412,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,269,0.8512211746878443,0.052644257961970115,0.3857302568408775,0.19184672638904482,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,270,0.8560441818484258,0.07685359090122776,0.39567896226280647,0.3473917250628286,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,271,0.8580491571453404,0.10798411811359268,0.3998038599100382,0.5359318321792107,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,272,0.8284221818863525,0.07279875155306244,0.33821741548225354,0.32180586242857767,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,273,0.820021443707026,0.0879541387278815,0.32051810096139266,0.41629611253769633,3,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,274,0.830607467090467,0.10508894784730775,0.3428050570764678,0.51903641999597,4,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,275,0.883422608459505,0.12723777823526247,0.4514354355079977,0.6447149589814768,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,276,0.8966429540200148,0.10495558565704222,0.4779038363340284,0.5182548366993159,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,277,0.7992383983496545,0.07944934499933957,0.2763199713906819,0.3636576962460851,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,278,0.8120027848212151,0.0538432807684542,0.3035326536875847,0.19968942443981308,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,279,0.8223605722453495,0.07155459714061305,0.32545633208499386,0.3139135866593001,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,280,0.8748420419766482,0.1230051072162434,0.43409538089791944,0.6213397892727239,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,281,0.8303755098769748,0.05211744773733954,0.3423184294412273,0.18839719203924166,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,282,0.888245042039665,0.14704279971032874,0.46112558504806384,0.7500251787639122,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,283,0.8479088934692877,0.051050231645341046,0.37887662567715064,0.1814023433174444,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,284,0.8501334003887198,0.08759248984476628,0.38348137100775137,0.414078977078317,4,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,285,0.858183502851029,0.08235254949701028,0.4000800232870764,0.38174155408789856,5,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,286,0.8560002049990398,0.08264738792857089,0.3955884153250234,0.3835715230022378,3,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,287,0.8853861501131077,0.10029196026628877,0.4553857944620633,0.49074123474898595,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,288,0.909566956157846,0.11811456831246249,0.5034814899005765,0.5939511249817514,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,289,0.8368946765966618,0.06587520172433237,0.35596510569402384,0.27765088348221617,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,290,0.8343277189811356,0.10427853118624786,0.35059911926427795,0.5142823998909685,7,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,291,0.8199356720148332,0.09351288730931485,0.32033688037556335,0.4501280427183358,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,292,0.8731448087639998,0.18439634300572344,0.43065077892679515,0.930952341209275,15,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,293,0.8134470112841664,0.059764046450209704,0.3065982834864235,0.23823114103240536,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,294,0.8188794803295394,0.04371469081375643,0.31810449927224,0.13310191489103396,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,295,0.8503981574974497,0.06674804054167739,0.3840289057359461,0.2832482335378964,6,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,296,0.8621805314290353,0.10143425437211673,0.40828307617612614,0.4975128698790565,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,297,0.8579354343451301,0.08144677770432607,0.3995700666981442,0.37611209686637215,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,298,0.8855354542350683,0.08801766600407133,0.45568590118863217,0.4166853752068815,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,299,0.873360730866085,0.08375936152179086,0.43108926953907417,0.3904621463990421,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Mem-BP,300,0.8557436992857537,0.11550695741656965,0.39506021675383435,0.5791816871136555,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,10,0.7717250954552333,-0.0012566500013392059,0.21700193179135277,-0.16555634393520122,24,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,11,0.7231780339690712,-0.028047681063725054,0.11060105741873398,-0.3384234811820181,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,12,0.7668525377919724,0.026792710547702735,0.20641227776397728,0.020680595468492265,25,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,13,0.7255071241459481,-0.037470309339988774,0.11574383812148784,-0.397210309562072,25,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,14,0.7106074049810178,0.03702617097128519,0.08279732008968399,0.0887884342183414,22,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,15,0.659088363061624,-0.008215475828962423,-0.03158955176366904,-0.21113370612594884,26,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,16,0.7385814015013635,-0.011061010880683057,0.14455245061487867,-0.22965209811281545,26,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,17,0.6497311601413802,0.005754812344396039,-0.052364655732960244,-0.11928748342571885,15,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,18,0.7510437978383137,0.07403414896911473,0.17190271645020375,0.3296234604358924,19,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,19,0.7582875998188539,0.020815887952195862,0.18774308573612866,-0.019162241609376043,15,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,20,0.7434483954814589,0.002753414069000699,0.15524755650423122,-0.13913060617148587,21,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,21,0.6868731992111813,0.07285999243757453,0.030144708797727404,0.3221938467331893,23,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,22,0.6745815204100492,0.07516336391421631,0.0028344288631474784,0.33675217587761047,25,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,23,0.6520917502486676,0.00454736154453072,-0.04712538973380411,-0.127276347987198,30,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,24,0.7330665814205217,0.011910122739541937,0.1324139498849795,-0.078454674446678,23,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,25,0.7700522748204227,0.010287165435971659,0.21336899097898482,-0.08923641695819824,19,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,26,0.738272910566247,-0.023922960832542473,0.1438739826550205,-0.3123201008365674,19,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,27,0.7951319942497458,-0.029136370412416884,0.26752193535578545,-0.34527702298677965,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,28,0.7473650155257041,0.07212997519022683,0.16384152025779347,0.3175658698128596,21,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,29,0.6916799802173269,-0.048219016497927855,0.0408196731292535,-0.46270763593217556,20,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,30,0.8232771158909071,0.05378104677317844,0.3273892023920036,0.19928265171210555,20,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,31,0.7841342915366483,0.10026012361650243,0.2438608475456879,0.49055220367324703,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,32,0.7867516665342174,-0.008862900714367555,0.24950463714741947,-0.2153535603105363,16,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,33,0.813789605131267,0.09513948915324283,0.3073250914963184,0.4599386913449665,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,34,0.7400175484162695,0.08630393513217219,0.1477101119336412,0.4061636913095242,26,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,35,0.7708697704796176,0.05278953142341439,0.21514473299089767,0.19279757688749322,20,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,36,0.8066199256502253,0.018450312477788486,0.292082334056369,-0.03492681596076319,15,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,37,0.8083323805712264,0.000678440770980965,0.29572914350069607,-0.1528175705018151,15,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,38,0.6978768863496498,0.02555378064988145,0.054574817452815866,0.012422217500670851,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,39,0.7606164133142312,0.06549141157850587,0.19282592309663485,0.27518701304233334,26,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,40,0.7301541765395818,-0.029072457567334186,0.12599559829337453,-0.34487510542461797,19,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,41,0.7853817750105362,-0.0001614564413882792,0.24655172989946716,-0.1583497857579332,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,42,0.802044721304487,0.04026023410456656,0.2823206244041431,0.11024212288075569,18,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,43,0.775839412404672,-0.018023797675710728,0.22592510870715504,-0.2746294566160408,21,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,44,0.779202917445897,0.023604585053253906,0.23320682843965318,-0.0005721002946961169,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,45,0.8230624930757627,0.026484175077979236,0.3269366966951186,0.01862408983846628,15,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,46,0.8235394279664656,0.030381762413342304,0.3279421670941689,0.044594300183825646,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,47,0.8777553008356781,0.08157567533624914,0.4399966530245935,0.3769139067109822,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,48,0.8409486860920646,0.013917150220856841,0.3644195970628579,-0.06510898800039605,18,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,49,0.6982405154296458,0.01342175780372824,0.0553816623584608,-0.06840425729715156,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,50,0.8459076717080837,0.0857667232913982,0.374727515782429,0.40285656059192193,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,51,0.8661705911845522,0.07110552601490486,0.4164459358734281,0.3110602298865125,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,52,0.7868894307058194,-0.01276292456401903,0.24980148096286045,-0.24069145223731953,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,53,0.7947655986067754,0.029466112908005763,0.26673593369671894,0.038495243754997015,18,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,54,0.8121161547307152,0.02493722976151453,0.30377340214826276,0.00831210201354082,16,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,55,0.8293601175940845,0.0285792732226513,0.34018730021878374,0.03258671988843701,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,56,0.8013458752213853,0.007343792633372015,0.28082722661178555,-0.10876282397362295,16,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,57,0.818328936245799,0.01015938008534684,0.3169402527350659,-0.09008490646664402,15,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,58,0.8259582095677209,-0.024510351814866105,0.3330364813951388,-0.3160504053272109,15,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,59,0.6885203659970802,0.004470798287733361,0.03380320712877734,-0.12778264694505842,23,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,60,0.707330562541462,-0.03457513406543774,0.07553822419661757,-0.3792779642684895,24,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,61,0.7864575570970674,-0.007832340513669048,0.24887084032294676,-0.20863471569946454,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,62,0.7967318357673142,0.08570516555107335,0.2709520617095477,0.40247733708866323,18,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,63,0.7425524931664875,-0.045088507629335584,0.1532801191331103,-0.44381231656380005,22,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,64,0.7559784350212126,-0.05307524666944328,0.18269839492640175,-0.49171524620341256,21,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,65,0.7924220887709913,0.05952280889245343,0.26170478201049807,0.23666718784284616,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,66,0.7979779186372925,0.004097137484549692,0.2736215624812189,-0.1302531284531634,23,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,67,0.8114611519250421,0.058127887065129835,0.30238222515316293,0.22761280406167536,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,68,0.7923657294567977,0.022487425976719252,0.2615837070438773,-0.008019741535902626,16,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,69,0.8549383652099904,0.073315029060822,0.3934011856030244,0.3250752057335239,18,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,70,0.783536369284571,-0.03340248157011148,0.24257048499041473,-0.3719811603513766,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,71,0.7686908609595036,0.024343699795832487,0.21041029542413295,0.004355317522088981,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,72,0.7825226946936306,0.005711662538521697,0.24038199224372356,-0.1195731093484674,15,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,73,0.8135450537020871,0.018936722310288936,0.3068062951507471,-0.03168588293389206,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,74,0.763321938439744,0.08035424373968034,0.19872478514601863,0.3693067233158769,18,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,75,0.7767689273106813,-0.004874408769691211,0.2279386279767142,-0.18929946321864202,22,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,76,0.8583663997769502,0.06463590762213961,0.4004559428161879,0.26968896498820877,15,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,77,0.7675594541084851,0.0320570594375219,0.2079500801842768,0.055748847125618374,19,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,78,0.7621816169804932,-0.004207844376995604,0.19623936056966831,-0.1849323784424728,22,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,79,0.838472257399841,0.07290150974776521,0.35925802639351523,0.3224568480268629,25,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,80,0.7089077290080035,0.03770841249853743,0.07903259558738018,0.09331791795064275,31,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,81,0.7408315259237909,0.0066131536540679865,0.14949916014025497,-0.11360379353519619,24,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,82,0.7870121859047822,0.003343632981264613,0.25006596641271334,-0.13523255179527346,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,83,0.8282437895710129,0.03847074994240057,0.3378426064407826,0.09837690658903057,19,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,84,0.8081926255587311,0.018456876551565242,0.2954316666408066,-0.034883082113312744,22,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,85,0.758113370914585,0.02269135283304368,0.18736262165027204,-0.00666026588658334,19,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,86,0.765780005573236,0.004778611269257261,0.20407820824955145,-0.12574693888511182,21,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,87,0.8669740493283016,0.1567326950648223,0.4180864942370651,0.7991344015099963,18,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,88,0.7943267395914825,0.0571344125415239,0.26579426978144977,0.22115295472703955,18,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,89,0.7793817125524504,0.026479227645225943,0.23359356901616693,0.01859111266266579,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,90,0.8429051985484945,0.038140956119949686,0.36849095623007566,0.09618864450251016,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,91,0.8306674309898338,0.002314100636760997,0.34293084382320993,-0.1420306574023668,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,92,0.7539613071120681,0.016271678779986844,0.1782879289419109,-0.04943800098542173,24,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,93,0.7352109580833567,0.009458052147880298,0.1371362730503548,-0.09474052791490326,19,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,94,0.8090723092484032,0.036221783831507655,0.2973037014990807,0.08344568322678109,15,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,95,0.7521898208494403,0.05465201469766757,0.17441172517179782,0.20497247011645361,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,96,0.7140850061717458,0.0005526752752329959,0.09049638451834267,-0.15364625925108266,20,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,97,0.7870354394823488,0.00167659773489131,0.2501160660912206,-0.14623690646390108,18,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,98,0.8197462507093465,-0.009661237030766802,0.3199366302408273,-0.22055183898913164,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,99,0.8341180279029276,0.049375895837296215,0.3501603488007584,0.17041065814212192,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,100,0.7725751189320443,0.021333231016585952,0.21884688944160816,-0.01571381387621669,24,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,101,0.833891944645489,0.12695352324291015,0.34968720574670453,0.6431547342301269,28,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,102,0.8071800689606071,-0.008722323091182458,0.2932756219072667,-0.21443760711483523,18,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,103,0.7868350011447646,-0.004352259061321221,0.24968420283772608,-0.18587882908314465,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,104,0.82935703515684,0.04537919439226377,0.34018082845651393,0.1440928170871347,19,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,105,0.8466479331571177,0.012491007510880888,0.3762630131371988,-0.07459342283788473,15,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,106,0.8111892935218794,0.05256168477327715,0.3018046512430346,0.19130618813887082,19,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,107,0.7335517154173066,0.006486466085017002,0.1334825674279383,-0.11444291653586872,25,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,108,0.790055183099372,0.009432571215250223,0.2566168205198464,-0.09490963991865245,21,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,109,0.8492059036764971,0.004000623021481352,0.3815623837910335,-0.13089111194946276,20,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,110,0.7665927453830809,0.02330774902987201,0.20584701278227224,-0.0025510043816198555,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,111,0.7288198991941213,-0.0065084449058871304,0.12305337962119564,-0.19998983481757984,20,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,112,0.7935810167084102,-0.028629751364760543,0.26419363728071815,-0.3420896667709168,20,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,113,0.8214822159570628,0.13554753552225587,0.323602890850956,0.6897150423301059,21,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,114,0.7476184622610882,-0.013226632539814992,0.16439723427832081,-0.24369433557745587,21,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,115,0.7100811306730683,0.029034659628587076,0.08163176304762224,0.03562086346722015,16,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,116,0.7251300312137205,0.04882248613386669,0.1149113959222087,0.16677308054746307,28,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,117,0.7835570159961391,0.009673583898955016,0.24261504880973608,-0.09330997792317762,24,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,118,0.8111205740330171,0.05773305168493805,0.3016586384934985,0.22504657761151795,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,119,0.7787119882271182,-0.025116268388677997,0.23214475391618172,-0.3198939031476904,15,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,120,0.802371249992951,0.002244612065113779,0.2830181892302844,-0.1424892660734861,19,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,121,0.7654788303277494,0.08695198035944043,0.2034225859098585,0.41014752238054236,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,122,0.8130109026791943,0.021300634833543143,0.3056728579944187,-0.015931094564057502,19,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,123,0.7418398453800278,-0.03035525660942679,0.1517146951762395,-0.35293170186101475,20,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,124,0.832249218769987,0.0181594885483791,0.3462470825430989,-0.03686439344060341,15,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,125,0.7630509550264831,0.03295034380753423,0.19813426366603606,0.061693814840606265,25,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,126,0.8576526287919569,0.06844298386562171,0.3989885804254321,0.29409281094778233,21,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,127,0.791365301671034,0.02327437928860806,0.2594338963750061,-0.0027734685345626505,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,128,0.7711706504682088,0.005392756247002765,0.21579812849757793,-0.1216837758793203,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,129,0.7872235621217102,0.11786765219254398,0.25052135244650375,0.5925575330293121,16,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,130,0.7872767592656696,0.017327677119449006,0.2506359516348703,-0.04240544301129339,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,131,0.840455315784988,0.009875513097496263,0.3633920129994596,-0.09196953938728455,19,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,132,0.8010104228561302,-0.031445300984060676,0.2801101652760988,-0.35976047533409744,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,133,0.7720459603826325,-0.004910984427648001,0.21769844798166796,-0.18953899098872584,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,134,0.7517293341257388,0.000703143704199214,0.1734037030972755,-0.15265478671242708,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,135,0.8233709219823294,0.05369260608854154,0.3275869606243063,0.19870453131309276,18,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,136,0.7491047303286359,0.031093782373633697,0.16765504722754804,0.0493358652311464,19,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,137,0.7372563307660275,0.01961642144232607,0.14163774206447519,-0.02715651972619895,21,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,138,0.8071553683214426,0.0420489669441077,0.29322301003900886,0.12208693077043474,22,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,139,0.8246317848405919,-0.0007275296777595139,0.33024385820088586,-0.1620756843719873,19,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,140,0.7820499209002288,-0.013234515969871822,0.23936090091853898,-0.24374536859601786,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,141,0.8336957380852837,0.022600535829982137,0.3492765271225929,-0.007265697887738918,15,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,142,0.8624865929993822,0.05927855755051006,0.40891013645044655,0.2350831169688717,15,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,143,0.8622904100972169,0.022114740859907892,0.40850821358937417,-0.010504201777929417,20,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,144,0.789287595199489,0.016576207371305916,0.25496539081097996,-0.04741018869047582,19,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,145,0.8767681003053875,0.02814829858636712,0.43799852501526965,0.029714950092636097,20,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,146,0.839162188349138,0.015286095526765818,0.3606969635459409,-0.05599942414921124,16,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,147,0.8261231181713282,0.001948470224512628,0.33338350142584305,-0.14444339961562852,18,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,148,0.8022375879597612,-0.016237910842894186,0.2827326625781624,-0.2631414073945069,18,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,149,0.8459757521222864,0.04604968161061366,0.3748687678147108,0.14851531225835454,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,150,0.7879382077839218,0.018083954434524364,0.2520605979912035,-0.037367607541287325,23,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,151,0.7225318431786599,-0.019974941191275304,0.10917370449378419,-0.28714021565091946,18,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,152,0.7453459284611959,0.048588783488847286,0.1594126383577062,0.1652362868779747,21,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,153,0.8652924734857259,0.09572444553192574,0.41465171898596054,0.4634567294142335,28,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,154,0.7989886692726998,-0.033099221243110516,0.2757855118205397,-0.3700910296629681,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,155,0.7904258987099029,-0.01396448419658424,0.2574141530004875,-0.2484680719930434,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,156,0.8586148054833309,0.05988974849388649,0.4009664205872645,0.23904584628172218,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,157,0.8276084604346443,0.029542606376127663,0.3365073844828156,0.03900481757667458,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,158,0.8159240990676095,0.04384030905323484,0.3118498342709684,0.13393196028410062,22,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,159,0.749346189820067,-0.0025382043241430714,0.16818414681626953,-0.1739783571764677,18,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,160,0.8412801366803866,0.04865233426572655,0.36510973034230904,0.16565422572281077,19,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,161,0.8278627954091717,0.011584284000438832,0.33704197009969444,-0.08062007928542775,16,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,162,0.7832183255449976,-0.0463849274384063,0.24188396039039964,-0.4516557063081711,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,163,0.8250744146156408,0.032823016683704506,0.3311760377855048,0.06084655818725348,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,164,0.7923628959700227,-0.015812514743198666,0.2615776198531166,-0.2603999011927614,19,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,165,0.841837217080451,0.04908149683147164,0.366269285832292,0.16847584022068154,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,166,0.7570600706244883,-0.018422453504735595,0.18506195802264366,-0.2771891136391768,16,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,167,0.8313902049363954,0.04432671056710527,0.34444660120791487,0.13714507685432922,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,168,0.8598690865766478,0.0032484044377904487,0.4035424719862904,-0.13586162094015306,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,169,0.8433600846762236,0.002083485084854643,0.369436706129396,-0.14355255258925453,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,170,0.8524290917677444,0.10616014701123813,0.3882253508046815,0.5253037188566091,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,171,0.8561396342554592,0.015284500054646875,0.39587548512652404,-0.056010043970954514,19,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,172,0.8354272463795624,0.017801624310681455,0.3528987749235693,-0.03924842786482004,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,173,0.8127522805290822,-0.014580195082474545,0.3051239399834335,-0.2524473466463187,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,174,0.8133675544043707,-0.01403879749549316,0.3064296943837842,-0.2489485568295929,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,175,0.9000711362127151,0.022116049067454475,0.48471743174461274,-0.010495480875015221,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,176,0.9290535238146136,0.04182292431415897,0.5414771906802724,0.12059100592203824,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,177,0.7820374887200241,-0.03782396004391692,0.23933404673132602,-0.39939257791761695,19,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,178,0.8569314561342344,0.06843667114753266,0.39750517234045096,0.2940524825380794,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,179,0.858248201059862,0.014887662918558368,0.400213007716509,-0.05865128230259418,15,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,180,0.8232495157455479,0.03055995150990442,0.3273310145200318,0.045781015626729205,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,181,0.8032383777445341,0.013417323007062113,0.28486998672731656,-0.06843375354299462,16,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,182,0.8828116270206088,0.022564825283950426,0.450204879704155,-0.0075037617027113885,15,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,183,0.9035214188207313,0.05020044913234406,0.49155392240903,0.17582631683299602,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,184,0.8464296835893513,-0.02194046478544166,0.3758103939625949,-0.29969910100259173,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,185,0.8383726422361191,0.0058834791895947735,0.3590502075152636,-0.11843572840298171,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,186,0.8980035287285226,0.04847060020451795,0.4806104963987425,0.16445898378037943,15,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,187,0.8616982365033007,0.013462510005095253,0.4072946393765627,-0.06813320783015245,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,188,0.8575570160522479,-0.00907449035276201,0.39879195876144535,-0.21673186663547275,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,189,0.8404694662464004,0.0023414598744318674,0.3634214904887174,-0.1418500845477052,16,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,190,0.8415937129870824,0.04579041252653079,0.3657624932126453,0.14680552555288925,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,191,0.8484798601425547,0.010245635215767837,0.38005926607517715,-0.0895121829815264,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,192,0.8577666095791058,0.020421099080203554,0.39922295569087146,-0.021793614916715182,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,193,0.8389177437626919,0.016376013919348648,0.3601872256018333,-0.04874327068377664,20,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,194,0.8382903545750111,-0.01487710604409279,0.3588785263541978,-0.2543648564803295,15,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,195,0.8642826537387128,0.003996965066409722,0.41258683886886793,-0.13091529085996664,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,196,0.8255927508704082,0.017279565433216078,0.33226730249273007,-0.042725897235678593,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,197,0.8059334608362821,0.00780679942965183,0.29061938859288183,-0.10569377394947457,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,198,0.8726726049494177,0.03824795335145212,0.4296915642207316,0.09689864793749213,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,199,0.9044314922991834,0.024730342720006893,0.4933536366742933,0.006932895247338511,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,200,0.8954346862318752,0.03937248420309961,0.4754974341862829,0.10435770570262654,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,201,0.9034390460974906,0.013022168951365204,0.4913909534732833,-0.07106171837288294,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,202,0.8303354842083253,-0.022002991681959225,0.3422344508994398,-0.3000978792865627,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,203,0.8466772146322764,0.032884472926969506,0.3763237332336057,0.061255504118641224,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,204,0.8523205049082339,0.030499325642303354,0.38800114591070717,0.04537726264133062,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,205,0.8883525388703382,0.01651474931099589,0.4613411303970579,-0.04781944507496692,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,206,0.8817040876987736,0.010586968493026042,0.4479725948901657,-0.08724548642808214,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,207,0.9165044076494469,0.02316896610027082,0.5170876932291185,-0.003476219677954168,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,208,0.8617194372343467,0.024720112251132888,0.4073380970382825,0.006864693744500989,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,209,0.8409193060452731,0.029716144147910885,0.36435841506636657,0.040160830252259395,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,210,0.8447500044929853,0.006844752131436008,0.37232451602728733,-0.11206958109160285,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,211,0.9157316125304643,0.038957282125738034,0.5155763480250403,0.10160430565959218,16,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,212,0.8674432064149623,0.02245208507461821,0.41904396121072035,-0.008255339748715718,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,213,0.8789959309170994,0.007512180629454609,0.44250539085078155,-0.1076467772615565,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,214,0.8105178781542708,0.003365974991030616,0.3003777842804157,-0.13508495525576397,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,215,0.8033629859487084,0.023884653601537242,0.28513601616693207,0.0012950229673409914,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,216,0.8145673028535673,-0.01754728391059868,0.3089743816530799,-0.27156759207400144,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,217,0.9150999259460536,0.04353974781901814,0.5143401616162716,0.13194579540729456,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,218,0.925815320965523,0.04902472182047196,0.5352113094020726,0.16810263742220513,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,219,0.8913450917512014,0.013909507100508815,0.4673335381010809,-0.06515983424053556,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,220,0.8287793350016185,0.0073656133066930096,0.33896767016687596,-0.10861820787994618,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,221,0.8190709254421603,-0.013368385132979303,0.31850925439373623,-0.24461186928144893,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,222,0.8519642792112121,0.0043764396926713215,0.3872654978891782,-0.1284065784266631,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,223,0.8550929081831982,0.00045026640044957655,0.39371963237946234,-0.15432097023177674,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,224,0.877008985194485,0.026310360874413536,0.43848623634634654,0.017465517175568362,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,225,0.9065420798568958,0.05978774090058504,0.49752173112738085,0.23838472236362504,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,226,0.8532610944252271,0.0038251184261055273,0.3899426122768902,-0.13205110305015208,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,227,0.8373900860523497,0.06977564909697884,0.3569995858126243,0.30259597314535347,19,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,228,0.8244631013113206,0.0101015182788329,0.32988853726001693,-0.09046908526121365,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,229,0.8478301528924622,-0.014924967879814299,0.37871349097994855,-0.2546738721992214,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,230,0.924014789124346,0.04276015954660272,0.531718961898329,0.12679173608049812,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,231,0.9149547031401168,0.05031181432760128,0.514055863817345,0.17655737474356567,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,232,0.863778323472068,0.04582672128126595,0.41155495950823046,0.1470449945517005,15,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,233,0.8307816481532151,0.014487076261658726,0.3431704236225312,-0.0613170619143128,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,234,0.8541308642010986,0.023259405520491362,0.39173665546720327,-0.0028732932574235415,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,235,0.8291093957631491,0.02415240388163762,0.339660849843745,0.003080020326869968,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,236,0.8707439861409028,-0.004390734208767221,0.42576998381368175,-0.18613095595591772,15,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,237,0.9103923144085841,0.017814434404893456,0.5051047948497819,-0.039163092829052296,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,238,0.8812235803069435,-0.01022866805088661,0.44700346293652915,-0.22424304867271536,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,239,0.8250593215950868,-0.022485656574721707,0.33114425640920275,-0.30317461212408214,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,240,0.8282467091208146,-0.011215296978176387,0.3378487408942462,-0.23065401862998006,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,241,0.9061157241761238,0.07261533712474429,0.49668038475548154,0.32064358217665767,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,242,0.8616379952991833,-0.0015300966284928317,0.40717115183032365,-0.1673543545523926,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,243,0.8705308656577049,0.026672332865639053,0.4253362524121068,0.019878242600997232,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,244,0.908849611025835,0.03545169360277247,0.5020696281166627,0.07832850324181209,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,245,0.8473115654624144,0.00925044512361754,0.3776388414577666,-0.09611829635942364,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,246,0.8271933026075623,0.030365816715143948,0.3356345668524261,0.04448810089200969,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,247,0.8646614583426281,0.036694062296242655,0.41336161442295355,0.0865828613420891,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,248,0.8166527775859089,0.020064878012281424,0.31339309061093945,-0.024167794533539105,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,249,0.8257669895613181,-0.01464247192319473,0.3326340453840375,-0.2528496183881482,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,250,0.9063384732678403,0.021797441868541493,0.49711998591731676,-0.012619386617374525,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,251,0.859063491585046,-0.0008957302101101746,0.4018882263501452,-0.16318235420216126,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,252,0.8618677726682809,0.011686836503643059,0.40764213742501054,-0.07993859313498544,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,253,0.8442968205908976,0.06258835236610072,0.37138326962595375,0.2564978667018935,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,254,0.8345828034400156,0.020611737773807155,0.3511327861847262,-0.0205229748047152,15,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,255,0.8908503627821941,0.04641826139159031,0.46634394801239587,0.15094522101959326,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,256,0.8641737751191587,-0.02022014380556906,0.412364104147589,-0.28870940552253926,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,257,0.8449847740708124,0.03765198810524466,0.3728119999097428,0.09294338074530549,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,258,0.872495749769002,-0.0036119142139722075,0.4293322121496104,-0.18102510604448108,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,259,0.823543249632324,-0.026691844276214297,0.32795022260861056,-0.3298667502234158,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,260,0.8225223203004844,0.0010879186295518891,0.32579752307215276,-0.1501187373028441,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,261,0.9187942855124666,0.09811156997072935,0.5215596009222995,0.4777576880021049,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,262,0.8690106238986746,0.003817665986444447,0.4222401492971773,-0.13210035577417142,20,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,263,0.8098839903193905,0.005244151811507642,0.2990301242259345,-0.12266712380348403,16,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,264,0.8301721767796653,0.003717598609373385,0.3418917887062047,-0.13276166412516616,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,265,0.8228688466266754,0.03141862341229996,0.3265283615789533,0.051498722264205925,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,266,0.8836388059972556,0.030002152843183673,0.4518707178821689,0.04206594425504209,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,267,0.9069989655701913,0.02327341334113985,0.4984229623291107,-0.0027799081595259426,19,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,268,0.8156819992504734,0.02860259844457772,0.31133693556881614,0.03274213844734146,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,269,0.8563141239329491,-0.0050900285241859,0.39623469685593066,-0.1907113650802499,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,270,0.8541950581506199,-0.027858811949755882,0.39186901856267337,-0.3372329394333286,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,271,0.8257738970983234,-0.00043632135135437163,0.3326485836887385,-0.16015922421804013,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,272,0.8623491002086497,0.016479586460113774,0.4086284594628662,-0.04805359500106855,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,273,0.9029494223480639,0.0551027350952805,0.49042201603174884,0.20791435871541042,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,274,0.8305110993237981,-0.005926429015983667,0.3426028947113172,-0.19618463100287145,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,275,0.8100797344673705,-0.010235410080133983,0.2994463371664615,-0.22428688845006617,13,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,276,0.8468741065656862,0.03931474057138595,0.3767319875658646,0.1039748272716414,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,277,0.8507277419280532,0.01886684428190996,0.3847103541562752,-0.03215149924646157,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,278,0.8658883440213921,0.028626539878498697,0.41586937147776704,0.03290166207335379,16,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,279,0.839130067219059,-0.028544947951673505,0.3606299867877643,-0.34155580453414924,16,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,280,0.8388469552763909,-0.014957547439962155,0.3600395942888678,-0.2548842056389714,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,281,0.8785404763914992,0.061730849071502704,0.4415846975577523,0.2509603908174148,9,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,282,0.8454499775807683,0.012022427933085309,0.3737777147366426,-0.07770824969939961,23,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,283,0.8412988227368523,0.03155477086963595,0.3651486327519636,0.0524051484497952,16,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,284,0.8694099131126111,0.013302163716749941,0.4230537074064372,-0.06919966782515041,15,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,285,0.8566151153535067,0.03598120455560109,0.3968542161054522,0.08184728355356995,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,286,0.8203198369466418,-0.009395875327900743,0.32114847436028054,-0.21882460965729975,12,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,287,0.8452371669359265,-0.002232061341938733,0.3733359829424322,-0.17196756054214912,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,288,0.8627328513759627,0.009150436967371807,0.4094145610839546,-0.09678192823620607,17,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,289,0.8693444700984854,-0.008077994029974101,0.4229203843308725,-0.21023713323869175,19,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,290,0.8058732302391832,0.016042825875524303,0.29049100046747806,-0.050961766498210916,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,291,0.8143896177287758,-0.017830861788225478,0.3085976303835807,-0.27339003790697247,16,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,292,0.8521594369170106,0.04897746484433333,0.3876685462928555,0.16779198243740032,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,293,0.8292485071232377,0.007293678359291041,0.339952958580827,-0.10909494678160639,14,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,294,0.853111673903782,0.0046000704246680285,0.3896342874157907,-0.12692777483537357,16,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,295,0.9014910406128925,0.02549275582621315,0.48753343349623623,0.012015415713712728,20,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,296,0.8423704318157327,-0.002718915618368475,0.3673787237474657,-0.17516497190177094,16,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,297,0.795664756037663,-0.05491887375881879,0.2686645419996135,-0.5026291659483012,10,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,298,0.8433564091938264,-0.010227444829197026,0.3694290657309723,-0.2242350946768381,8,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,299,0.9116117519060841,0.03567083285111913,0.5075009235288637,0.07978487792216088,11,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,BP,300,0.9000229032586868,0.04550926647216104,0.4846217117437209,0.14495098653750277,16,late iterate (cloud),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,80,0.8803103073633256,0.14188693508315697,0.4451604032159834,0.7232522379314918,11,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,81,-73.52720416621113,23.616947870469083,-5.798435097692379,5.751238241337766,480,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,82,-40.81983037453668,-24.51594090393685,-5.217212305506306,-5.790565921050896,468,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,83,-79.75351780172392,20.7627570005187,-5.879010453344142,5.62229944026015,469,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,84,-58.581982873805536,-39.798680156841904,-5.5735243348159775,-6.274699541165982,464,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,85,-77.01260593981775,22.9584970564315,-5.844337192848049,5.722933557024687,462,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,86,-61.47537442478118,-41.980931370580535,-5.621197569498823,-6.328050007892693,463,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,87,-76.33872266536837,24.424507705734296,-5.835625038961124,5.784893240614708,463,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,88,-53.49055889120742,-31.850825647441283,-5.483686119707267,-6.052079522441309,470,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,89,-37.42681736858518,17.410052302767824,-5.131907270620249,5.445971873350073,467,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,90,-7.752884657132303,-3.416442986668748,-3.6237119302237226,-3.8262523773293244,318,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,91,-2.9287139361560395,-0.12684004944384808,-2.7770288946136903,-0.8838719407602234,153,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,92,-0.5553622023791179,-0.5192485477694424,-1.7295492607864813,-1.9980665022621078,58,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,93,0.08592742840486554,-0.08923483867035516,-1.0816697395835462,-0.6954135777721137,48,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,94,0.46459900060686493,0.09835737232714271,-0.4485955320521358,0.47922514983522146,32,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,95,0.6321851577378911,0.009441314276790845,-0.09125300821047601,-0.09485161422105781,17,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,96,0.6555504485439095,0.026038196101352315,-0.0394466073101167,0.015651334317321706,15,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,97,0.6552781616937915,0.027823517429790938,-0.04005121149716986,0.02755063005980605,10,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,98,0.5845980853189272,0.0020519212200705694,-0.19587385038451252,-0.14376082556546907,9,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,99,0.5876661227521539,0.06178430471357103,-0.18918043717728986,0.25130581191486473,11,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,100,0.6017492890995833,-0.01695726081193636,-0.15835234687751765,-0.26777292334998315,8,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,101,0.6095685101769671,0.03328395546352132,-0.1411695648828367,0.06391351307343508,4,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,102,0.6049766689391837,0.025197126276173525,-0.1512654974388671,0.010044672249102585,8,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,103,0.5992626818377949,0.038629916189791974,-0.16380721291913664,0.09943284595255876,7,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,104,0.5919055748575496,-0.033619563758644354,-0.17991765196670723,-0.37333338885495254,9,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,105,0.5900651288694059,0.00965493590605219,-0.183940766345284,-0.09343375790778043,5,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,106,0.6050957812778354,0.02635177832164948,-0.15100379787627782,0.017741590712953708,11,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,107,0.5304728046717841,-0.01070662672346476,-0.312305567063599,-0.2273499015074625,6,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,108,0.5517381634176222,-0.013280137504924593,-0.26696825577863165,-0.2440406852570646,13,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,109,0.5854535889326944,0.034946109347096244,-0.19400829142273238,0.07496781986520319,9,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,110,0.5928603111012029,0.003653222312001247,-0.17782951124342655,-0.1331870728153874,9,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,111,0.624992481322283,-0.07781890007002745,-0.10715823322315546,-0.6334977612410875,7,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,112,0.620013778366502,-0.00562955022836102,-0.11815212525620108,-0.1942425615896144,8,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,113,0.6815422495636474,0.002687445547334487,0.01830169795048835,-0.13956616067259373,10,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,114,0.669642351625449,-0.0069765565574339,-0.00814140803485685,-0.20304826616142752,7,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,115,0.6137275369427886,-0.02615222564381609,-0.13201286734518106,-0.326454671538607,10,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,116,0.6335894385989002,0.014188417877280018,-0.08814489749426233,-0.06330425847128462,8,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,117,0.6053767093589847,0.046918608184065895,-0.15038653525359583,0.15424240301763956,8,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,118,0.6585400095634658,-0.0012487094843566292,-0.032807483620944766,-0.1655041242073847,6,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,119,0.6329957738707114,0.025238562195153396,-0.08945896770870372,0.01032089738719753,6,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,120,0.6740903672048548,0.030129675545637915,0.0017429802088212883,0.042915328701458054,5,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,121,0.6679508355227718,0.0027463898539641426,-0.011900141774757133,-0.13917698451667337,5,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,122,0.6496331042986216,0.04889839058164381,-0.05258225795667154,0.16727213307467587,3,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,123,0.5496493789160639,-0.022915205837592358,-0.2714467292967532,-0.30591042151804126,4,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,124,0.6274337492124253,-0.027585865339903867,-0.10176266500758449,-0.33551159891835725,3,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,125,0.6826683432413345,-0.01730005452815602,0.020803649420578742,-0.2699780251328472,2,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,Relay-BP-1,126,0.6979797544348469,0.008015962568703287,0.05480307177140399,-0.10430700478206162,0,"after restart (line until settled, then dots)",manuscript/figures/data/main_fig1_b_trajectories.csv
+b,TEMPO-BP,0,-0.6054507671691663,-0.3839139607802404,-1.7671562082374428,-1.7250650737775308,128,path (iterations 0 and 1 identical for all four decoders),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,TEMPO-BP,1,-1.2626443549885757,0.1028951123843197,-2.165495039513207,0.5061423170396543,127,path (iterations 0 and 1 identical for all four decoders),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,TEMPO-BP,2,-0.7721057407752427,-0.1483257395095232,-1.8834445560563473,-0.9814478030286986,105,path (iterations 0 and 1 identical for all four decoders),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,TEMPO-BP,3,0.11665323956687168,-0.20971033586198667,-1.0394500457498232,-1.225432983173961,90,path (iterations 0 and 1 identical for all four decoders),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,TEMPO-BP,4,0.22377505824446373,-0.19060747372139206,-0.8806363814219862,-1.1545238802656457,38,path (iterations 0 and 1 identical for all four decoders),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,TEMPO-BP,5,0.40367317520352264,-0.10056093546461087,-0.5681251548519786,-0.7546471628611069,36,path (iterations 0 and 1 identical for all four decoders),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,TEMPO-BP,6,0.5716066324177352,-0.031141724314328517,-0.22411774140519117,-0.35786027002304044,35,path (iterations 0 and 1 identical for all four decoders),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,TEMPO-BP,7,0.5081845815840431,-0.02697115562689274,-0.35916459165916764,-0.33163141954835934,30,path (iterations 0 and 1 identical for all four decoders),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,TEMPO-BP,8,0.6036954168118671,-0.056998887616095825,-0.15407985977732705,-0.5148763854558529,22,path (iterations 0 and 1 identical for all four decoders),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,TEMPO-BP,9,0.6283687543488433,-0.06064238424204122,-0.09969537277621429,-0.5361588671700133,13,path (iterations 0 and 1 identical for all four decoders),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,TEMPO-BP,10,0.6489321785226493,0.028995513181642795,-0.05413765577925964,0.035360051428084883,14,path (iterations 0 and 1 identical for all four decoders),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,TEMPO-BP,11,0.6799947947538559,0.02124375921271553,0.014863383923944649,-0.016310216104032,13,path (iterations 0 and 1 identical for all four decoders),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,TEMPO-BP,12,0.6924980964522789,0.004945568743529426,0.04263612730645936,-0.1246425553255879,12,path (iterations 0 and 1 identical for all four decoders),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,TEMPO-BP,13,0.633638238250497,0.005521241320755425,-0.0880368732295778,-0.12083346772844787,13,path (iterations 0 and 1 identical for all four decoders),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,TEMPO-BP,14,0.5989531523867947,0.008910632587442463,-0.1644858923818158,-0.09837304312826822,9,path (iterations 0 and 1 identical for all four decoders),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,TEMPO-BP,15,0.645333646614736,-0.011186935101106162,-0.0621208806132473,-0.23046985610241877,5,path (iterations 0 and 1 identical for all four decoders),manuscript/figures/data/main_fig1_b_trajectories.csv
+b,TEMPO-BP,16,0.6733060257137498,0.023690400102139516,0.0,0.0,0,path (iterations 0 and 1 identical for all four decoders),manuscript/figures/data/main_fig1_b_trajectories.csv

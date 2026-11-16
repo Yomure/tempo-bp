@@ -1,0 +1,19 @@
+{
+  "code": "coset128",
+  "T": 12,
+  "m": 3,
+  "gamma": "1/100000",
+  "b": 1.0881822434633168,
+  "proved_derivative": 2.113976009150062,
+  "transfer_lambda": 1.0882033830229652,
+  "diagnostic_difference_quotient": 2.113955964833103,
+  "exact_lower": "31669404313620229/29102468167100000",
+  "exact_upper": "717965400187339/659771336300000",
+  "lower": 1.0882033830182871,
+  "upper": 1.0882033830291742,
+  "width": 1.0887095754360867e-11,
+  "H_path": "research/temporal_channel/scan/circuits/coset128_T12/H.npz",
+  "H_sha256": "64a7d6cf31ccfa8f584e8d76ce506c1fc65436b01c25c91ffb76be4ecb058d27",
+  "certificate_sha256": "e5c70ff61217514d411fa2938bfcbe69b6692a033b4516957f0c63fec38081e6",
+  "meaning": "Exact rational CW enclosure for full positive map; transfer root and quotient are numerical diagnostics."
+}

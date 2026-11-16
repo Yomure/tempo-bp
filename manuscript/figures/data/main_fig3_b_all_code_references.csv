@@ -1,0 +1,3 @@
+code,p,reference,shots,failures,rate,ci_low,ci_high,cohort,source
+BB144,0.004,Relay-BP-5,48000,227,0.004729166666666666,0.0041351143784952365,0.005384276892805482,"centre ensemble cohort (48000 shots, 3 seeds)",data/bb/accuracy.csv:row 18
+BB72,0.004,Relay-BP-5,48000,2105,0.043854166666666666,0.0420395133577157,0.04572424156901573,"centre ensemble cohort (48000 shots, 3 seeds)",data/bb/accuracy.csv:row 9

@@ -1,0 +1,53 @@
+{
+  "sources": [
+    {
+      "path": "research/mechanism/out/ablation_bb144_tempo.npz",
+      "sha256": "faf076c1ae55cff2ea8bc4332dfc38fce13b1d3ddfeae2d7e721e1df5a5d1cea"
+    },
+    {
+      "path": "research/mechanism/out/ablation_bb144_no_residual_gate.npz",
+      "sha256": "5e8f5d8c65f63c7f5c2a49c5366035b6d35a607703b10e22ce832e6e768fb8cd"
+    },
+    {
+      "path": "research/mechanism/out/ablation_bb144_nonnegative.npz",
+      "sha256": "d7552143f4bdf71f5f903507e46811056abe922bc1958fdbb0bd5855ac174836"
+    },
+    {
+      "path": "research/mechanism/out/ablation_bb144_bp.npz",
+      "sha256": "e06248351160e2a3f48adef72f4ba582c15966790560d1ae1781ae7da9769e11"
+    },
+    {
+      "path": "research/mechanism/out/ablation_bb144_static.npz",
+      "sha256": "d4353dcd066f0db0b157914796179ccfc4cb68ee61efabd149e07fc7ad52f49d"
+    },
+    {
+      "path": "research/mechanism/out/ablation_bb144_blind_decay.npz",
+      "sha256": "71e15ec09b6906766932373e4641b8bf294bbbfbcc926b4d4647cf9fdb300064"
+    },
+    {
+      "path": "research/mechanism/out/ablation_bb144_always_upper.npz",
+      "sha256": "5a84e50834e81ee6219597d6de15a9c67e258f0aec673b2f8a783d7c27afedab"
+    },
+    {
+      "path": "research/mechanism/out/ablation_bb144_always_lower.npz",
+      "sha256": "d7c77176e22fe2671e451cc331525ac207a03c62694b3f055d0f565e14d772ff"
+    },
+    {
+      "path": "research/mechanism_population/results/server_snapshot/analysis/population.csv",
+      "sha256": "86d63d2fe1cf0519526aac969531b907c41de9752b6b031e0c1e3e00b404e055"
+    }
+  ],
+  "events_unit": "All non-guarded control updates; raw target category; absolute gamma change after blended update",
+  "intervals_c": "Percentile 95% bootstrap, 2000 resamples of 10000 shots, seed 20261113; actions within a shot are not independent",
+  "intervals_d": "Two-sided Wilson 95% binomial intervals",
+  "caveats": [
+    "BB72 no_residual_gate vs TEMPO exact paired Holm p=0.6278, not significant.",
+    "BB72 nonnegative also changes the initialization lower bound, as documented in E1.",
+    "Coset cap=3000, gross and BB72 cap=10000. These are within-code mechanism interventions, not matched-cost cross-code rankings."
+  ],
+  "verification_after_concurrent_source_update": {
+    "source": "research/mechanism_population/results/server_snapshot/analysis/population.csv",
+    "current_sha256": "c482b3c3b4b9d35c42c09022ea4d3682f12b2c4bc7899c589e4ba574950bae09",
+    "result": "Whole-source CSV hash changed during concurrent work. All 16 plotted BB72/Coset ablation count, sample-size, cap and Wilson interval rows remain equal to the frozen data. Original extraction hash retained above."
+  }
+}

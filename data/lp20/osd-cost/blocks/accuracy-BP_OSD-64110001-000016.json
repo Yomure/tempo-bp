@@ -1,0 +1,57 @@
+{
+  "construction_seconds": 0.0,
+  "effective_arm": {
+    "adapter": "relay_bp.ablation_bposd.BposdReferenceDecoder",
+    "cap": 80,
+    "dependencies": {
+      "ldpc": "2.4.1",
+      "stimbposd": "0.2.0"
+    },
+    "effective": {
+      "ms_scaling_factor": 1.0,
+      "omp_thread_count": 1,
+      "schedule": "parallel"
+    },
+    "id": "BP_OSD",
+    "kind": "bp_osd",
+    "kwargs": {},
+    "requested": {
+      "bp_method": "minimum_sum",
+      "max_bp_iters": 80,
+      "osd_method": "osd_cs",
+      "osd_order": 10
+    }
+  },
+  "identity": {
+    "arm": {
+      "adapter": "relay_bp.ablation_bposd.BposdReferenceDecoder",
+      "cap": 80,
+      "dependencies": {
+        "ldpc": "2.4.1",
+        "stimbposd": "0.2.0"
+      },
+      "effective": {
+        "ms_scaling_factor": 1.0,
+        "omp_thread_count": 1,
+        "schedule": "parallel"
+      },
+      "id": "BP_OSD",
+      "kind": "bp_osd",
+      "kwargs": {},
+      "requested": {
+        "bp_method": "minimum_sum",
+        "max_bp_iters": 80,
+        "osd_method": "osd_cs",
+        "osd_order": 10
+      }
+    },
+    "cell": "cost-lp20-00-p001750000",
+    "data_seed": 64110001,
+    "phase": "accuracy",
+    "run_identity": "73b01b42ff2f1e7d3cd02cab405a32eb07cc43e344b30f432cc9d90deec7e732",
+    "start": 16,
+    "stop": 20
+  },
+  "npz_sha256": "3bec5649e6a24825d02e912117bbb76f3473057eb2486621554f1db4432ed08f",
+  "worker_pid": 2621886
+}

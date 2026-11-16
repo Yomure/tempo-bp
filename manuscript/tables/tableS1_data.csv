@@ -1,0 +1,47 @@
+p,method,shots,invalid,wrong_class,failures,nonfinite,mean_depth,p99_depth,cohort,source
+0.2,BP,30000,34,62,96,0,25.29,90.0,side-point shared cohort,data/bb/accuracy.csv:row 52
+0.2,Mem-BP,30000,5,96,101,8,8.4774,26.0,side-point shared cohort,data/bb/accuracy.csv:row 53
+0.2,DMem-BP,30000,4,270,274,0,10.5659,39.0,side-point shared cohort,data/bb/accuracy.csv:row 54
+0.2,DMem-warm,30000,1,95,96,0,6.529133333333333,26.0,side-point shared cohort,data/bb/accuracy.csv:row 55
+0.2,BP+OSD+CS-10,30000,0,94,94,0,,,side-point shared cohort,data/bb/accuracy.csv:row 57
+0.2,Relay-BP-1,30000,0,94,94,0,6.0347,26.0,side-point shared cohort,data/bb/relay1-accuracy.csv:row 8
+0.2,Relay-BP-5,30000,0,76,76,0,31.673633333333335,132.0,side-point shared cohort,data/bb/accuracy.csv:row 58
+0.2,TEMPO-BP,30000,1,76,77,0,8.2041,37.0,side-point shared cohort,data/bb/accuracy.csv:row 56
+0.2,TEMPO ensemble,30000,0,67,67,0,11.8559,89.0,side-point shared cohort,data/bb/accuracy.csv:row 59
+0.3,BP,15000,181,138,319,0,165.47313333333332,10000.0,side-point shared cohort,data/bb/accuracy.csv:row 20
+0.3,Mem-BP,15000,14,258,272,20,27.3798,93.0,side-point shared cohort,data/bb/accuracy.csv:row 21
+0.3,DMem-BP,15000,19,627,646,0,34.223933333333335,233.02000000000044,side-point shared cohort,data/bb/accuracy.csv:row 22
+0.3,DMem-warm,15000,4,279,283,0,15.373066666666666,98.0,side-point shared cohort,data/bb/accuracy.csv:row 23
+0.3,BP+OSD+CS-10,15000,0,281,281,0,,,side-point shared cohort,data/bb/accuracy.csv:row 25
+0.3,Relay-BP-1,15000,0,272,272,0,10.914,98.0,side-point shared cohort,data/bb/relay1-accuracy.csv:row 4
+0.3,Relay-BP-5,15000,0,216,216,0,53.858133333333335,352.0,side-point shared cohort,data/bb/accuracy.csv:row 26
+0.3,TEMPO-BP,15000,6,226,232,0,22.356266666666667,187.04000000000087,side-point shared cohort,data/bb/accuracy.csv:row 24
+0.3,TEMPO ensemble,15000,1,181,182,0,27.8202,276.0,side-point shared cohort,data/bb/accuracy.csv:row 27
+0.4,BP,20000,869,474,1343,0,551.95,10000.0,centre single-path cohort (20000 shots),data/bb/accuracy.csv:row 2
+0.4,Mem-BP,20000,128,973,1101,132,104.77915,2280.1899999999696,centre single-path cohort (20000 shots),data/bb/accuracy.csv:row 3
+0.4,DMem-BP,20000,131,2309,2440,0,125.68405,3140.029999999995,centre single-path cohort (20000 shots),data/bb/accuracy.csv:row 4
+0.4,DMem-warm,20000,39,1111,1150,0,49.70945,315.0099999999984,centre single-path cohort (20000 shots),data/bb/accuracy.csv:row 5
+0.4,TEMPO-static,20000,362,729,1091,0,259.3899,10000.0,centre single-path cohort (20000 shots),data/bb/accuracy.csv:row 8
+0.4,BP+OSD+CS-10,20000,0,1257,1257,0,,,centre single-path cohort (20000 shots),data/bb/accuracy.csv:row 7
+0.4,Relay-BP-1,48000,1,2544,2545,0,21.733208333333334,236.0,"centre ensemble cohort (48000 shots, 3 seeds)",data/bb/relay1-accuracy.csv:row 2
+0.4,Relay-BP-5,48000,1,2104,2105,0,99.83483333333334,828.010000000002,"centre ensemble cohort (48000 shots, 3 seeds)",data/bb/accuracy.csv:row 9
+0.4,TEMPO-BP,20000,38,891,929,0,67.7163,871.0399999999936,centre single-path cohort (20000 shots),data/bb/accuracy.csv:row 6
+0.4,TEMPO ensemble,48000,0,1786,1786,0,63.22225,1097.010000000002,"centre ensemble cohort (48000 shots, 3 seeds)",data/bb/accuracy.csv:row 10
+0.5,BP,15000,1759,651,2410,0,1391.3504,10000.0,side-point shared cohort,data/bb/accuracy.csv:row 36
+0.5,Mem-BP,15000,252,1658,1910,252,249.62266666666667,10000.0,side-point shared cohort,data/bb/accuracy.csv:row 37
+0.5,DMem-BP,15000,286,3524,3810,0,330.7846,10000.0,side-point shared cohort,data/bb/accuracy.csv:row 38
+0.5,DMem-warm,15000,116,1945,2061,0,148.1198,4565.790000000017,side-point shared cohort,data/bb/accuracy.csv:row 39
+0.5,BP+OSD+CS-10,15000,0,2220,2220,0,,,side-point shared cohort,data/bb/accuracy.csv:row 41
+0.5,Relay-BP-1,15000,1,1947,1948,0,47.78066666666667,540.0,side-point shared cohort,data/bb/relay1-accuracy.csv:row 6
+0.5,Relay-BP-5,15000,1,1627,1628,0,204.40206666666666,2047.1000000000022,side-point shared cohort,data/bb/accuracy.csv:row 42
+0.5,TEMPO-BP,15000,80,1622,1702,0,156.81753333333333,3469.1200000000026,side-point shared cohort,data/bb/accuracy.csv:row 40
+0.5,TEMPO ensemble,15000,2,1368,1370,0,138.6132,1808.0,side-point shared cohort,data/bb/accuracy.csv:row 43
+0.6,BP,10000,2450,661,3111,0,2740.9608,10000.0,side-point shared cohort,data/bb/accuracy.csv:row 68
+0.6,Mem-BP,10000,405,2111,2516,374,574.7483,10000.0,side-point shared cohort,data/bb/accuracy.csv:row 69
+0.6,DMem-BP,10000,425,3838,4263,0,693.604,10000.0,side-point shared cohort,data/bb/accuracy.csv:row 70
+0.6,DMem-warm,10000,178,2483,2661,0,317.6972,10000.0,side-point shared cohort,data/bb/accuracy.csv:row 71
+0.6,BP+OSD+CS-10,10000,0,2886,2886,0,,,side-point shared cohort,data/bb/accuracy.csv:row 73
+0.6,Relay-BP-1,10000,1,2516,2517,0,98.1162,1205.0,side-point shared cohort,data/bb/relay1-accuracy.csv:row 10
+0.6,Relay-BP-5,10000,1,2194,2195,0,409.2893,4520.260000000006,side-point shared cohort,data/bb/accuracy.csv:row 74
+0.6,TEMPO-BP,10000,118,2116,2234,0,336.5542,10000.0,side-point shared cohort,data/bb/accuracy.csv:row 72
+0.6,TEMPO ensemble,10000,4,1937,1941,0,270.2375,1808.0,side-point shared cohort,data/bb/accuracy.csv:row 75

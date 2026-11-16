@@ -1,0 +1,37 @@
+code,p,method,shots,mean_s,median_s,tail_s,tail,mean_iter,is_latency,scope,source
+BB144,0.4,BP,5000,0.17541336032849503,,1.5930684219568503,P99,1200.1324,True,single decoder API,data/bb/timing.csv:row 11
+BB144,0.4,Mem-BP,5000,0.10048088826838648,,1.358152203620412,P99,811.6096,True,single decoder API,data/bb/timing.csv:row 12
+BB144,0.4,DMem-BP,5000,0.26953244752531175,,1.6810962031327654,P99,1637.2978,True,single decoder API,data/bb/timing.csv:row 13
+BB144,0.4,DMem-warm,5000,0.08619932856762316,,1.6869652756769211,P99,517.4212,True,single decoder API,data/bb/timing.csv:row 14
+BB144,0.4,TEMPO-static,5000,0.15044876257177675,,1.2828420762129826,P99,1244.0848,True,single decoder API,data/bb/timing.csv:row 17
+BB144,0.4,BP+OSD+CS-10,5000,0.06210341529606376,,0.21036759692768103,P99,,True,single decoder API,data/bb/timing.csv:row 16
+BB144,0.4,Relay-BP-1,5000,0.026412927638366817,,0.37451222250470917,P99,158.9982,True,single decoder API,data/bb/relay1-timing.csv:row 3
+BB144,0.4,Relay-BP-5,5000,0.08715851334281033,,1.471447999037927,P99,517.8492,True,single decoder API,data/bb/timing.csv:row 18
+BB144,0.4,TEMPO-BP,5000,0.01918575214911252,,0.2560906553961156,P99,90.5876,True,single decoder API,data/bb/timing.csv:row 15
+BB144,0.4,TEMPO ensemble,5000,0.15918075412124164,,2.137630883399401,P99,807.9286,False,sum of member API times,data/bb/timing.csv:row 19
+BB72,0.4,BP,10000,0.022246111771435245,,0.4278604644373991,P99,546.2985,True,single decoder API,data/bb/timing.csv:row 2
+BB72,0.4,Mem-BP,10000,0.0040511176773637995,,0.10597355027333892,P99,111.1365,True,single decoder API,data/bb/timing.csv:row 3
+BB72,0.4,DMem-BP,10000,0.0053017924224142915,,0.12459882634750116,P99,125.7496,True,single decoder API,data/bb/timing.csv:row 4
+BB72,0.4,DMem-warm,10000,0.002140180317964405,,0.013080664811423058,P99,51.274,True,single decoder API,data/bb/timing.csv:row 5
+BB72,0.4,TEMPO-static,10000,0.01060731172017986,,0.3994901197589934,P99,266.0635,True,single decoder API,data/bb/timing.csv:row 8
+BB72,0.4,BP+OSD+CS-10,10000,0.0020898677239543756,,0.012555318015511147,P99,,True,single decoder API,data/bb/timing.csv:row 7
+BB72,0.4,Relay-BP-1,10000,0.0009261248005321249,,0.010167085325811068,P99,21.4688,True,single decoder API,data/bb/relay1-timing.csv:row 2
+BB72,0.4,Relay-BP-5,10000,0.004405980757746147,,0.039479224291862965,P99,102.3584,True,single decoder API,data/bb/timing.csv:row 9
+BB72,0.4,TEMPO-BP,10000,0.003527935631014407,,0.039690492653171684,P99,69.4279,True,single decoder API,data/bb/timing.csv:row 6
+BB72,0.4,TEMPO ensemble,10000,0.014274303617147962,,0.18107157502556223,P99,269.3337,False,sum of member API times,data/bb/timing.csv:row 10
+LP20,0.175,BP,100,5.575447401361307,0.5208054464892484,29.76084131616517,P95,,True,single_worker_timing,data/lp20/summary.csv:row 10
+LP20,0.175,Relay-BP-5,100,46.01250779721071,58.51835121802287,60.26317243966041,P95,,True,single_worker_timing,data/lp20/summary.csv:row 11
+LP20,0.175,TEMPO-BP,100,0.3894108558015432,0.16428992251167074,0.735874227073509,P95,,True,single_worker_timing,data/lp20/summary.csv:row 12
+LP20,0.175,TEMPO ensemble,100,5.218094357980881,3.471283305087127,14.183228806831174,P95,,False,single_worker_timing (sum of 15 serial member APIs),data/lp20/summary.csv:row 13
+Kasai-96,0.06875,BP,100,2.9552363898442127,0.1604458885267377,15.639924817596329,P95,,True,single_worker_timing,data/kasai/summary.csv:row 10
+Kasai-96,0.06875,Relay-BP-5,100,5.14432385479915,1.1020339819951914,29.07456320388592,P95,,True,single_worker_timing,data/kasai/summary.csv:row 11
+Kasai-96,0.06875,TEMPO-BP,100,0.43823385433061046,0.11481805896619335,0.9190963362634624,P95,,True,single_worker_timing,data/kasai/summary.csv:row 12
+Kasai-96,0.06875,TEMPO ensemble,100,5.560261286715977,2.6989877270534635,21.48124654275016,P95,,False,single_worker_timing (sum of 15 serial member APIs),data/kasai/summary.csv:row 13
+Coset-128,0.4,BP,100,0.8584640473965556,0.08176852506585419,2.558992063556798,P95,,True,single decoder API,data/coset128/timing.csv:row 10
+Coset-128,0.4,Relay-BP-5,100,0.707146393302828,0.1097315443912521,4.826326372346375,P95,,True,single decoder API,data/coset128/timing.csv:row 11
+Coset-128,0.4,TEMPO-BP,100,0.16174751272657886,0.014029865502379835,1.0435923083103256,P95,,True,single decoder API,data/coset128/timing.csv:row 12
+Coset-128,0.4,TEMPO ensemble,100,1.047335399093572,0.4402181664481759,4.665898933645803,P95,,False,sum of 15 serial member APIs,data/coset128/timing.csv:row 13
+Mitten-540,0.1125,BP,100,2.0688044310105034,0.2167275594547391,15.436081420106348,P95,,True,single decoder API,data/mitten/timing.csv:row 10
+Mitten-540,0.1125,Relay-BP-5,100,9.980403486269061,5.795397167094052,31.214599791320506,P95,,True,single decoder API,data/mitten/timing.csv:row 11
+Mitten-540,0.1125,TEMPO-BP,100,0.2900976631580852,0.11115913256071508,0.6953686931403334,P95,,True,single decoder API,data/mitten/timing.csv:row 12
+Mitten-540,0.1125,TEMPO ensemble,100,4.159277404427994,2.5864213906461373,13.626451085007277,P95,,False,sum of 15 serial member APIs; excludes selector,data/mitten/timing.csv:row 13

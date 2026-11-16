@@ -1,0 +1,19 @@
+{
+  "code": "lp20",
+  "T": 12,
+  "m": 2,
+  "gamma0": "-1/38",
+  "gamma0_float": -0.02631578947368421,
+  "exact_unit_ray": true,
+  "H_path": "research/temporal_channel/scan/circuits/lp20_T12/H.npz",
+  "H_sha256": "211f72dca330133bb26866fb4acca4090502bd1afd97a1169ce5c9226abb9238",
+  "certificate_sha256": "f80f6f4dfddfa1e2a3ae2e88d8c75b62a260a00d9a8eaa7b2356545c389f4b9e",
+  "minimum_u": 507,
+  "minimum_R": 1482,
+  "check_mismatches": 0,
+  "b": 1.0547660764816467,
+  "positive_derivative": 2.025354144343421,
+  "derivative_scope": "proved conditional on the endpoint path structural test; not a fit",
+  "scope": "exact positive fixed ray; not global Schur stability or decoder threshold",
+  "seconds": 0.13437914848327637
+}

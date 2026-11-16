@@ -1,0 +1,19 @@
+code,seed,method,shots,invalid,wrong_class,failures,rate,source
+BB144,1,TEMPO ensemble,16000,8,41,49,0.0030625,data/bb/seed-results.csv:row 9
+BB144,1,Relay-BP-5,16000,28,48,76,0.00475,data/bb/seed-results.csv:row 8
+BB144,1,Relay-BP-1,16000,28,75,103,0.0064375,data/bb/relay1-seed-results.csv:row 5
+BB144,2,TEMPO ensemble,16000,18,43,61,0.0038125,data/bb/seed-results.csv:row 11
+BB144,2,Relay-BP-5,16000,34,48,82,0.005125,data/bb/seed-results.csv:row 10
+BB144,2,Relay-BP-1,16000,34,85,119,0.0074375,data/bb/relay1-seed-results.csv:row 6
+BB144,3,TEMPO ensemble,16000,13,46,59,0.0036875,data/bb/seed-results.csv:row 13
+BB144,3,Relay-BP-5,16000,30,39,69,0.0043125,data/bb/seed-results.csv:row 12
+BB144,3,Relay-BP-1,16000,30,75,105,0.0065625,data/bb/relay1-seed-results.csv:row 7
+BB72,1,TEMPO ensemble,16000,0,598,598,0.037375,data/bb/seed-results.csv:row 3
+BB72,1,Relay-BP-5,16000,0,733,733,0.0458125,data/bb/seed-results.csv:row 2
+BB72,1,Relay-BP-1,16000,0,893,893,0.0558125,data/bb/relay1-seed-results.csv:row 2
+BB72,2,TEMPO ensemble,16000,0,594,594,0.037125,data/bb/seed-results.csv:row 5
+BB72,2,Relay-BP-5,16000,0,680,680,0.0425,data/bb/seed-results.csv:row 4
+BB72,2,Relay-BP-1,16000,0,828,828,0.05175,data/bb/relay1-seed-results.csv:row 3
+BB72,3,TEMPO ensemble,16000,0,594,594,0.037125,data/bb/seed-results.csv:row 7
+BB72,3,Relay-BP-5,16000,1,691,692,0.04325,data/bb/seed-results.csv:row 6
+BB72,3,Relay-BP-1,16000,1,823,824,0.0515,data/bb/relay1-seed-results.csv:row 4

@@ -1,0 +1,19 @@
+{
+  "code": "bb72",
+  "T": 6,
+  "m": 2,
+  "gamma0": "-1/20",
+  "gamma0_float": -0.05,
+  "exact_unit_ray": true,
+  "H_path": "research/temporal_channel/memory/inputs/bb72/H.npz",
+  "H_sha256": "05e8cdacc7718e670cc21c189d47de9d7d2a850b0ebf588536baf348de018db7",
+  "certificate_sha256": "848932ae876e3ac3a765673cb59c483598922efd0960a3ac7955fe4197c96a34",
+  "minimum_u": 147,
+  "minimum_R": 420,
+  "check_mismatches": 0,
+  "b": 1.1040895136738123,
+  "positive_derivative": 1.978412579179439,
+  "derivative_scope": "proved conditional on the endpoint path structural test; not a fit",
+  "scope": "exact positive fixed ray; not global Schur stability or decoder threshold",
+  "seconds": 0.00406193733215332
+}

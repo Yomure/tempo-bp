@@ -1,0 +1,14 @@
+[package]
+name = "tempo_bp"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description.workspace = true
+
+[dependencies]
+num-traits = "0.2"
+# The per-shot memory field is drawn from rand 0.8's StdRng (ChaCha12) and
+# Uniform<f64>. Changing either version changes every sampled field.
+rand = "=0.8.5"
+rand_chacha = "=0.3.1"
+rayon = "1.10"

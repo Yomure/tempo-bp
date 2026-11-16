@@ -1,0 +1,136 @@
+\section*{Supplementary Note 5\quad Hardware latency estimate}
+\addcontentsline{toc}{section}{Supplementary Note 5: Hardware latency estimate}
+
+This note models the decoding time of one window on a fully parallel field-programmable gate array (FPGA) from the measured iteration counts.  The
+primary quantity is the decoding time of one window,
+\begin{equation}
+ D_{\rm window}=N_{\rm iter}\,\tau_{\rm iter},
+ \label{eq:si-window-time}
+\end{equation}
+where $N_{\rm iter}$ is the number of executed iterations and
+$\tau_{\rm iter}$ is the time per iteration.  A window contains 12 syndrome
+rounds for the gross code and 6 for BB-72, following the
+reference implementation.
+
+\subsection*{5.1 Reference implementation and iteration time}
+
+The published fully parallel Relay-BP implementation for the gross code gives
+each variable node and each check node its own compute unit, wired according to
+$H$, and runs a flooding schedule in which the check update and the variable
+update each take one clock cycle~\cite{maurer2025grossfpga}.  With a 12~ns clock
+this is
+\begin{equation}\label{eq:si-iteration-time}
+\tau_{\rm iter}=2\ \text{cycles}=24\ \text{ns per iteration}.
+\end{equation}
+The reference uses 4-bit messages plus sign for split X/Z decoding, computes the
+memory term with shifts and adds, uses one decoding window of 12 syndrome
+rounds, and has a convergence checker that can signal the controller.  The
+Relay-BP paper budgets about 20~ns per iteration from an earlier fully parallel
+design; we use 24~ns consistently.
+
+TEMPO-BP retains the BP message-passing updates.  The memory-weighted prior has
+the same form as in Mem-BP and Relay-BP, and the look-ahead is the check update
+that the next iteration would perform anyway (Supplementary Note~1,
+Proposition~\ref{prop:noextra}).  What it adds is the controller: per variable,
+the sum $Q_i$ of the new check messages, a count of at most $d_i$ unsatisfied
+neighboring checks, two table lookups for $\tanh$, one reciprocal of $D_i$ by
+table lookup, a few multiplications and additions, and three clippings.  The delay of this
+fixed-point controller has not been measured.  We
+assume it costs $c_{\rm hw}$ extra clock cycles, with $c_{\rm hw}=2$ as the nominal value and $c_{\rm hw}=4$
+as a sensitivity value.
+
+The controller runs once every $K$ iterations.  The average iteration time is
+therefore
+\begin{equation}\label{eq:si-tempo-time}
+\tau_{\rm TEMPO}=\tau_{\rm iter}\Bigl(1+\frac{c_{\rm hw}}{2K}\Bigr),
+\end{equation}
+which for $c_{\rm hw}=2$ is 30~ns for $K=4$ (gross code) and 27~ns for $K=8$
+(BB-72).  For the ensemble we take the smallest update interval among the
+members, which is conservative: $K=4$ for the gross code (30~ns) and $K=1$ for
+BB-72 (48~ns).  The factor $c_{\rm hw}/(2K)$ gives a first-order model: it assumes the
+controller cycles are inserted between the two message-passing phases and that
+the two phases still take one clock each.  For $c_{\rm hw}=4$ the gross-code TEMPO-BP and
+ensemble iteration times become 36~ns (20\% above 30~ns); the BB-72
+TEMPO-BP time becomes 30~ns (11\% above 27~ns) and its ensemble time 72~ns (50\%
+above 48~ns).
+
+\subsection*{5.2 Estimated decoding time of one window}
+
+Under the parallel FPGA timing model, the TEMPO ensemble reduces the worst-case single-window decoding time bound to 36.15~$\mu$s on the gross code and 86.78~$\mu$s on BB-72 (12 and 5 times below Relay-BP-5's 433.92~$\mu$s) and lowers the gross-code $p=0.4\%$ mean window time from 12.83~$\mu$s to 3.94~$\mu$s; on BB-72, where member M07 uses $K=1$ ($\tau_{\rm TEMPO}=48$~ns), the ensemble trades a modestly higher nominal mean window time at $p\ge0.3\%$ for this fivefold reduction in the worst-case latency bound. Supplementary Tables~\ref{tab:S5} and~\ref{tab:S6} report the mean, the 99th
+percentile and the iteration-limit (worst-case) decoding time of one window for
+the gross code and BB-72.  The iteration counts are the measured
+means and 99th percentiles over shots.  For the ensemble we use the ideal
+parallel depth, the per-shot maximum over members; a serial sum of member times
+is not an ensemble latency.  Relay-BP-5 uses $\tau_{\rm iter}=24$~ns.
+
+The worst-case entries follow from the iteration limits.  On the gross code,
+TEMPO-BP with 10,000 iterations gives $10{,}000\times30~{\rm ns}=300~\mu$s per
+window; the 15-member ensemble, limited to 1,205 iterations per member, gives
+$1{,}205\times30~{\rm ns}=36.15~\mu$s; and Relay-BP-5, limited to 18,080
+iterations, gives $18{,}080\times24~{\rm ns}=433.92~\mu$s.  On
+BB-72 the corresponding limits are 270~$\mu$s for TEMPO-BP,
+$1{,}808\times48~{\rm ns}=86.78~\mu$s for the 10-member ensemble and
+433.92~$\mu$s for Relay-BP-5.
+
+Representative model estimates are obtained from the same table.  The
+gross-code ensemble bound is $36.15~\mu$s $=1{,}205\times30$~ns.  The
+Relay-BP-5 bound is $433.92~\mu$s $=18{,}080\times24$~ns.  At $p=0.4\%$ the
+ensemble mean depth of 131.42 iterations gives $3.94~\mu$s
+$=131.42\times30$~ns, and the Relay-BP-5 mean of 534.43 iterations gives
+$12.83~\mu$s $=534.43\times24$~ns.  These values round to 36, 434, 3.9
+and 12.8~$\mu$s.  Dividing a window time by 12 (or 6) gives an amortized
+time per round; this is not the latency of a round, and we do
+not use it as a deadline~\cite{tang2026hierarchical}.  At a 1~$\mu$s syndrome period a 12-round window spans
+12~$\mu$s, so the 36~$\mu$s bound is three times the span of one window; it is a
+bound on the decoding time of that window, not a guarantee for a stream of
+overlapping windows.  Conversely, the number of TEMPO-BP iterations that fit
+within the 12~$\mu$s span of one window is $12~\mu{\rm s}/30~{\rm ns}=400$; this is the
+vertical line in Fig.~1e of the main text, an estimate rather than a deadline.
+
+\subsection*{5.3 Cost of the ensemble and total work}
+
+The bound is paid for with parallel decoders.  The gross-code ensemble uses
+$S=15$ instances and the BB-72 ensemble $S=10$.  The reference
+implementation uses about half of the logic of one AMD XCVU19P for one X decoder
+of the gross code, so the 15-member ensemble needs about eight such devices
+before the controller's extra logic, or an ASIC. The device count for the ten-member BB-72 ensemble requires a code-specific area estimate.  The per-window bound assumes that the members run concurrently.
+
+While concurrent execution bounds per-window critical-path depth, aggregate work over all members follows a distinct scaling. Supplementary Table~\ref{tab:S7} compares the
+mean total number of iterations summed over the ensemble members with the mean
+iteration count of Relay-BP-5 at each of the ten operating points.  The ratio
+ranges from 0.87 (gross code, $p=0.6\%$) to 2.7 (BB-72, $p=0.5\%$).  At
+the iteration limit the 15 members total $15\times1{,}205=18{,}075$ iterations,
+against 18,080 for Relay-BP-5.  The ensemble therefore exchanges area and, at
+most points, total work for a lower per-window bound.
+
+\subsection*{5.4 Assumptions and limits}
+
+The hardware latency estimates in Supplementary Tables~\ref{tab:S5} and~\ref{tab:S6} rely on the following modeling scope and assumptions:
+\begin{itemize}
+\item The estimate counts iterations, not measured hardware time.  TEMPO-BP has
+not been implemented on an FPGA, and its accuracy has been measured only in
+double-precision floating point.  The effect of 4- to 6-bit fixed-point
+arithmetic on the controller, and on the division by $D_i$, is untested; while 99.80\% of raw targets $\gamma_i^\star$ on the gross code are projected to the interval endpoints $\gamma_{\min}$ or $\gamma_{\max}$ before partial stepping (Supplementary Table~\ref{tab:S9}), fixed-point robustness still depends on whether quantization alters the denominator guard, target sign or projection branch.  The
+division is costed as part of $c_{\rm hw}$ but has not been built.
+\item A sliding window with a commit region is not modeled.  We estimate the
+decoding time of one complete window; we do not simulate overlapping windows,
+their commit width, or their back-pressure.  Streaming operation, in which a
+new window starts before the previous one is committed, is also not modeled.
+\item Convergence checking, leg transitions of Relay-BP, and the ensemble selection of the correction
+most probable under the priors (a sum of prior costs followed by a comparison
+over members) are not included. Their hardware costs have not been measured
+and need not be the same across decoders.
+\item The ensemble assumes one decoder per member.  The reference implementation
+uses about half of the logic of an AMD XCVU19P for one X decoder of the gross
+code, so a 15-member ensemble needs several such devices or an ASIC.  The
+per-window estimate assumes that the members run concurrently; a serial API sum
+is not an ensemble latency.
+\item The bivariate bicycle circuits and noise model are those of IBM's public
+Relay-BP benchmark (uniform circuit-level noise including idling errors).  The
+FPGA study quotes per-round latencies for its own simulation settings, so its
+figures and ours should not be compared digit by digit.
+\item The $c_{\rm hw}=4$ sensitivity raises the gross-code TEMPO-BP and ensemble entries
+by 20\%, the BB-72 TEMPO-BP entries by 11\% and the BB-72
+ensemble entries by 50\%.  The gross-code comparisons with Relay-BP-5 retain their direction, whereas on BB-72---while the worst-case bound remains 3.3 times below Relay-BP-5---the ensemble mean at $p=0.2\%$ and 99th percentile at $p=0.6\%$ and the single-run mean at $p=0.6\%$ cross above Relay-BP-5.
+\item Accordingly, the values in Supplementary Tables~\ref{tab:S5} and~\ref{tab:S6} represent architectural model projections for a fully parallel datapath rather than physical hardware measurements~\cite{tang2026hierarchical}.
+\end{itemize}

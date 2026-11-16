@@ -1,0 +1,8 @@
+code,gamma,median,q25,q75,n,selected_n,precision,source
+gross,0.02,0.0385,,,,40,rounded_to_4_decimals,POPULATION_RESULTS.md_section_3
+gross,0.05,0.0913,,,,40,rounded_to_4_decimals,POPULATION_RESULTS.md_section_3
+gross,0.1,0.1693,,,,40,rounded_to_4_decimals,POPULATION_RESULTS.md_section_3
+gross,0.15,0.2377,,,,40,rounded_to_4_decimals,POPULATION_RESULTS.md_section_3
+gross,0.2,0.2989,,,,40,rounded_to_4_decimals,POPULATION_RESULTS.md_section_3
+gross,0.3,0.4055,,,,40,rounded_to_4_decimals,POPULATION_RESULTS.md_section_3
+gross,0.4,0.4968,,,,40,rounded_to_4_decimals,POPULATION_RESULTS.md_section_3

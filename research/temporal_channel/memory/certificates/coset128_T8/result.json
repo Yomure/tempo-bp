@@ -1,0 +1,19 @@
+{
+  "code": "coset128",
+  "T": 8,
+  "m": 3,
+  "gamma0": "-1/17",
+  "gamma0_float": -0.058823529411764705,
+  "exact_unit_ray": true,
+  "H_path": "research/temporal_channel/scan/circuits/coset128_T8/H.npz",
+  "H_sha256": "33ee4bb0fcd5734b57dce1c3c29ff0d9f6b7fc3e08b772211994d58766074e95",
+  "certificate_sha256": "37ddbab4b195bc3e1a65ce102e6b4caab53b29b9ef25ba92642ceacb52a1bed5",
+  "minimum_u": 162,
+  "minimum_R": 612,
+  "check_mismatches": 0,
+  "b": 1.129830963909753,
+  "positive_derivative": 2.071526225365835,
+  "derivative_scope": "proved conditional on the endpoint path structural test; not a fit",
+  "scope": "exact positive fixed ray; not global Schur stability or decoder threshold",
+  "seconds": 0.02107095718383789
+}

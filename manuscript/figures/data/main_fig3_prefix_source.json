@@ -1,0 +1,47 @@
+{
+  "archive": "data/bb/raw/sgam-first-paper-v5-20261030-complete.tar.zst",
+  "archive_sha256": "7049f19c02799145666a36724a09e8b346dfefb65a012e631337e57699ab198a",
+  "archive_npz_blocks_verified": 20256,
+  "source_sha256": "41b1fc11a857c728ef8371388078aa990dd966b51510d728af2e7181fd01bb55",
+  "source": "main_fig3_prefix_source.npz",
+  "cells": [
+    {
+      "code": "BB72",
+      "seed": 1,
+      "shots": 16000,
+      "archive_cell": "results/sgam-first-paper-v5-20261030-recovery1/cells/BB72-p004-ensemble-seed1"
+    },
+    {
+      "code": "BB72",
+      "seed": 2,
+      "shots": 16000,
+      "archive_cell": "results/sgam-first-paper-v5-20261030-recovery1/cells/BB72-p004-ensemble-seed2"
+    },
+    {
+      "code": "BB72",
+      "seed": 3,
+      "shots": 16000,
+      "archive_cell": "results/sgam-first-paper-v5-20261030-recovery1/cells/BB72-p004-ensemble-seed3"
+    },
+    {
+      "code": "BB144",
+      "seed": 1,
+      "shots": 16000,
+      "archive_cell": "results/sgam-first-paper-v5-20261030-recovery1/cells/BB144-p004-ensemble-seed1"
+    },
+    {
+      "code": "BB144",
+      "seed": 2,
+      "shots": 16000,
+      "archive_cell": "results/sgam-first-paper-v5-20261030-recovery1/cells/BB144-p004-ensemble-seed2"
+    },
+    {
+      "code": "BB144",
+      "seed": 3,
+      "shots": 16000,
+      "archive_cell": "results/sgam-first-paper-v5-20261030-recovery1/cells/BB144-p004-ensemble-seed3"
+    }
+  ],
+  "new_decoder_calls": 0,
+  "selection": "minimum prior_cost among valid members; first roster member on ties; all-invalid is failure"
+}

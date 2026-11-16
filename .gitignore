@@ -1,0 +1,40 @@
+# Local builds and environments
+target/
+build/
+dist/
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+*.pyc
+*.so
+*.pyd
+*.dylib
+*.whl
+.DS_Store
+._*
+# Private configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+.aws/
+.ssh/
+# Local outputs and raw server archives
+tmp/
+validation-output/
+*.tar.gz
+*.tar.zst
+# TeX auxiliary files
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.toc

@@ -1,0 +1,19 @@
+{
+  "code": "mitten540",
+  "T": 16,
+  "m": 2,
+  "gamma0": "-1/50",
+  "gamma0_float": -0.02,
+  "exact_unit_ray": true,
+  "H_path": "research/temporal_channel/scan/circuits/mitten540_T16/H.npz",
+  "H_sha256": "cee0b41b8349da431181fdcfd406b9e5e309b0940e62b8f7c0d3827c004689e9",
+  "certificate_sha256": "233a0b3f0484e8d7a7cd88ffcf3ba36d4c2b36258ba7be93df517593d1151fe5",
+  "minimum_u": 867,
+  "minimum_R": 2550,
+  "check_mismatches": 0,
+  "b": 1.0416160106505838,
+  "positive_derivative": 2.038503175450828,
+  "derivative_scope": "proved conditional on the endpoint path structural test; not a fit",
+  "scope": "exact positive fixed ray; not global Schur stability or decoder threshold",
+  "seconds": 0.1330580711364746
+}

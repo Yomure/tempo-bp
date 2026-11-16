@@ -1,0 +1,11 @@
+panel,decoder,code,p,rounds,shots,failures,failure_rate_per_shot,failure_rate_per_round,per_round_cp95_low,per_round_cp95_high,mean_iterations_drawn,p99_iterations_drawn,depth_definition,source
+e,TEMPO-static,BB144,0.004,12,100000,12337,0.12337,0.010912543819534598,0.01072166010586287,0.011105894529973584,1218.22515,10000.0,iterations of the single path,data/bb/accuracy.csv:row 17
+e,BP,BB144,0.004,12,100000,9836,0.09836,0.008591212102259993,0.008422853588685329,0.008762027688990386,1243.8249,10000.0,iterations of the single path,data/bb/accuracy.csv:row 11
+e,Mem-BP,BB144,0.004,12,100000,7486,0.07486,0.0064632065105966275,0.0063180079682850195,0.0066108537787423665,800.34632,10000.0,iterations of the single path,data/bb/accuracy.csv:row 12
+e,DMem-warm,BB144,0.004,12,100000,4818,0.04818,0.0041064900237517766,0.003991543741952586,0.004223877149178509,532.95248,10000.0,iterations of the single path,data/bb/accuracy.csv:row 14
+e,Relay-BP-5,BB144,0.004,12,48000,227,0.004729166666666666,0.00039495403151725234,0.00034524768882109253,0.0004498008387164063,534.4306041666666,10612.140000000029,iterations of the single path,data/bb/accuracy.csv:row 18
+e,Relay-BP-1,BB144,0.004,12,48000,327,0.0068125,0.0005694886971607288,0.0005094395274472891,0.0006346613974451564,153.87795833333334,2458.040000000008,iterations of the single path,data/bb/relay1-accuracy.csv:row 3
+e,TEMPO-BP,BB144,0.004,12,100000,730,0.0073,0.000610378258893054,0.0005669070718913731,0.0006562940700861692,91.68531,1278.0,iterations of the single path,data/bb/accuracy.csv:row 15
+e,TEMPO ensemble,BB144,0.004,12,48000,169,0.0035208333333333333,0.0002938773140948361,0.00025124248231159376,0.0003416692485664831,131.42295833333333,1205.0,per-shot max over members (ideal parallel depth),data/bb/accuracy.csv:row 19
+e,BP+OSD+CS-10,BB144,0.004,12,100000,2510,0.0251,0.0021161226277518017,0.0020342099557511886,0.002200472316243775,,,reference line (iterations not comparable),data/bb/accuracy.csv:row 16
+e,FPGA window budget (estimate),BB144,0.004,12,,,,,,,400.0,,window span 12 x 1 us / tau_TEMPO 30 ns; tau_TEMPO = 24 ns x (1 + 2/(2 x 4)),"manuscript/si/note5_hardware.tex, section 5.1, eq. (si-tempo-time); section 5.2"

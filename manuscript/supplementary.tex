@@ -1,0 +1,455 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=2.0cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,longtable,array,xcolor}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage{float}
+\usepackage{placeins}
+\usepackage{url}
+\usepackage{caption}
+\captionsetup[table]{font=footnotesize}
+\usepackage[hidelinks]{hyperref}
+\usepackage{stylesetting}
+
+\providecommand{\bibcommenthead}{}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\renewcommand{\tablename}{Supplementary Table}
+\renewcommand{\figurename}{Supplementary Figure}
+\renewcommand{\thetable}{\arabic{table}}
+\renewcommand{\thefigure}{\arabic{figure}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\renewcommand{\arraystretch}{1.05}
+\newcommand{\SItablefont}{\scriptsize}
+\newcommand{\SItablenotefont}{\scriptsize}
+\allowdisplaybreaks
+
+\title{\bfseries Supplementary Information\\[4pt]
+Closing the loop on memory: accurate, shallow and transferable decoding of quantum LDPC codes}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Notation and glossary}
+
+Symbols follow the main text and Methods. Indexed messages $m_{a\to i}$
+and the scalar temporal multiplier $m$ are distinct. Ensemble size is $S$;
+Relay-BP's requested solution count is $S_{\rm R}$.
+
+\begingroup\SItablefont
+\renewcommand{\theHtable}{notation.\arabic{table}}
+\begin{longtable}{@{}p{43mm}p{122mm}@{}}
+\toprule
+Symbol & Meaning \\
+\midrule\endfirsthead
+\toprule
+Symbol & Meaning \\
+\midrule\endhead
+\bottomrule\endfoot
+$H$, $O$ & Detector--fault incidence matrix and logical-observable matrix. \\
+$M$, $N$, $K_{\rm L}$ & Numbers of detectors, fault mechanisms and logical observables. \\
+$E$, $\mathcal N(a)$, $\mathcal M(i)$ & Tanner edges, variables adjacent to check $a$, and checks adjacent to variable $i$. \\
+$s$, $e$, $\hat e$ & Observed syndrome, sampled fault vector and returned correction. \\
+$p$, $p_i$, $L_i$ & Physical error rate, fault prior and prior log-likelihood ratio. \\
+$m_{a\to i}$, $\mu_{i\to a}$ & Check-to-variable and variable-to-check messages. \\
+$R_i$, $\Lambda_i$, $Q_i$ & Variable belief, memory-weighted prior and summed check field. \\
+$D_i=R_i-L_i$ & Displacement of the belief from its prior. \\
+$\gamma_i$, $\gamma$ & Variable memory strength and a uniform memory strength. \\
+$\Gamma=[\gamma_{\min},\gamma_{\max}]$ & Admissible interval for the controller. \\
+$[\gamma^-,\gamma^+)$ & Interval for the initial random memory strengths. \\
+$\gamma_0$ & Memory strength at which the temporal-channel growth factor is one; not the Mem-BP value $0.15$. \\
+$\alpha$ & Min-sum normalization, equal to one throughout. \\
+$z=s\oplus H\hat e$, $\rho_i$ & Check residual and local fraction of unsatisfied checks. \\
+$c_i$, $T_{\rm conf}$ & Variable confidence and its scale. \\
+$\kappa_0$, $\kappa_i$, $\beta$ & Step scale, variable step size and residual-gate weight. \\
+$U_i$, $\zeta$, $T_{\rm tgt}$ & Target belief, magnitude bound and target scale. \\
+$\epsilon$ & Denominator guard for $D_i$. \\
+$K$, $W$, $I_{\max}$ & Update interval, warm-up iterations and total iteration limit. \\
+$t$, $\tau$ & Iteration index and convergence time or executed iteration count. \\
+$T$ & Number of syndrome-extraction rounds; not an iteration limit. \\
+$S$, $B$, $S_{\rm R}$ & Ensemble size, total iteration budget and requested Relay solutions. \\
+$m$, $b$, $\lambda$ & Temporal multiplier, channel coefficient and growth factor per iteration. \\
+$n$, $P_{\rm L}$, $P$ & Shot count, logical failure rate per shot and statistical test probability. \\
+$\lambda_s$, $\mathcal S_s(t)$, $\eta$ & Syndrome escape rate, survival probability and population-tail exponent. \\
+$\Gamma_{\rm E}$ & Euler gamma function in Note~4; distinct from the controller interval $\Gamma$. \\
+$c_{\rm hw}$, $\tau_{\rm iter}$ & Extra controller clock cycles and time per iteration (Note~5). \\
+\end{longtable}
+\endgroup
+
+\newpage
+\subsection*{Glossary of execution concepts and metrics}
+
+\begingroup\SItablefont
+\renewcommand{\theHtable}{glossary.\arabic{table}}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{43mm}p{122mm}@{}}
+\toprule
+Term & Definition and usage across the manuscript \\
+\midrule\endfirsthead
+\toprule
+Term & Definition and usage across the manuscript \\
+\midrule\endhead
+\bottomrule\endfoot
+Shot (circuit trial) & One complete $T$-round X-basis trial ($T\in\{6,12,18,20\}$) generating syndrome $s=He$; distinct from a decoder \emph{run}. \\
+Run (single run / instance) & One end-to-end decoder call per shot returning $\hat e$; the ensemble runs $S$ concurrent instances (members), whereas Relay-BP runs sequentially. \\
+Single-path & Comparison class of decoders in which one trajectory uses one memory field that is never repeatedly redrawn (fixed, or adjusted by feedback): BP, Mem-BP, DMem-BP, DMem-warm, TEMPO-static, TEMPO-BP and BP+OSD+CS-10. \\
+Leg / successive legs & One Relay-BP run of up to 60 iterations with a fresh random memory field, started from the previous leg's beliefs $R_i$ (up to 300 legs after warm-up); distinct from independent restarts ($R^{(0)}=L$). \\
+Candidate selection & Relay-BP-1 stops at the first valid correction ($H\hat e=s$). Relay-BP-5 requests five valid corrections across successive legs, and the TEMPO ensemble collects valid member corrections; both select the candidate most probable under the priors. \\
+Failure count \& $P_{\rm L}$ & Failures or per-shot rate $P_{\rm L}=\text{failures}/\text{shots}$ from non-convergence ($H\hat e\ne s$) or wrong logical class ($O\hat e\ne Oe$); raw counts require matched cohorts. \\
+Per-round failure rate ($\epsilon_{\rm L}$) & Normalized convention $\epsilon_{\rm L}=1-(1-P_{\rm L})^{1/T}$ plotted on log axes across differing $T$ (Main Figs.~1e, 2a,b, 3c,d, 4a--d). \\
+Iteration count & Sequential BP steps per shot (warm-up and all legs included); means and the 99th percentile span all shots (censored at cap), whereas Main Fig.~1c plots converged medians. \\
+Decoding depth & Critical-path iteration count per shot: iteration count for $S=1$, and $\max_{k=1..S}\tau_k$ (capped at $\lfloor B/S\rfloor=\lfloor 18{,}080/S\rfloor$) for the $S$-member ensemble. \\
+Summed work \& CPU time & Aggregate ensemble work $\sum_{k=1}^S\tau_k$ (Supplementary Table~7); wall-clock time uses separate single-thread benchmarks (Supplementary Table~4). \\
+\end{longtable}
+\endgroup
+\setcounter{table}{0}
+
+\input{si/note1_properties.tex}
+
+\setcounter{theorem}{0}
+\renewcommand{\thetable}{2.\arabic{table}}
+\renewcommand{\theHtable}{2.\arabic{table}}
+\setcounter{table}{0}
+\input{si/note2_theory.tex}
+\FloatBarrier
+\renewcommand{\thetable}{\arabic{table}}
+\renewcommand{\theHtable}{\arabic{table}}
+\setcounter{table}{0}
+
+\renewcommand{\thetable}{3.\arabic{table}}
+\renewcommand{\theHtable}{3.\arabic{table}}
+\setcounter{table}{0}
+\input{si/note3_mechanism.tex}
+\FloatBarrier
+\renewcommand{\thetable}{4.\arabic{table}}
+\renewcommand{\theHtable}{4.\arabic{table}}
+\renewcommand{\thetheorem}{4.\arabic{theorem}}
+\renewcommand{\theHtheorem}{4.\arabic{theorem}}
+\setcounter{table}{0}
+\input{si/note4_convergence.tex}
+\FloatBarrier
+\renewcommand{\thetable}{\arabic{table}}
+\renewcommand{\theHtable}{\arabic{table}}
+\renewcommand{\thetheorem}{\arabic{theorem}}
+\renewcommand{\theHtheorem}{\arabic{theorem}}
+\setcounter{table}{0}
+\input{si/note5_hardware.tex}
+\FloatBarrier
+
+\section*{Supplementary Tables}
+\addcontentsline{toc}{section}{Supplementary Tables}
+
+\subsection*{Supplementary Table 1: BB-72 failure breakdown}
+
+Supplementary Table~\ref{tab:S1} lists every decoder at every tested noise point of
+BB-72.  It is the complete version of the center-point comparison in
+the main text, with the failure split into non-convergence and convergence to a
+wrong logical class.  This breakdown illustrates the regime on distance-6 BB-72 where valid wrong-class outcomes dominate overall failures rather than non-convergence.  The ``Nonfinite'' column counts returned posteriors containing a
+non-finite value; this statistic is reported separately and is not added to the
+failure total. At $p=0.4\%$, Relay-BP-1, Relay-BP-5 and the TEMPO ensemble
+share a 48,000-shot cohort; the other rows use 20,000 common shots (corresponding to per-shot failure rates of 6.72\% for BP, 6.29\% for BP+OSD+CS-10 and 4.65\% for TEMPO-BP over 20,000 shots, and 5.30\% for Relay-BP-1, 4.39\% for Relay-BP-5 and 3.72\% for the TEMPO ensemble over 48,000 shots).
+
+\input{tables/tableS1.tex}
+
+\subsection*{Supplementary Table 2: paired tests}
+
+Supplementary Table~\ref{tab:S2} collects the exact McNemar tests and their Holm adjustments.
+The families are defined as listed in the table: ten center-point comparisons
+on the bivariate bicycle codes, eight ensemble-versus-Relay-BP-5 comparisons at
+the other error rates, ten TEMPO-BP-versus-BP comparisons, ten
+TEMPO-BP-versus-Relay-BP-1 comparisons, twelve new LP20/Kasai-96 comparisons,
+nine Mitten-540 comparisons and nine Coset-128 comparisons on 8,000 new shots
+per point. Only the LP20/Kasai-96 and Mitten-540 families were declared before
+the corresponding samples were collected; the remaining families are post hoc.
+The two ensemble-versus-Relay-BP-5 comparisons at $p=0.4\%$ belong only to the
+ten-comparison center-point family. Probabilities
+below the double-precision range are shown as $<10^{-300}$; the exact integer-tail
+logarithms are retained in the CSV companion, so the ordering and the Holm
+decision remain exact.  A non-significant entry is a non-rejection, not a
+demonstration of equivalence. The reused LP20 and Kasai-96 center rows are
+outside every Holm family and are therefore not included in the table.
+On 2,000 paired shots at $p=0.175\%$ for LP20, the unadjusted exact $P$ values
+against Relay-BP-5 are $2.31\times10^{-33}$ for TEMPO-BP and
+$1.79\times10^{-43}$ for the TEMPO ensemble; at $p=0.06875\%$ for Kasai-96,
+they are $3.38\times10^{-24}$ and $6.25\times10^{-28}$, respectively.
+These reused center-point tests are descriptive, without a Holm adjustment.
+
+\input{tables/tableS2.tex}
+
+\subsection*{Supplementary Table 3: per-seed ensemble results}
+
+Supplementary Table~\ref{tab:S3} gives the three independent 16,000-shot sample sets at
+$p=0.4\%$ for the ensemble, Relay-BP-5 and Relay-BP-1.  These replicates verify that the ensemble advantage in both center comparisons reproduces in each independent seed alongside the pooled totals, using the complete member roster; the
+per-member limits are 1,205 iterations on the gross code and 1,808 on
+BB-72.  The Relay-BP-1 rows use the same seeds but are a descriptive
+comparison, not part of the ensemble family.
+
+\input{tables/tableS3.tex}
+
+\subsection*{Supplementary Table 4: isolated timing}
+
+Supplementary Table~\ref{tab:S4} reports every isolated single-worker timing record in the data
+layer, on all six codes.  It is the table behind the cost statements in the main
+text and Fig.~4e of the main text: the transfer rows use 100 fixed inputs per method, the
+bivariate bicycle rows use 5,000 (gross, BB-144) and 10,000 (BB-72) inputs.
+The ``Latency?'' column
+is important: the ensemble row is the sum of the serial member API calls (10 or
+15 members) and is not an ensemble latency.  On the gross code (BB-144), TEMPO-BP is faster in isolated single-worker runtime than BP+OSD+CS-10; on BB-72 the order reverses.  The transfer timing
+does not include BP+OSD+CS-10 in the transfer benchmark.
+
+\input{tables/tableS4.tex}
+
+\subsection*{Supplementary Tables 5 and 6: hardware latency estimates}
+
+Supplementary Tables~\ref{tab:S5} and~\ref{tab:S6} give the estimated decoding
+time of one window for the gross code (BB-144) and BB-72 that is derived in
+Supplementary Note~5.  These entries represent model estimates for a proposed fully parallel FPGA architecture rather than hardware measurements.  The columns are the mean, 99th percentile and
+iteration-limit time of one 12-round (gross) or 6-round (BB-72) window,
+in $\mu$s, for TEMPO-BP, the TEMPO ensemble and Relay-BP-5; the ensemble is an
+ideal parallel depth and the Relay-BP-5 entries use the reference 24~ns
+iteration time.  Dividing a window time by the number of rounds gives an
+amortized time per round, not a latency, and is not used as a deadline.  The
+tables should be read together with the assumptions in Note~5.4, especially the
+untested fixed-point controller, the unmodeled sliding window and streaming
+operation, the one-decoder-per-member resource assumption and the $c_{\rm hw}=4$
+sensitivity.
+
+\input{tables/tableS5.tex}
+\input{tables/tableS6.tex}
+
+\IfFileExists{tables/tableS7_work.tex}{%
+\subsection*{Supplementary Table 7: work and depth}
+Supplementary Table~\ref{tab:S7} reports, for the ten gross-code and
+BB-72 operating points, the ensemble size, the per-member iteration cap,
+the mean and 99th-percentile ideal-parallel depth of the ensemble, the total
+iterations summed over its members, the corresponding Relay-BP-5 iteration
+counts and the two ratios.  Across these points, aggregate ensemble work ranges from $0.87\times$ (gross code, $p=0.6\%$) to $2.68\times$ Relay-BP-5 (Supplementary Note~5.3), exposing area and work requirements alongside the bounded depth.  ``Ens. total'' gives the recorded sum over members per shot rather than an $S$-times-depth product; the depth ratio is Relay mean divided by ensemble mean
+depth, and the work ratio is ensemble total divided by Relay mean iterations.
+
+\begin{table}[!htbp]
+\caption{Ensemble depth and total work against Relay-BP-5 at the ten operating points.}\label{tab:S7}
+\input{tables/tableS7_work.tex}
+\end{table}
+}{}
+
+\IfFileExists{tables/tableS8_parameters.tex}{%
+\subsection*{Supplementary Table 8: profiles and ensemble parameters}
+Supplementary Table~\ref{tab:S8} lists every TEMPO-BP profile parameter for the
+two single-run TEMPO-BP profiles and for every ensemble member, to four significant digits.  It
+is the parameter record behind the single-run TEMPO-BP and ensemble results: the
+controller interval, residual gate, step scale, target clipping and iteration
+cap are part of the algorithm's definition, and the member roster is the one
+used in the ensemble.  Rather than reporting a tuning search, the table records the frozen
+values used throughout evaluation.
+
+\IfFileExists{tables/tableS8_parameters.tex}{\input{tables/tableS8_parameters.tex}}{}
+}{}
+
+\IfFileExists{tables/tableS9_actions.tex}{%
+\subsection*{Supplementary Table 9: control actions}
+Supplementary Table~\ref{tab:S9} classifies the controller actions on the
+gross-code diagnostic sample at $p=0.4\%$: requested memory strengths below $\gamma_{\min}$, above
+$\gamma_{\max}$ and inside the interval, with their share of events and of the
+total absolute change in $\gamma$.  Matching the main-text breakdown, about 99\% of actions request strengths below $\gamma_{\min}$ (brake), 0.8\% above $\gamma_{\max}$ (hold) and 0.2\% inside $\Gamma$, while the rare hold and interior actions supply about 13\% of the total change in $\gamma$ (evaluated on the 10,000-shot ablation cohort).
+
+\begin{table}[!htbp]
+\caption{Control-action classes on the gross code (BB-144) at $p=0.4\%$.}\label{tab:S9}
+\input{tables/tableS9_actions.tex}
+\end{table}
+}{}
+
+\FloatBarrier
+\begingroup
+\setlength{\parskip}{2pt}
+\setlength{\abovecaptionskip}{4pt}
+\setlength{\textfloatsep}{6pt plus 2pt minus 2pt}
+\setlength{\intextsep}{6pt plus 2pt minus 2pt}
+\setlength{\floatsep}{6pt plus 2pt minus 2pt}
+\section*{Supplementary Figures}
+\addcontentsline{toc}{section}{Supplementary Figures}
+
+\subsection*{Supplementary Figure 1: uniform memory on six codes}
+
+Supplementary Figure~\ref{fig:S1} shows the uniform-memory logical failure rate per shot
+on each code, with the TEMPO-BP level on the same cohort. All six codes have
+complete fifteen-point grids.
+The caps, sample sizes and physical error rates differ between panels;
+comparisons are within each panel, not across codes. Supplementary Note~3
+reports the counts and failure compositions.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/figS1.pdf}
+\caption{Uniform-memory failure curves on the six codes.  Each panel shows the
+logical failure rate per shot against a constant memory strength $\gamma$ (gray, exact Clopper--Pearson
+95\% intervals) and the TEMPO-BP rate on the same syndrome cohort (accent line
+and band).  The panels use the mechanism cohorts at the stated physical error
+rate, sample size and iteration cap to probe uniform-memory behavior rather than benchmark accuracy.  The
+six codes all show complete fifteen-point grids. Negative memory strengths increase failures to
+converge; sufficiently large positive strengths increase logical failures
+beyond the observed minimum, with different failure compositions on different
+codes.}
+\label{fig:S1}
+\end{figure}
+
+\subsection*{Supplementary Figure 2: the disordered-field map}
+
+Supplementary Figure~\ref{fig:S2}a is the full $7\times6$ center--width map of
+the 42 disordered fields.  Each cell is the number of failures in 4,000 common
+gross-code shots; the outlined cells are the three selected on this discovery
+sample and re-evaluated on fresh shots in panel b.  The map is the evidence that
+the sampled low-failure region includes multiple intervals: the best discovery cell has $c=0.10,w=0.20$, but the neighboring
+$c=0.10,w=0$ cell is almost as good, and wider intervals at the same center are
+worse.  Panel~b confirms a shared 6.6\%--8.2\% failure floor across these best static intervals (664, 689 and 820 failures in 10,000 shots), nearly an order of magnitude above TEMPO-BP (71 failures on the same shots).
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/figS2.pdf}
+\caption{Disordered-memory scan on the gross code.  \textbf{a}, Failure count in
+4,000 common shots for each interval center $c$ and width $w$; the color scale
+is the count out of 4,000.  The three outlined cells were selected on this
+discovery sample.  \textbf{b}, Discovery logical failure rate per shot against confirmation
+logical failure rate per shot on an independent 10,000-shot sample for the three selected cells
+(errors, exact Clopper--Pearson 95\% intervals); the diagonal is equality.  The TEMPO-BP
+confirmation rate is below the displayed axis range, so its count is shown as a
+direct label, 71 of 10,000, rather than as a point or line.  }
+\label{fig:S2}
+\end{figure}
+\FloatBarrier
+
+\subsection*{Supplementary Figure 3: per-syndrome time scales}
+
+Supplementary Figure~\ref{fig:S3}a is the split-half check behind the rank
+correlation quoted in the main text: each point is one hard syndrome, with the
+fitted convergence rate from the first 64 seeds against the rate from the last 64.
+The points lie close to the diagonal, so the difficulty ordering is reproducible
+even though the absolute rates are not tightly estimated for the slowest rows.
+Panel b shows the distribution of the effective time scale $1/\hat\lambda_s$ over the 400
+hard syndromes; the 1st and 99th percentiles differ by a factor of about 627.
+The histogram characterizes the selected hard stratum, with the inverse fitted rate $1/\hat\lambda_s$ serving as an effective convergence time scale.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/figS3.pdf}
+\caption{Per-syndrome convergence-time statistics on the gross code at
+$p=0.4\%$.  \textbf{a}, Convergence rate fitted on the first 64 seeds against the rate
+fitted on the last 64, for the 400 hard syndromes; the line is equality and the
+Spearman correlation is 0.986.  \textbf{b}, Distribution of the effective time scale $1/\hat\lambda_s$ over the same syndromes; dashed lines mark the 1st
+and 99th percentiles (about 20 and 12,300 iterations, ratio 627).  The rates are
+censored shifted-exponential estimates characterizing late-time convergence behavior (Supplementary Note~4).}
+\label{fig:S3}
+\end{figure}
+\FloatBarrier
+
+\subsection*{Supplementary Figure 4: all decoders on BB-72}
+
+Supplementary Figure~\ref{fig:S4} completes the single-path, repeated-leg and ensemble
+comparisons on BB-72. Accuracy panels show BP, Mem-BP, DMem-BP and TEMPO-BP (a);
+DMem-warm, TEMPO-static and TEMPO-BP (b); and BP+OSD+CS-10, Relay-BP-1,
+Relay-BP-5, the TEMPO ensemble and TEMPO-BP (c). Mean and 99th-percentile
+iteration panels show BP and Mem-BP (d), DMem-warm, Relay-BP-1 and TEMPO-BP (e), and
+Relay-BP-5 and the TEMPO ensemble (f). The single-path group comprises BP,
+Mem-BP, BP+OSD+CS-10, DMem-BP, DMem-warm and TEMPO-BP; Relay-BP-1 and
+Relay-BP-5 search over successive legs, and the TEMPO ensemble searches in parallel.
+On BB-72, the single-path decoders separate much more narrowly, with TEMPO-BP
+having the lowest failure rate among them at the center. Against Relay-BP-1, TEMPO-BP achieves fewer failures at all five noise rates, whereas Relay-BP-1 requires fewer iterations and less single-core time. DMem-BP and TEMPO-static are shown
+for completeness in panels a and b, respectively; they are ablations, and their
+iteration counts are not plotted in panels d--f.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/figS4.pdf}
+\caption{Accuracy and iteration depth of all decoders on BB-72.
+\textbf{a}--\textbf{c}, Logical failure rate per round against physical error
+rate for BP, Mem-BP, DMem-BP and TEMPO-BP (\textbf{a}); DMem-warm,
+TEMPO-static and TEMPO-BP (\textbf{b}); and BP+OSD+CS-10, Relay-BP-1,
+Relay-BP-5, the TEMPO ensemble and TEMPO-BP (\textbf{c}). TEMPO-static was
+measured only at $p=0.4\%$. \textbf{d}--\textbf{f}, Mean and
+99th-percentile iterations for BP and Mem-BP (\textbf{d}), DMem-warm and
+Relay-BP-1 and TEMPO-BP (\textbf{e}), and Relay-BP-5 and the TEMPO ensemble (\textbf{f});
+the ensemble uses ideal parallel depth. Error bars are exact
+two-sided 95\% Clopper--Pearson intervals transformed per round.  Sample sizes
+are those of Supplementary Table~1; Relay-BP-1, Relay-BP-5 and the ensemble
+at $p=0.4\%$ use the same 48,000-shot benchmark cohort.}
+\label{fig:S4}
+\end{figure}
+
+\IfFileExists{figures/figS5.pdf}{%
+\subsection*{Supplementary Figure 5: cross-code growth rates}
+
+Supplementary Figure~\ref{fig:S5} collects the growth-branch diagnostics on
+one scale.  Panel a shows the median rate of the growing trajectories against
+memory strength for the six codes, with interquartile bars and the exact law
+$\lambda^2-(1+\gamma)\lambda-\gamma=0$; points with fewer than five growing
+trajectories are omitted.  Panel b shows the fraction of unconverged
+trajectories that are growing across all 19 memory strengths.  The figure is
+descriptive; the amplitude is the largest absolute variable belief.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/figS5.pdf}
+\caption{Cross-code growth rates of unconverged trajectories.  \textbf{a},
+Median late-time growth rate of the growing trajectories (rate $>10^{-3}$;
+amplitude: largest absolute variable belief) against memory strength $\gamma\ge0$ for the
+six codes, with interquartile bars and only points with at least five growing
+trajectories; the black curve is $\ln\lambda_+$ from
+$\lambda^2-(1+\gamma)\lambda-\gamma=0$.  \textbf{b}, Fraction of unconverged
+trajectories that are growing against $\gamma$ for all 19 values and the six
+codes.  Marker shapes follow the shared code map.  }
+\label{fig:S5}
+\end{figure}
+}{}
+
+\IfFileExists{figures/figS6.pdf}{%
+\FloatBarrier
+\subsection*{Supplementary Figure 6: temporal doubling time}
+\setcounter{figure}{5}
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.52\textwidth]{figures/figS6.pdf}
+\caption{Asymptotic doubling time of the unsigned, prior-free temporal channel
+against the number of syndrome-extraction rounds $T$. Lines, the theorem gives
+$T+1$ for $m=2$ and $(T+1)\ln2/\ln3$ for $m=3$. Filled symbols, exact
+certificates on detector graphs rebuilt with different $T$ (triangles, LP20;
+crosses, Mitten-540; diamonds, Coset-128). Open symbols, detector graphs of the
+gross code, BB-72 and Kasai-96, which satisfy the hypotheses of
+the theorem but on which no sampled trajectory grows at this rate.}
+\label{fig:S6}
+\end{figure}
+}{}
+
+\IfFileExists{figures/figS7.pdf}{%
+\clearpage
+\subsection*{Supplementary Figure 7: one certified control action}
+\setcounter{figure}{6}
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.52\textwidth]{figures/figS7.pdf}
+\caption{Belief (log-likelihood ratio) of one fault variable after a control
+step in two branches that differ in a single action. In this stored trajectory
+the decoder reaches a syndrome-valid correction in the correct logical class
+at the fourth iteration after the control step (iteration 16) only in the branch
+retaining the action. This single-trajectory comparison illustrates how retaining one bounded hold action alters belief evolution over four iterations.}
+\label{fig:S7}
+\end{figure}
+}{}
+
+\FloatBarrier
+\endgroup
+\bibliographystyle{sn-nature}
+\bibliography{refs/refs_verified,refs/extra}
+
+\end{document}

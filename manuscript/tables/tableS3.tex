@@ -1,0 +1,34 @@
+\begin{table}[!htbp]\SItablefont
+\caption{Per-seed ensemble results at $p=0.4\%$. Rates are logical failure rates per shot.}\label{tab:S3}
+{\centering
+\begin{tabular}{@{}l r l r r r r r@{}}
+\toprule
+Code & Seed & Decoder & Shots & Invalid & Wrong class & Failures & Rate (\%) \\
+\midrule
+BB-144 & 1 & TEMPO ensemble & 16,000 & 8 & 41 & 49 & 0.306 \\
+BB-144 & 1 & Relay-BP-5 & 16,000 & 28 & 48 & 76 & 0.475 \\
+BB-144 & 1 & Relay-BP-1 & 16,000 & 28 & 75 & 103 & 0.644 \\
+\addlinespace[1pt]
+BB-144 & 2 & TEMPO ensemble & 16,000 & 18 & 43 & 61 & 0.381 \\
+BB-144 & 2 & Relay-BP-5 & 16,000 & 34 & 48 & 82 & 0.513 \\
+BB-144 & 2 & Relay-BP-1 & 16,000 & 34 & 85 & 119 & 0.744 \\
+\addlinespace[1pt]
+BB-144 & 3 & TEMPO ensemble & 16,000 & 13 & 46 & 59 & 0.369 \\
+BB-144 & 3 & Relay-BP-5 & 16,000 & 30 & 39 & 69 & 0.431 \\
+BB-144 & 3 & Relay-BP-1 & 16,000 & 30 & 75 & 105 & 0.656 \\
+\addlinespace[1pt]
+BB-72 & 1 & TEMPO ensemble & 16,000 & 0 & 598 & 598 & 3.737 \\
+BB-72 & 1 & Relay-BP-5 & 16,000 & 0 & 733 & 733 & 4.581 \\
+BB-72 & 1 & Relay-BP-1 & 16,000 & 0 & 893 & 893 & 5.581 \\
+\addlinespace[1pt]
+BB-72 & 2 & TEMPO ensemble & 16,000 & 0 & 594 & 594 & 3.712 \\
+BB-72 & 2 & Relay-BP-5 & 16,000 & 0 & 680 & 680 & 4.250 \\
+BB-72 & 2 & Relay-BP-1 & 16,000 & 0 & 828 & 828 & 5.175 \\
+\addlinespace[1pt]
+BB-72 & 3 & TEMPO ensemble & 16,000 & 0 & 594 & 594 & 3.712 \\
+BB-72 & 3 & Relay-BP-5 & 16,000 & 1 & 691 & 692 & 4.325 \\
+BB-72 & 3 & Relay-BP-1 & 16,000 & 1 & 823 & 824 & 5.150 \\
+\bottomrule
+\end{tabular}\par}
+\par\vspace{2pt}\SItablenotefont Each seed contains 16,000 common shots. The ensemble has 15 members on BB-144 and 10 on BB-72; the per-member iteration limits are 1,205 and 1,808, respectively. The three independent sample sets are descriptive replicates; the pooled tests are in Supplementary Table~2 and the main text. Relay-BP-1 rows are shown for context but are not part of the ensemble comparison. All three decoders share the same 48,000 shots per code, distinct from the single-path cohorts of 100,000 BB-144 shots and 20,000 BB-72 shots.
+\end{table}

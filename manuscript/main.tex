@@ -1,0 +1,60 @@
+\documentclass[pdflatex,sn-nature]{sn-jnl}
+
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{amsthm}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{array,tabularx}
+\usepackage{algorithm}
+\usepackage{algorithmicx}
+\usepackage{algpseudocode}
+\usepackage{url}
+\usepackage{stylesetting}
+\usepackage{microtype}
+\usepackage{placeins}
+
+\geometry{reset,a4paper,left=25mm,right=25mm,top=24mm,bottom=25mm,
+  headheight=12pt,headsep=5mm,footskip=10mm}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.65}
+\setlength{\textfloatsep}{12pt plus 2pt minus 2pt}
+\setlength{\intextsep}{12pt plus 2pt minus 2pt}
+
+\newcommand{\pending}[1]{[#1]}
+
+\raggedbottom
+
+\begin{document}
+
+\title[Closing the loop on memory]{Closing the loop on memory: accurate, shallow and transferable decoding of quantum LDPC codes}
+
+\author*[1]{\fnm{Zhou} \sur{You}}\email{youzhou26@stu.pku.edu.cn}
+
+\author*[2]{\fnm{Ying} \sur{Li}}\email{yli@gscaep.ac.cn}
+
+\author*[1]{\fnm{Xiao} \sur{Yuan}}\email{xiaoyuan@pku.edu.cn}
+
+\author*[1]{\fnm{Yuan} \sur{Yao}}\email{yuan.yao@pku.edu.cn}
+
+\affil[1]{\orgname{Center on Frontiers of Computing Studies, School of Computer Science, Peking University, Beijing 100871, China}}
+\affil[2]{\orgname{Graduate School of China Academy of Engineering Physics, Beijing 100193, China}}
+
+\input{sections/abstract.tex}
+
+\keywords{quantum error correction, quantum LDPC codes, belief propagation, real-time decoding, feedback control}
+
+\maketitle
+
+\input{sections/introduction.tex}
+\input{sections/results.tex}
+\input{sections/discussion.tex}
+\input{sections/methods.tex}
+\input{sections/backmatter.tex}
+
+\setlength{\bibsep}{0.6em}
+\bibliography{refs/refs_verified,refs/extra}
+
+\end{document}

@@ -1,0 +1,37 @@
+{
+  "zoom_xlim": [
+    -2.450530636407501,
+    1.2362884474711695
+  ],
+  "zoom_ylim": [
+    -0.4407449911588368,
+    0.24122737338431982
+  ],
+  "x_ticks": [
+    -1.5,
+    0.0
+  ],
+  "y_ticks": [
+    -0.4,
+    0.0
+  ],
+  "contour_levels": [
+    0.0,
+    40.0,
+    80.0,
+    120.0,
+    160.0,
+    200.0
+  ],
+  "label_levels": [
+    40.0,
+    120.0
+  ],
+  "zoom_rule": "Envelope of BP, Mem-BP, TEMPO states, padded by config fraction in each coordinate; full Relay trajectory retained in overview. No states deleted.",
+  "outside_zoom_by_decoder": {
+    "BP": 0,
+    "Mem-BP": 0,
+    "Relay-BP-1": 12,
+    "TEMPO-BP": 0
+  }
+}

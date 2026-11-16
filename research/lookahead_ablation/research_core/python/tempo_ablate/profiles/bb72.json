@@ -1,0 +1,19 @@
+{
+  "description": "TEMPO-BP selected on BB72 X-memory at p=0.004; total_iter is the single-path bound used in the paper.",
+  "params": {
+    "beta": 0.9406110908169388,
+    "confidence_temperature": 2.09606066949796,
+    "denominator_eps": 0.0001,
+    "gamma_max": 0.5276362779372596,
+    "gamma_min": -0.14836946519592573,
+    "init_gamma_max": 0.15532041645384417,
+    "init_gamma_min": -0.026006480172023463,
+    "kappa0": 0.1558471900430157,
+    "target_temperature": 3.2160563746036845,
+    "update_interval": 8,
+    "zeta": 0.08640093029928987,
+    "alpha": 1.0,
+    "warmup_iter": 0,
+    "total_iter": 10000
+  }
+}
